@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T09:38:49",
+  "generated_at": "2026-12-28T16:22:20",
   "run_date": "2026-12-28",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
-    "total_active": 39,
-    "new_today": 39,
-    "embedded": 13,
-    "software_dev": 9,
-    "ai_data": 7,
-    "cyber_sys": 6,
-    "tr": 8
+    "total_active": 48,
+    "new_today": 48,
+    "embedded": 14,
+    "software_dev": 12,
+    "ai_data": 8,
+    "cyber_sys": 9,
+    "tr": 11
   },
   "categories": {
     "embedded": "Gömülü Sistemler & Donanım",
@@ -749,6 +749,38 @@
       "effective_score": 87.5
     },
     {
+      "id": "b16e555a3da98abf",
+      "title": "RISC-V MCU'lar Otomotiv Sistemlerinde İşlevsel Güvenlik Gereksinimlerini Karşılayabilir mi?",
+      "original_title": "Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?",
+      "url": "https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Fcan-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems%2F",
+      "source_name": "Embedded.com",
+      "source_domain": "embedded.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Mon, 28 Dec 2026 13:00:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 82.5,
+      "tldr_summary": "RISC-V MCU'lar otomotiv MCU'ları için daha fazla esneklik ve özelleştirme vaat ediyor, ancak güvenlik açısından kritik uygulamalar açık bir mimariden daha fazlasını gerektiriyor. RISC-V MCU'lar Otomotiv Sistemlerinde İşlevsel Güvenlik...",
+      "beginner_guide": "Sıfırdan Kavrayalım (RISC-V Nedir?): Telefonlarımızda ARM, bilgisayarlarımızda Intel/AMD işlemci mimarisi vardır ama bunlar kapalı ve lisanslıdır. RISC-V ise açık kaynaklı, telifsiz bir işlemci mimarisidir. Hem 1 dolarlık küçük geliştirme kartlarında hem de Türkiye'nin yerli çip projelerinde hızla yayılmasının sebebi herkesin özgürce üretip özelleştirebilmesidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Risc-V, Microcontroller): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
+        "Anahtar Teknolojiler: Embedded, Risc-V, Microcontroller.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "risc-v-fpga"
+      ],
+      "tags": [
+        "Embedded",
+        "Risc-V",
+        "Microcontroller"
+      ],
+      "days_old": 0,
+      "effective_score": 82.5
+    },
+    {
       "id": "310b276f857c8a6d",
       "title": "Waveshare ESP32-P4-WIFI6-DB kartı çift bantlı WiFi 6 kazanır, isteğe bağlı dokunmatik ekran, kamera ve hoparlörle birlikte gönderilir",
       "original_title": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker",
@@ -889,7 +921,7 @@
       "source_domain": "news.google.com",
       "region": "TR",
       "category": "tr_tech",
-      "published_at": "Mon, 28 Dec 2026 06:33:18 GMT",
+      "published_at": "Mon, 28 Dec 2026 07:27:26 GMT",
       "first_seen_date": "2026-12-28",
       "score": 78.3,
       "tldr_summary": "ASELSAN ve TUSAŞ arasında 549,3 milyon dolarlık sözleşmeler imzalandı Anadolu Ajansı",
@@ -922,6 +954,35 @@
       "first_seen_date": "2026-12-28",
       "score": 78.3,
       "tldr_summary": "Aselsan ile TUSAŞ arasında 549,3 milyon dolarlık sözleşme Bloomberght",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan, TUSAŞ): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan, TUSAŞ.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan",
+        "TUSAŞ"
+      ],
+      "days_old": 0,
+      "effective_score": 78.3
+    },
+    {
+      "id": "eb1a7a563e09096f",
+      "title": "ASELSAN ile TUSAŞ arasında dev imza - Bigpara",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdHN4My1WR25JYnRpc0tEUnExbndSTEhCSnRvY0dmR1h5S1pxR0EwZm83U1lkTnNYNDFWZnJwQlZBV25aY0NVM2doT0Nvcm1aeFBuMTVyRkZZNjE5eE8zazNlV0tUV0tBS3B1b1Q3S0VybGU4UlhCZTJTaTAzZ3hRZ0dFR2hBdkZEM1QtVzZONFVrSkV1X29zNDFfd3hVV2VHQUUtX2VTbw?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdHN4My1WR25JYnRpc0tEUnExbndSTEhCSnRvY0dmR1h5S1pxR0EwZm83U1lkTnNYNDFWZnJwQlZBV25aY0NVM2doT0Nvcm1aeFBuMTVyRkZZNjE5eE8zazNlV0tUV0tBS3B1b1Q3S0VybGU4UlhCZTJTaTAzZ3hRZ0dFR2hBdkZEM1QtVzZONFVrSkV1X29zNDFfd3hVV2VHQUUtX2VTbw?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Mon, 28 Dec 2026 06:22:00 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 78.3,
+      "tldr_summary": "ASELSAN ile TUSAŞ arasında dev imza Bigpara",
       "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
       "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan, TUSAŞ): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
       "key_points": [
@@ -1032,6 +1093,71 @@
       ],
       "days_old": 0,
       "effective_score": 76.5
+    },
+    {
+      "id": "44a0ab58313916d7",
+      "title": "Pazartesi günü için güvenlik güncellemeleri",
+      "original_title": "Security updates for Monday",
+      "url": "https://lwn.net/Articles/1116733/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Flwn.net%2FArticles%2F1116733%2F",
+      "source_name": "LWN.net (Linux & Kernel)",
+      "source_domain": "lwn.net",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 14:12:43 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 76.2,
+      "tldr_summary": "Güvenlik güncellemeleri AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g ve ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2,...) tarafından...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Konteyner & Bulut): Yazdığın bir uygulamanın kendi bilgisayarında çalışıp sunucuda kütüphane farkından çökmesini önlemek için uygulama tüm bağımlılıklarıyla 'Docker Konteyneri' içine paketlenir. Yüzlerce konteynerin sunucularda yönetildiği yapıya ise Küme (Cluster / Kubernetes) denir.",
+      "why_it_matters": "Yazılım & Backend Odağı (Backend, Python, Docker): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (LWN.net (Linux & Kernel)).",
+        "Anahtar Teknolojiler: Backend, Python, Docker.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "docker-container",
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Backend",
+        "Python",
+        "Docker"
+      ],
+      "days_old": 0,
+      "effective_score": 76.2
+    },
+    {
+      "id": "4f12d2a1a6ebef6f",
+      "title": "Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews.com",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWV0M1o2ZFVRYTV2QkVIb2NGNDI5R1VvQncyWGRrQWh4QmZfdHRFcFdmVkJTRHRhdnc5Z2Flc0N0ZFpmR1owQXlGNzJURFpoZ01TYzFxMUl2ekxCNTI3bFdtMmJzS2xhZzc2b0NBNnd0OXgxY3REMW9MRDhhd1pIUGNyMi1NbjhqVXYtNzNBb1R4QjlKVDVyWkt3UlNQUEpqdllfQlJ1WjZZOVhJLW5STERwYkduYk8yX1E?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWV0M1o2ZFVRYTV2QkVIb2NGNDI5R1VvQncyWGRrQWh4QmZfdHRFcFdmVkJTRHRhdnc5Z2Flc0N0ZFpmR1owQXlGNzJURFpoZ01TYzFxMUl2ekxCNTI3bFdtMmJzS2xhZzc2b0NBNnd0OXgxY3REMW9MRDhhd1pIUGNyMi1NbjhqVXYtNzNBb1R4QjlKVDVyWkt3UlNQUEpqdllfQlJ1WjZZOVhJLW5STERwYkduYk8yX1E?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 15:30:41 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 75.9,
+      "tldr_summary": "Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı Euronews.com",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Yapay Zeka, Siber Güvenlik): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Yapay Zeka, Siber Güvenlik.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent",
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Yapay Zeka",
+        "Siber Güvenlik"
+      ],
+      "days_old": 0,
+      "effective_score": 75.9
     },
     {
       "id": "c8546f431c92227f",
@@ -1523,6 +1649,38 @@
       "effective_score": 72.1
     },
     {
+      "id": "3f9422304247c002",
+      "title": "Ajansal yapay zekanın önündeki en büyük engel istihbarat değil güvenlik verileri olacak",
+      "original_title": "The biggest barrier to agentic AI will be security data, not intelligence",
+      "url": "https://thenewstack.io/agentic-ai-security-data/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthenewstack.io%2Fagentic-ai-security-data%2F",
+      "source_name": "The New Stack (Backend & Cloud)",
+      "source_domain": "thenewstack.io",
+      "region": "GLOBAL",
+      "category": "ai_data",
+      "published_at": "Mon, 28 Dec 2026 14:32:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 72.1,
+      "tldr_summary": "Hydrolix Field CISO'su Matteo Rebeschini, ajansal bir SOC oluşturan siber güvenlik ekipleri için 2027'deki başarının, modellerinin ne kadar karmaşık olduğuna değil, AI ajanlarının neye erişebileceğine bağlı olduğunu söylüyor. Yazı...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (AGENT, Cybersecurity): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (The New Stack (Backend & Cloud)).",
+        "Anahtar Teknolojiler: AGENT, Cybersecurity.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent",
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "AGENT",
+        "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 72.1
+    },
+    {
       "id": "f3b85347f353b2a7",
       "title": "Arka ucu olmayan günlük bir bulmaca: Herkes için her gün aynı üç renk",
       "original_title": "A daily puzzle with no backend: same three colors for everyone, every day",
@@ -1645,6 +1803,64 @@
       ],
       "days_old": 0,
       "effective_score": 71.3
+    },
+    {
+      "id": "69701e6c98ad61c1",
+      "title": "LoongArch, Linux 7.5 İçin Yeni BPF JIT Özelliklerini ve Diğer İyileştirmeleri Görüyor",
+      "original_title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-LoongArch",
+      "source_name": "Phoronix (Linux & Donanım)",
+      "source_domain": "phoronix.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 06:09:00 -0500",
+      "first_seen_date": "2026-12-28",
+      "score": 71.3,
+      "tldr_summary": "Çin'in LoongArch CPU mimarisi desteği, ana Linux çekirdeğinde geliştirilmeye devam ediyor. Bu yıl Linux donanım testlerimde öne çıkanlardan biri nihayet LoongArch CPU'larını şu şekilde deneyebilmemdi...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
+        "Anahtar Teknolojiler: Linux Kernel, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Linux Kernel",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 71.3
+    },
+    {
+      "id": "e47622b9c25b2d91",
+      "title": "Perplexity'nin yapay zeka temsilcileri her sabah kodunu denetler; oturum değiştirme artık %37 daha hızlıdır",
+      "original_title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+      "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthenewstack.io%2Fperplexity-agents-faster-sessions%2F",
+      "source_name": "The New Stack (Backend & Cloud)",
+      "source_domain": "thenewstack.io",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Sat, 26 Dec 2026 15:00:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 71.2,
+      "tldr_summary": "Perplexity'nin web uygulamasının Safari'de neden daha yavaş çalıştığının nedenini araştırırken şirketin kodlama temsilcilerinden biri, Perplexity'nin yapay zeka temsilcilerinin her sabah kodunu denetlediğini ortaya çıkardı - oturum...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yazılım & Backend Odağı (Open Source, AGENT): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (The New Stack (Backend & Cloud)).",
+        "Anahtar Teknolojiler: Open Source, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Open Source",
+        "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 71.2
     },
     {
       "id": "b5902b956899fb10",
@@ -1794,6 +2010,67 @@
       ],
       "days_old": 0,
       "effective_score": 68.1
+    },
+    {
+      "id": "790c6642ca546445",
+      "title": "Japonya’da bankalara siber güvenlik önlemlerini artırma çağrısı - Bloomberght",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVk1BMk81bnZuOU5Qa0NqZ2JaYklsRTlISWtSclNrenVGcDVEWmpXVEkySV9vWDV2U3JMVVF1Z2ZqSjZYMUhnQkdLczZGczZHU2dvMWcyMDZtR3ZadzctRmZjaE1aRUtydHltX1JzbFFzdlVmeEhfZnJjc0lYSWQ0UmFTalEwdVg2aGlZUDlFaTRqSkQ2QzRKOUFvdkV3OWM?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVk1BMk81bnZuOU5Qa0NqZ2JaYklsRTlISWtSclNrenVGcDVEWmpXVEkySV9vWDV2U3JMVVF1Z2ZqSjZYMUhnQkdLczZGczZHU2dvMWcyMDZtR3ZadzctRmZjaE1aRUtydHltX1JzbFFzdlVmeEhfZnJjc0lYSWQ0UmFTalEwdVg2aGlZUDlFaTRqSkQ2QzRKOUFvdkV3OWM?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 10:11:16 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 68.1,
+      "tldr_summary": "Japonya’da bankalara siber güvenlik önlemlerini artırma çağrısı Bloomberght",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Siber Güvenlik): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Siber Güvenlik.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Siber Güvenlik"
+      ],
+      "days_old": 0,
+      "effective_score": 68.1
+    },
+    {
+      "id": "736a584938a17cc2",
+      "title": "AV2 Kod Çözücüsü Vulkan Compute Shader'larla Rust'ta Yazılıyor",
+      "original_title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+      "url": "https://www.phoronix.com/news/AV2-Vulkan",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FAV2-Vulkan",
+      "source_name": "Phoronix (Linux & Donanım)",
+      "source_domain": "phoronix.com",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 06:22:35 -0500",
+      "first_seen_date": "2026-12-28",
+      "score": 66.5,
+      "tldr_summary": "Bu yılın başında tamamlanan AV2 v1.0 spesifikasyonuyla yerel AV2 GPU hızlandırmalı video kod çözmeyi görmeden önce hâlâ biraz zaman geçecek, ancak şu anda Vulkan'ı kullanarak AV2 kod çözme üzerinde çalışan açık kaynaklı bir proje var...",
+      "beginner_guide": "Sıfırdan Kavrayalım (GPU & CUDA Mantığı): Normal işlemci (CPU) az sayıda güçlü çekirdekle işleri sırayla çözerken, ekran kartı (GPU) binlerce küçük çekirdekle binlerce matematik işlemini aynı anda paralel yapar. CUDA, ekran kartına oyun grafiği yerine yapay zeka ve bilimsel hesaplama yaptırmak için kullanılan programlama altyapısıdır.",
+      "why_it_matters": "Yazılım & Backend Odağı (RUST): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (Phoronix (Linux & Donanım)).",
+        "Anahtar Teknolojiler: RUST.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "rust-memory-safety",
+        "gpu-cuda-parallel"
+      ],
+      "tags": [
+        "RUST"
+      ],
+      "days_old": 0,
+      "effective_score": 66.5
     }
   ]
 }
