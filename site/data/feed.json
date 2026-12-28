@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T11:49:51",
+  "generated_at": "2026-12-28T09:21:20",
   "run_date": "2026-12-28",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
-    "total_active": 30,
-    "new_today": 30,
-    "embedded": 11,
-    "software_dev": 6,
-    "ai_data": 5,
+    "total_active": 35,
+    "new_today": 35,
+    "embedded": 12,
+    "software_dev": 8,
+    "ai_data": 7,
     "cyber_sys": 4,
-    "tr": 7
+    "tr": 8
   },
   "categories": {
     "embedded": "Gömülü Sistemler & Donanım",
@@ -782,6 +782,42 @@
       "effective_score": 82.4
     },
     {
+      "id": "e38ea22b765f5d03",
+      "title": "NestJS API'sine Redis Önbelleğe Alma Ekleme ve Docker Compose ile Redis'i Yerel Olarak Çalıştırma",
+      "original_title": "Add Redis Caching to a NestJS API and Run Redis Locally with Docker Compose",
+      "url": "https://dev.to/onivictor/add-redis-caching-to-a-nestjs-api-and-run-redis-locally-with-docker-compose-40j5",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fonivictor%2Fadd-redis-caching-to-a-nestjs-api-and-run-redis-locally-with-docker-compose-40j5",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 09:19:35 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 81.3,
+      "tldr_summary": "Yerel veritabanınızda on iki satır olduğunda NestJS API'niz hızlı çalışır. Daha sonra başlatıyorsunuz, bir ürün sayfası paylaşılıyor ve aniden aynı veritabanı sorgusu saniyede beş yüz kez çalıştırılıyor.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Konteyner & Bulut): Yazdığın bir uygulamanın kendi bilgisayarında çalışıp sunucuda kütüphane farkından çökmesini önlemek için uygulama tüm bağımlılıklarıyla 'Docker Konteyneri' içine paketlenir. Yüzlerce konteynerin sunucularda yönetildiği yapıya ise Küme (Cluster / Kubernetes) denir.",
+      "why_it_matters": "Yazılım & Backend Odağı (Database, REDIS, Docker): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: Database, REDIS, Docker, API.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "http-rest-api",
+        "sql-acid-index",
+        "docker-container",
+        "redis-cache"
+      ],
+      "tags": [
+        "Database",
+        "REDIS",
+        "Docker",
+        "API"
+      ],
+      "days_old": 0,
+      "effective_score": 81.3
+    },
+    {
       "id": "88c265cc891ad092",
       "title": "Ordinary Rust, elle ayarlanmış CUDA'yı Nvidia GPU'larda %18'e kadar yendi - ancak bir sorun var",
       "original_title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
@@ -966,6 +1002,36 @@
       "effective_score": 76.5
     },
     {
+      "id": "c8546f431c92227f",
+      "title": "Kirision KRSPH254, Samtec TSW veya Harwin M20'nin yerini alabilir mi? Değiştirmeden Önce 4 Kesin Kontrol",
+      "original_title": "Can Kirision KRSPH254 Replace Samtec TSW or Harwin M20? 4 Hard Checks Before You Swap",
+      "url": "https://dev.to/kirisionelectronics/can-kirision-krsph254-replace-samtec-tsw-or-harwin-m20-4-hard-checks-before-you-swap-2d6b",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fkirisionelectronics%2Fcan-kirision-krsph254-replace-samtec-tsw-or-harwin-m20-4-hard-checks-before-you-swap-2d6b",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Mon, 28 Dec 2026 09:19:54 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 75.5,
+      "tldr_summary": "1. Önce Mevcut Değeri Kontrol Edin: 3,0 A Pirinç vs.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Gömülü Sistem Mühendisliği): Gömülü sistemler, bilgisayar ekranı arkasında değil; sensörler, motorlar ve elektronik kartların içinde kısıtlı bellek ve enerjiyle çalışan özel amaçlı bilgisayar sistemleridir.",
+      "why_it_matters": "Gömülü Sistem Odağı (UART, SPI, I2C): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: UART, SPI, I2C.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "UART",
+        "SPI",
+        "I2C"
+      ],
+      "days_old": 0,
+      "effective_score": 75.5
+    },
+    {
       "id": "caecc4182225a43c",
       "title": "MPU'lar Güvenlik Açısından Kritik Görevleri Koruyor, Ancak Yapay Zeka Hızlandırıcılarla Mücadele Ediyor, Yapay Zeka Tarafından Oluşturulan Kod MISRA C İhlallerini Ortadan Kaldırıyor: Gömülü Hafta İçgörüleri",
       "original_title": "MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights",
@@ -996,6 +1062,38 @@
       ],
       "days_old": 0,
       "effective_score": 75.3
+    },
+    {
+      "id": "c06cc76e21350a6d",
+      "title": "Daha hızlı kod, 90 testimin çoğunda daha az enerji kullandı. Uyumak yerine eğirmek istisnaydı",
+      "original_title": "Faster code used less energy in most of my 90 tests. Spinning instead of sleeping was the exception",
+      "url": "https://dev.to/tanisheesh/faster-code-used-less-energy-in-most-of-my-90-tests-spinning-instead-of-sleeping-was-the-exception-53gi",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Ftanisheesh%2Ffaster-code-used-less-energy-in-most-of-my-90-tests-spinning-instead-of-sleeping-was-the-exception-53gi",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 09:19:47 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 74.8,
+      "tldr_summary": "Daha hızlı kod daha az enerji kullanır mı? Bir profil oluşturucu size zamanı gösterir, ancak çoğu geliştiricinin enerji ölçeri yoktur.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Neden Rust Konuşuluyor?): C ve C++ çok hızlıdır ancak yazılımcı belleği yanlış yönetirse program çöker veya güvenlik açığı doğar. Rust dili ise ek bir yavaşlatıcı (Garbage Collector) kullanmadan C hızında çalışır ama bellek hatalarını daha kodu derlerken yakalayıp engeller.",
+      "why_it_matters": "Yazılım & Backend Odağı (Python, RUST, Open Source): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: Python, RUST, Open Source.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "rust-memory-safety"
+      ],
+      "tags": [
+        "Python",
+        "RUST",
+        "Open Source"
+      ],
+      "days_old": 0,
+      "effective_score": 74.8
     },
     {
       "id": "fa1247e5a5aa6a6a",
@@ -1300,6 +1398,37 @@
       "effective_score": 72.3
     },
     {
+      "id": "2d54e212f88a7500",
+      "title": "Cloudflare Radar 2026: Bot Sayısı İnsanlardan Fazla, Claude Temsilci İsteklerinde En Üst Sırada ve PQ-TLS %73'e Ulaştı",
+      "original_title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fcloudflare-radar-2026%2F",
+      "source_name": "InfoQ (Yazılım Mimarisi)",
+      "source_domain": "infoq.com",
+      "region": "GLOBAL",
+      "category": "ai_data",
+      "published_at": "Sat, 26 Dec 2026 07:07:00 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 72.1,
+      "tldr_summary": "Cloudflare'in 2026 Radar Yılı İncelemesi, ağındaki HTML isteklerinin yaklaşık %60'ını botların oluşturduğunu bildiriyor. Otomatik talepler Ocak'tan Kasım'a kadar %94 artarken, insani talepler %27 arttı.",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (AGENT, Encryption): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (InfoQ (Yazılım Mimarisi)).",
+        "Anahtar Teknolojiler: AGENT, Encryption.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "AGENT",
+        "Encryption"
+      ],
+      "days_old": 0,
+      "effective_score": 72.1
+    },
+    {
       "id": "f3b85347f353b2a7",
       "title": "Arka ucu olmayan günlük bir bulmaca: Herkes için her gün aynı üç renk",
       "original_title": "A daily puzzle with no backend: same three colors for everyone, every day",
@@ -1468,6 +1597,35 @@
       "score": 70.8,
       "tldr_summary": "Google DeepMind, yapay zekanın kriptografi alanında oluşturduğu güvenlik risklerine karşı yeni adımlar atıyor. Şirket, yaptığı açıklamada Gemini modellerinin yaygın olarak kullanılan kriptografik sist...",
       "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yazılım, Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Webrazzi (TR Yazılım & Girişim)).",
+        "Anahtar Teknolojiler: Yazılım, Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Yazılım",
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 70.8
+    },
+    {
+      "id": "fbf8f2734b9ee81a",
+      "title": "Mastercard Lighthouse Türkiye'nin üçüncü dönemine seçilen 6 girişim",
+      "original_title": "",
+      "url": "https://webrazzi.com/2026/12/28/mastercard-lighthouse-turkiye-nin-ucuncu-donemine-secilen-6-girisim/",
+      "translated_url": "https://webrazzi.com/2026/12/28/mastercard-lighthouse-turkiye-nin-ucuncu-donemine-secilen-6-girisim/",
+      "source_name": "Webrazzi (TR Yazılım & Girişim)",
+      "source_domain": "webrazzi.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Mon, 28 Dec 2026 09:00:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 70.8,
+      "tldr_summary": "Mastercard Lighthouse Türkiye Girişim Hızlandırma Programı'nın üçüncü döneminde yer alacak 6 girişim belli oldu. Üç yılda 400'e yakın başvuru alan program, seçilen girişimlere 14 hafta boyunca eğitim,...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
       "why_it_matters": "Yapay Zeka & Veri Odağı (Yazılım, Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
       "key_points": [
         "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Webrazzi (TR Yazılım & Girişim)).",
