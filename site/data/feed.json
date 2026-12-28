@@ -1,0 +1,1516 @@
+{
+  "generated_at": "2026-12-28T11:49:51",
+  "run_date": "2026-12-28",
+  "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
+  "stats": {
+    "total_active": 30,
+    "new_today": 30,
+    "embedded": 11,
+    "software_dev": 6,
+    "ai_data": 5,
+    "cyber_sys": 4,
+    "tr": 7
+  },
+  "categories": {
+    "embedded": "Gömülü Sistemler & Donanım",
+    "software_dev": "Yazılım, Backend & Web Mimarisi",
+    "ai_data": "Yapay Zeka, LLM & Veri",
+    "cyber_sys": "Siber Güvenlik, Linux & Sistem",
+    "tr_tech": "Türkiye Yazılım & Teknoloji"
+  },
+  "curriculum_terms": [
+    {
+      "term_key": "mcu-vs-mpu",
+      "title": "Mikrodenetleyici (MCU) vs Mikroişlemci (CPU/MPU)",
+      "category": "Gömülü Sistemler",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Mikroişlemci (bilgisayarındaki Intel/AMD) tek başına sadece bir 'beyindir'; çalışmak için dışarıdan ayrı RAM çubuklarına ve SSD diske muhtaçtır. Mikrodenetleyici (STM32, ESP32, Arduino'daki çip) ise tek bir minik karavan gibidir: işlemci, RAM, hafıza (Flash) ve pinler tek bir siyah çipin içindedir!",
+      "short_def": "Tek bir yonga içinde işlemci çekirdeği, RAM, program hafızası (Flash) ve çevrebirimleri barındıran küçük bilgisayara Mikrodenetleyici (MCU) denir.",
+      "deep_dive": "Çamaşır makinesi, drone uçuş kartı, araba ABS fren beyni ve akıllı saat gibi tek bir görevi az enerjiyle ve anında yapması gereken her yerde MCU kullanılır.",
+      "code_snippet": "// Bilgisayar (MPU): GB'larca RAM, GHz hız, Windows/Linux koşar\n// Mikrodenetleyici (MCU): Örn. STM32 -> 128 KB RAM, 512 KB Flash, pil ile aylarca çalışır!",
+      "quiz_question": "Bir akıllı termostat veya drone motor sürücüsü tasarlarken neden bilgisayar işlemcisi yerine MCU seçeriz?",
+      "quiz_answer": "Çünkü MCU tek çipte RAM ve Flash barındırır, çok ucuzdur, çok az pil harcar ve dış dünyadaki sensör/motor pinlerini doğrudan gecikmesiz kontrol eder.",
+      "step_order": 1,
+      "keywords": [
+        "microcontroller",
+        "mikrodenetleyici",
+        "mcu",
+        "stm32",
+        "esp32",
+        "cortex-m",
+        "rp2350"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "flash-sram-register",
+      "title": "Bellek Temeli: Flash, RAM (SRAM) ve Register",
+      "category": "Gömülü Sistemler",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Flash bellek 'tarif defteridir' (elektrik kesilse bile yazdığın kod silinmez). RAM 'mutfak tezgahıdır' (çalışırken malzemeleri/değişkenleri oraya koyarsın ama fişi çekince tezgah boşalır). Register (Yazmaç) ise aşçının 'elinin içi'dir; işlemcinin o saniye işlem yaptığı en hızlı hücredir.",
+      "short_def": "Gömülü cihazda yazdığın program kodu kalıcı olarak Flash bellekte durur; çalışma sırasındaki geçici değişkenler SRAM'de tutulur; işlemci ise işlemleri Register'lar üzerinden yapar.",
+      "deep_dive": "Bilgisayarda 16 GB RAM varken bir mikrodenetleyicide bazen sadece 32 KB SRAM olur! Bu yüzden iyi bir mühendis hangi değişkenin RAM'de, hangi sabitin (`const`) Flash'ta durduğunu bilir.",
+      "code_snippet": "const int tablo[100] = {...}; // 'const' olduğu için RAM harcamaz, Flash'ta durur!\nint sayac = 0;                // Değişebildiği için SRAM (RAM) üzerinde yer kaplar.",
+      "quiz_question": "Cihazın elektriği kesildiğinde SRAM'deki ve Flash'taki verilere ne olur?",
+      "quiz_answer": "SRAM (RAM) uçucudur, içindeki tüm değişkenler silinir. Flash kalıcıdır, yüklediğin yazılım kodu içinde durmaya devam eder.",
+      "step_order": 2,
+      "keywords": [
+        "sram",
+        "flash memory",
+        "flash bellek",
+        "register",
+        "yazmaç"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "mmio-volatile",
+      "title": "Donanım Pinini Kodla Sürmek: MMIO ve Volatile",
+      "category": "Gömülü Sistemler",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Evin duvarındaki lamba anahtarlarının her birine bir 'oda numarası' (bellek adresi) verildiğini düşün. `0x40020014` numaralı kutuya `1` yazdığında çipin içindeki gerçek bir transistör kapanır ve dışarıdaki bacağa 3.3 Volt elektrik gider! `volatile` ise derleyiciye 'sakın bu kutuya bakmayı ihmal etme, dışarıdan bir düğme bu kutuyu her an değiştirebilir' demektir.",
+      "short_def": "Donanım pinlerinin ve ayarlarının normal birer bellek adresi gibi kontrol edilmesine Memory-Mapped I/O (MMIO), derleyicinin bu adresleri yanlışlıkla sadeleştirmesini önleyen kelimeye `volatile` denir.",
+      "deep_dive": "Yazılımın fiziksel dünyaya (ışığa, sese, harekete) dokunduğu tam sınır çizgisi burasıdır! Tüm HAL kütüphanelerinin altında aslında bu adres yazma işlemi yatar.",
+      "code_snippet": "// 0x40020014 adresi STM32'de A portunun çıkış pinlerine bağlıdır:\n#define GPIOA_CIKIS  (*(volatile unsigned int *)0x40020014)\nGPIOA_CIKIS = 1; // Çipin 1. bacağına gerçek 3.3V elektrik verir (LED yanar!)",
+      "quiz_question": "Bir sensör veya buton durumunu okuduğumuz değişkene `volatile` yazmazsak ne tehlike oluşur?",
+      "quiz_answer": "Derleyici 'kodun içinde bu değişkeni değiştiren satır yok' sanarak okuma işlemini siler ve program buton basılsa bile eski değeri görmeye devam eder.",
+      "step_order": 3,
+      "keywords": [
+        "mmio",
+        "memory-mapped",
+        "volatile",
+        "gpio"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "polling-vs-interrupt",
+      "title": "Polling (Sürekli Sorma) vs Interrupt (Kesme / ISR)",
+      "category": "Gömülü Sistemler",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Kargo beklerken ders çalışmak yerine her 2 saniyede bir kapıyı açıp 'geldi mi?' diye bakmak Polling'dir (çok yorucudur, başka iş yapamazsın). Kapı zili takıp dersine odaklanmak, sadece zil çaldığında kapıya gidip paketi alıp derse dönmek ise Interrupt (Kesme) mantığıdır!",
+      "short_def": "İşlemcinin bir olayı sürekli döngüde kontrol etmesine Polling; donanım olayı gerçekleştiğinde işlemciyi otomatik uyarıp kısa bir acil fonksiyon (ISR) çalıştırmasına Interrupt denir.",
+      "deep_dive": "Acil fren butonu veya gelen haberleşme verisi Polling ile beklenirse kaçırılabilir; Interrupt ile mikrosaniyeler içinde yakalanır. Altın kural: Zil çalınca kapıda sohbet edilmez (ISR fonksiyonu çok kısa tutulur!).",
+      "code_snippet": "// YANLIŞ (Polling): İşlemci sürekli meşgul\nwhile (buton_basildi_mi() == 0) { /* boş bekle */ }\n\n// DOĞRU (Interrupt - Kesme Fonksiyonu): Sadece butona basıldığı an otomatik çağrılır!\nvoid EXTI0_IRQHandler(void) { acil_durdur_bayragi = 1; }",
+      "quiz_question": "Kesme fonksiyonu (ISR) içinde neden 5 saniyelik uzun bir işlem veya `delay()` yazılmaz?",
+      "quiz_answer": "Çünkü ISR çalışırken sistemdeki diğer işler ve başka kesmeler bekletilir; ISR yalnızca haberi/veriyi not alıp hemen çıkmalıdır.",
+      "step_order": 4,
+      "keywords": [
+        "interrupt",
+        "isr",
+        "polling",
+        "kesme",
+        "hardfault"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "uart-i2c-spi",
+      "title": "Çiplerin Konuşma Dilleri: UART, I2C ve SPI",
+      "category": "Gömülü Sistemler",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "UART iki kişinin karşılıklı telsizle konuşmasıdır (2 kablo: Gönder/Al). I2C bir sınıfta öğretmenin '42 numara konuşsun' diyerek tek hat üzerinden 20 farklı sensörle sırayla konuşmasıdır (2 kablo, adresli). SPI ise iki çip arasına çekilmiş 4 şeritli otobandır (çok hızlıdır; ekran ve SD kartlarda kullanılır).",
+      "short_def": "Kart üzerindeki işlemcinin sensör, ekran ve GPS modülleriyle bit-bit veri alışverişi yaptığı üç temel kablolu haberleşme protokolüdür.",
+      "deep_dive": "Hangi sensörü alırsan al (sıcaklık, jiroskop, kamera) veri sayfasını (datasheet) açtığında bu üçünden biriyle konuştuğunu görürsün.",
+      "code_snippet": "UART -> 2 tel (TX, RX) · GPS, Bluetooth modülü ve PC'ye yazı yazdırmak için\nI2C  -> 2 tel (SDA, SCL) · Aynı kabloya çok sayıda küçük sensör bağlamak için\nSPI  -> 4 tel (MOSI, MISO, SCK, CS) · Yüksek hız gereken ekran ve hafıza çipleri için",
+      "quiz_question": "Kartında sadece 2 boş pin kaldı ama 5 farklı sıcaklık ve basınç sensörü bağlaman gerekiyor. Hangisini seçersin?",
+      "quiz_answer": "I2C protokolünü! Çünkü I2C adresleme kullandığı için aynı 2 kabloya birden fazla farklı sensör paralel bağlanabilir.",
+      "step_order": 5,
+      "keywords": [
+        "uart",
+        "i2c",
+        "spi"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "dma",
+      "title": "DMA (Direct Memory Access — İşlemcisiz Veri Taşıma)",
+      "category": "Gömülü Sistemler",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Şirket müdürünün (CPU) depoya gelen 10.000 koliyi tek tek kendi sırtında rafa (RAM) taşıması büyük zaman kaybıdır. Müdür forklift operatörüne (DMA) 'gelen 10.000 koliyi B rafına diz, sadece hepsi bitince kapımı çal' der ve kendi mühendislik hesaplarına devam eder.",
+      "short_def": "Sensör veya haberleşme birimlerinden gelen verileri CPU'yu hiç yormadan arka planda doğrudan RAM belleğe kopyalayan özel donanım yardımcısıdır.",
+      "deep_dive": "Saniyede yüz binlerce ses/radar örneği okurken CPU kullanırsan işlemci kilitlenir; DMA kullanırsan CPU %0 yükle veriyi RAM'de hazır bulur.",
+      "code_snippet": "// STM32: 'UART'tan gelen 256 baytı işlemciyi hiç uyandırmadan rx_kutusu dizisine diz'\nHAL_UART_Receive_DMA(&huart1, rx_kutusu, 256);\n// Bu sırada CPU görüntü işleme veya motor kontrol hesabına kesintisiz devam eder!",
+      "quiz_question": "DMA kullanmanın en büyük kazancı nedir?",
+      "quiz_answer": "Büyük veya hızlı veri aktarımları sırasında ana işlemciyi (CPU) kopyalama angaryasından kurtarıp asıl hesaplamalara boş vakit bırakmasıdır.",
+      "step_order": 6,
+      "keywords": [
+        "dma",
+        "direct memory access"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "rtos",
+      "title": "Bare-Metal'den RTOS'a (Gerçek Zamanlı İşletim Sistemi)",
+      "category": "Gömülü Sistemler",
+      "difficulty": "2. Adım: Orta",
+      "analogy": "Tek bir `while(1)` döngüsünde kod yazmak (Bare-Metal), tek bir aşçının sırayla çorbayı karıştırıp, salatayı doğrayıp, kasaya bakmasıdır; kasada müşteri uzarsa çorba yanar! RTOS ise mutfağa şef koymaktır: 'Fren/Denge görevi her 1 milisaniyede kesin çalışacak, ekran çizimi sadece boş vakitte çalışacak' diyerek öncelik sırası ve süre garantisi verir.",
+      "short_def": "Birden fazla görevi (Task) önem sırasına göre milisaniye/mikrosaniye hassasiyetinde zamanlayan, gecikme süresi garanti edilmiş hafif işletim sistemidir (FreeRTOS, Zephyr).",
+      "deep_dive": "Windows veya normal Linux 'en hızlı ortalama hızı' hedefler ama anlık 50 ms takılabilir. Bir İHA veya kalp pilinde 50 ms takılma felakettir; RTOS 'kesin zamanında tepkiyi' (determinizm) garanti eder.",
+      "code_snippet": "// Görev 1 (Yüksek Öncelik): Her 1 ms'de kesin çalışır (Motor Denge)\nvoid MotorTask() { while(1) { denge_hesapla(); vTaskDelay(1); } }\n// Görev 2 (Düşük Öncelik): Motor görevi uyurken kalan boşlukta ekranı günceller\nvoid EkranTask() { while(1) { ekrani_ciz(); vTaskDelay(50); } }",
+      "quiz_question": "RTOS'u Windows veya masaüstü işletim sistemlerinden ayıran en temel özellik 'çok hızlı olması' mıdır?",
+      "quiz_answer": "Hayır! En temel özelliği ham hız değil, 'öngörülebilirlik' (determinizm) yani kritik görevin tam söz verilen milisaniyede kesin olarak çalışacağını garanti etmesidir.",
+      "step_order": 7,
+      "keywords": [
+        "rtos",
+        "freertos",
+        "real-time",
+        "gerçek zamanlı",
+        "bare-metal"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "zephyr-device-tree",
+      "title": "Zephyr RTOS ve Device Tree (Donanım Haritası)",
+      "category": "Gömülü Sistemler",
+      "difficulty": "2. Adım: Orta",
+      "analogy": "Eskiden C kodunun her yerine 'LED 5. pinde, sensör 12. pinde' diye sabit rakamlar yazılırdı; kart değişince tüm kod baştan yazılırdı. Device Tree ise koddan ayrı bir 'bina tesisat planı' dosyasıdır: C kodu sadece 'ana_isik yan' der; o ışığın hangi çipin kaçıncı pininde olduğunu tesisat planı (Device Tree) söyler.",
+      "short_def": "Zephyr RTOS modern gömülü işletim sistemidir; Device Tree (.dts) ise kart üzerindeki donanım bağlantılarını C koduna gömmeden ayrı bir harita dosyasında tanımlama tekniğidir.",
+      "deep_dive": "Hem Embedded Linux hem Zephyr dünyasında standarttır. Aynı yazılımı tek satır C kodu değiştirmeden hem STM32 hem RISC-V hem ESP32 kartta çalıştırmanı sağlar.",
+      "code_snippet": "// Tesisat Haritası (board.dts): Sensör SPI1 hattına bağlı\n&spi1 { sicaklik_sensoru: bme280@0 { reg = <0>; }; };\n\n// C Kodu: Hangi pin olduğunu bilmesine bile gerek yok!\nconst struct device *dev = DEVICE_DT_GET(DT_NODELABEL(sicaklik_sensoru));",
+      "quiz_question": "Device Tree kullanmak PCB (elektronik kart) tasarımı değiştiğinde yazılımcıya ne kazandırır?",
+      "quiz_answer": "Ana C/C++ uygulama ve sürücü kodlarına dokunmadan sadece `.dts` harita dosyasındaki pin numaralarını güncelleyerek yeni kartı çalıştırmayı sağlar.",
+      "step_order": 8,
+      "keywords": [
+        "zephyr",
+        "device tree",
+        "devicetree",
+        "dts",
+        "u-boot",
+        "yocto"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "watchdog-canbus",
+      "title": "Watchdog Timer (Nöbetçi) & CAN Bus (Araç İçi Ağ)",
+      "category": "Gömülü Sistemler",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Watchdog, nöbet kulübesindeki ölü-adam butonudur: makinist her 1 saniyede butona basmazsa tren yazılımın donduğunu anlayıp sistemi güvenli şekilde resetler. CAN Bus ise arabanın içindeki 50 farklı beynin (fren, motor, klima) tek bir sağlam çift kablo üzerinden konuştuğu, 'fren konuşurken klima sussun' diyen gürültüye dayanıklı ağdır.",
+      "short_def": "Watchdog kilitlenen işlemciyi otomatik kurtaran donanım sayacıdır; CAN Bus ise otomotiv, İHA ve sanayide kullanılan öncelik tabanlı haberleşme hattıdır.",
+      "deep_dive": "Sahaya gönderilen hiçbir ciddi endüstriyel veya savunma cihazı Watchdog açılmadan teslim edilmez.",
+      "code_snippet": "// Ana döngü sağlıklı döndüğü sürece her turda nöbetçiye 'hayattayım' der:\nwhile (1) {\n  sensorleri_oku();\n  IWDG_Besle(); // Eğer üstteki fonksiyon donarsa sayaç dolar ve çip kendini resetler!\n}",
+      "quiz_question": "CAN Bus hattında aynı anda hem 'Klima Sıcaklığı' hem 'Acil Fren' mesajı gönderilirse ne olur?",
+      "quiz_answer": "Mesajlar bozulmaz! CAN Bus donanımsal öncelik (tahkim) yaptığı için düşük ID numaralı 'Acil Fren' mesajı hattı sıfır gecikmeyle kazanır, klima bekler.",
+      "step_order": 9,
+      "keywords": [
+        "watchdog",
+        "can bus",
+        "can-fd",
+        "canbus"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "risc-v-fpga",
+      "title": "RISC-V (Açık İşlemci Mimarisi) & FPGA",
+      "category": "Bilgisayar Mimarisi",
+      "difficulty": "2. Adım: Orta",
+      "analogy": "ARM veya Intel işlemci üretmek istersen milyonlarca dolar lisans parası ödersin ve içini değiştiremezsin. RISC-V ise 'işlemci dünyasının Linux'u' gibidir: tamamen ücretsiz ve açıktır, isteyen kendi yerli çipini tasarlayabilir! FPGA ise içinde sabit devre olmayan 'elektronik Lego' çipidir; Verilog kodu yazarak çipin içindeki kabloları yeniden örüp kendi işlemcini bile FPGA içine kurabilirsin!",
+      "short_def": "RISC-V açık kaynaklı işlemci komut kümesi standardıdır (ISA); FPGA ise üretimden sonra bile içindeki sayısal mantık kapıları yeniden şekillendirilebilen donanım çipidir.",
+      "deep_dive": "Türkiye'de TÜBİTAK BİLGEM ve savunma şirketleri dışa bağımlı olmamak için RISC-V tabanlı milli işlemciler geliştiriyor ve bunları önce FPGA üzerinde test ediyor.",
+      "code_snippet": "// Normal CPU: Komutları tek tek sırayla işler.\n// FPGA (Verilog): Yazdığın devre gerçek donanım kapısına dönüşür, her şey aynı anda paralel çalışır!\nalways @(posedge saat_sinyali) sayac <= sayac + 1;",
+      "quiz_question": "Kendi tasarladığın yeni bir RISC-V işlemcisini fabrikada milyon dolara bastırmadan önce gerçek donanımda nasıl test edersin?",
+      "quiz_answer": "Tasarımı Verilog/VHDL ile yazıp bir FPGA geliştirme kartına yükleyerek gerçek bir işlemci çipi gibi çalıştırıp test edersin.",
+      "step_order": 10,
+      "keywords": [
+        "risc-v",
+        "riscv",
+        "fpga",
+        "verilog",
+        "vhdl"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "priority-inversion-misra",
+      "title": "RTOS Kilitleri (Mutex), Priority Inversion & MISRA C",
+      "category": "Savunma & Standartlar",
+      "difficulty": "3. Adım: İleri",
+      "analogy": "Dar bir tek kişilik tuvalete (paylaşılan kaynağa) en kıdemsiz stajyer girip kapıyı kilitliyor (Mutex). Tam o sırada Genel Müdür (en yüksek öncelikli görev) kapıya geliyor ve bekliyor. Ama orta kademe bir şef stajyere başka iş kitlediği için stajyer içeriden hiç çıkamıyor ve Genel Müdür kapıda kalıyor! İşte buna Priority Inversion (Öncelik Terslenmesi) denir.",
+      "short_def": "Paylaşılan veriyi koruyan kilide Mutex; düşük öncelikli görevin dolaylı olarak yüksek öncelikli görevi bekletmesine Priority Inversion; havacılık/savunmada tehlikeli C kodlarını yasaklayan kurallara MISRA C / DO-178C denir.",
+      "deep_dive": "ASELSAN, TUSAŞ, ROKETSAN mülakatlarının klasik sorusudur. Çözümü: içerideki stajyere kapıdan çıkana kadar geçici olarak Genel Müdür rütbesi (Priority Inheritance) vermektir!",
+      "code_snippet": "// MISRA C Altın Kuralı: Uçuş sırasında bellek biter veya parçalanır diye malloc() YASAKTIR!\nstatic uint8_t ucus_verisi[512]; // Derleme anında yeri belli, %100 güvenli statik bellek",
+      "quiz_question": "Savunma ve aviyonik gömülü yazılımlarda neden `malloc()` (dinamik bellek) kullanmaktan kaçınılır?",
+      "quiz_answer": "Çünkü çalışma sırasında RAM parçalanabilir (fragmentation) veya tükenebilir; uçuş sırasında bellek ayırmanın başarısız olması felakete yol açacağı için her bellek önceden sabit ayrılır.",
+      "step_order": 11,
+      "keywords": [
+        "priority inversion",
+        "mutex",
+        "misra",
+        "do-178c",
+        "aviyonik",
+        "renode",
+        "jtag"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "http-rest-api",
+      "title": "Yazılımın Temeli: Client-Server, HTTP ve REST API",
+      "category": "Yazılım & Backend",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Restoranda sen (Client - Telefon/Tarayıcı) mutfağa doğrudan giremezsin. Masadaki menüye bakıp garsona (API) 'Bana 1 porsiyon İskender getir' (`GET /yemek/iskender`) dersin. Garson siparişi mutfağa (Backend Sunucu) iletir ve yemeği standart bir tabakta (JSON formatında) masana getirir.",
+      "short_def": "İki yazılımın internet üzerinden konuşma kuralına HTTP; bir sunucunun dış dünyaya sunduğu düzenli komut kapılarına REST API; gönderilen ortak veri metnine JSON denir.",
+      "deep_dive": "Mobil uygulama, web sitesi veya internete bağlı bir ESP32 sensör kartı yaparken hepsi sunucuyla aynı REST API ve JSON diliyle konuşur!",
+      "code_snippet": "// İstek (Request):  GET https://api.site.com/sensor/42\n// Sunucunun JSON Cevabı (200 OK):\n{ \"sensor_id\": 42, \"sicaklik\": 24.6, \"durum\": \"aktif\" }",
+      "quiz_question": "Aynı Backend REST API'sini hem bir iPhone uygulaması hem web sitesi hem de bir ESP32 kartı aynı anda kullanabilir mi?",
+      "quiz_answer": "Evet! API arayüzü standart HTTP + JSON konuştuğu için karşısındaki cihazın telefon mu yoksa mikrodenetleyici mi olduğuyla ilgilenmez.",
+      "step_order": 12,
+      "keywords": [
+        "api",
+        "rest api",
+        "http",
+        "json",
+        "backend",
+        "frontend"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "sql-acid-index",
+      "title": "Veritabanı Temeli: SQL, İndeksleme ve ACID",
+      "category": "Veritabanı Mimarisi",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "1000 sayfalık bir kalın kitapta 'DMA' kelimesini 1. sayfadan başlayıp satır satır aramak İndekssiz sorgudur (çok yavaştır). Kitabın en arkasındaki alfabetik içindekiler tablosundan 'DMA -> Sayfa 314' diye şak diye açmak Veritabanı İndeksi (B-Tree) kullanmaktır! ACID ise banka havalesinde 'senden para düştü ama elektrik gitti, karşıya geçmedi' rezaletini engelleyen 'ya hep ya hiç' garantisidir.",
+      "short_def": "Verileri düzenli tablolarda tutan ve sorgulayan dile SQL (PostgreSQL, SQLite); aramayı binlerce kat hızlandıran yapıya İndeks; işlem bütünlüğü garantisine ACID denir.",
+      "deep_dive": "Yavaş çalışan backend projelerinin %80'inde sorun sunucu işlemcisi değil, sık aranan sütuna tek satırlık `CREATE INDEX` koyulmamış olmasıdır!",
+      "code_snippet": "-- 10 milyon kullanıcı içinde e-postayı milisaniyede bulmak için indeks:\nCREATE INDEX idx_kullanici_email ON kullanicilar(email);\n\n-- ACID Transaction: İki satırdan biri bile hata verirse parayı geri iade eder (ROLLBACK)!",
+      "quiz_question": "Banka para transferinde iki SQL sorgusunu tek bir `TRANSACTION` içine almazsak ne risk oluşur?",
+      "quiz_answer": "İlk sorgu göndericiden parayı düşer, ikinci sorgu sırasında sunucu çökerse alıcıya para geçmez ve para havada kaybolur.",
+      "step_order": 13,
+      "keywords": [
+        "sql",
+        "postgresql",
+        "database",
+        "veritabanı",
+        "acid",
+        "mvcc",
+        "sqlite"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "git-cicd",
+      "title": "Git Versiyon Kontrolü ve CI/CD Otomasyon Hattı",
+      "category": "Yazılım & DevOps",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Projeyi `odev_son.zip`, `odev_vallahi_son2.zip` diye kaydetmek yerine her adımı zaman makinesi gibi kaydedip ekipçe aynı dosyada çakışmadan çalışmaya Git denir. CI/CD ise fabrikadaki otomatik kalite kontrol bandıdır: sen kodu Git'e gönderdiğin saniye robotlar kodu derler, testleri çalıştırır; testten geçemeyen bozuk kodun canlı sunucuya çıkmasını otomatik engeller!",
+      "short_def": "Kod geçmişini ve dallarını (branch) yöneten sisteme Git; her kod değişikliğinde otomatik test, derleme ve sunucuya yükleme yapan boru hattına CI/CD denir.",
+      "deep_dive": "Üst düzey bir mühendis adayı daha öğrenciyken her projesini Git ile yönetir ve GitHub Actions ile otomatik test (CI) kurar.",
+      "code_snippet": "Kodu Yaz -> git commit -> git push -> [CI Robotu: Testleri Koş & Derle] -> Başarılıysa Yayınla!",
+      "quiz_question": "CI (Continuous Integration - Sürekli Entegrasyon) hattı bir ekipte neyi önler?",
+      "quiz_answer": "Bir geliştiricinin yaptığı değişikliğin projenin başka bir yerini bozduğunu haftalar sonra değil, kodu gönderdiği ilk dakikada otomatik yakalar.",
+      "step_order": 14,
+      "keywords": [
+        "git",
+        "github",
+        "ci/cd",
+        "github actions",
+        "devops"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "docker-container",
+      "title": "Docker ve Konteyner Mantığı ('Benim Bilgisayarımda Çalışıyordu!')",
+      "category": "Yazılım & DevOps",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Yazdığın programı arkadaşına atarsın ama onda Python sürümü farklıdır, kütüphane eksiktir, çalışmaz. Docker, yemeği sadece tarifiyle değil; tenceresi, baharatı ve ocağıyla birlikte kapalı bir sefer tasına (Container) koyup göndermektir! Hangi bilgisayara veya bulut sunucuya koyarsan koy saniyeler içinde birebir aynı çalışır.",
+      "short_def": "Uygulamayı ihtiyaç duyduğu tüm kütüphane ve ayarlarla birlikte hafif, izole bir paket (Container) haline getirip her ortamda aynı şekilde çalıştıran teknolojidir.",
+      "deep_dive": "Ağır Sanal Makineler (VM) gibi başlı başına ayrı bir işletim sistemi kurmaz; ana Linux çekirdeğini paylaştığı için birkaç megabayttır ve 1 saniyede açılır.",
+      "code_snippet": "# Dockerfile: Uygulamayı paketleme reçetesi\nFROM python:3.11-slim\nCOPY . /app\nRUN pip install -r /app/requirements.txt\nCMD [\"python\", \"/app/main.py\"]",
+      "quiz_question": "Docker Container ile klasik Sanal Makine (Virtual Machine) arasındaki en önemli fark nedir?",
+      "quiz_answer": "Sanal makine her uygulama için sıfırdan ağır bir işletim sistemi başlatırken, Docker ana bilgisayarın çekirdeğini paylaşarak çok daha az RAM ile saniyede açılır.",
+      "step_order": 15,
+      "keywords": [
+        "docker",
+        "container",
+        "dockerfile",
+        "kubernetes",
+        "k8s"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "redis-cache",
+      "title": "Önbellekleme (Caching & Redis) Nasıl Hız Kazandırır?",
+      "category": "Yazılım & Backend",
+      "difficulty": "2. Adım: Orta",
+      "analogy": "Sık aradığın 5 telefon numarasını her seferinde kütüphanedeki kalın telefon rehberine (Disk Veritabanı) yürüyüp bakmak yerine çalışma masanın üstündeki küçük post-it kağıdına (RAM / Redis) yazmaktır. Rehbere gitmek 10 dakika sürerse, masadaki kağıda bakmak 1 saniye sürer!",
+      "short_def": "Çok sık okunan ama nadir değişen verileri yavaş disk veritabanı yerine ultra hızlı RAM bellekte (Redis vb.) hazır tutma tekniğidir.",
+      "deep_dive": "Ana sayfa haber listesi veya popüler ürün fiyatları dakikada 100.000 kez soruluyorsa veritabanını çökertmemek için araya Redis önbelleği konur.",
+      "code_snippet": "// Önce hızlı RAM önbelleğine (Redis) bak:\nsonuc = redis.getir(\"gunun_manseti\");\nif (sonuc == YOK) {\n  sonuc = veritabanindan_oku(); // Yavaş diskten 1 kere oku\n  redis.kaydet(\"gunun_manseti\", sonuc, 300_saniye); // 5 dakikalığına RAM'e yaz!\n}",
+      "quiz_question": "Önbellekteki (Cache) veriyle asıl veritabanındaki veri ne zaman birbirinden farklı düşebilir?",
+      "quiz_answer": "Asıl veritabanındaki veri güncellendiğinde önbellekteki eski kopyayı silmeyi/güncellemeyi (Cache Invalidation) unutursak kullanıcılar eski veriyi görür.",
+      "step_order": 16,
+      "keywords": [
+        "redis",
+        "cache",
+        "caching"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "rust-memory-safety",
+      "title": "C/C++ Bellek Hataları ve Rust Dilinin Sahiplik (Ownership) Devrimi",
+      "category": "Sistem Programlama",
+      "difficulty": "2. Adım: Orta",
+      "analogy": "C/C++ keskin ama korumasız bir testere gibidir: çok hızlıdır ama dalgınlıkla kendi parmağını kesebilirsin (silinmiş belleği okuma, dizinin dışına taşma). Java/Python koruyucu eldiven takar ama arkada sürekli ortalığı süpüren bir temizlikçi (Garbage Collector) çalıştığı için anlık yavaşlar. Rust ise testereye 'parmağın yaklaşırsa hiç çalışmayan akıllı sensör' takar: temizlikçi yükü olmadan C hızında çalışır, bellek hatası varsa kodu daha derlerken reddeder!",
+      "short_def": "Çöp toplayıcı (Garbage Collector) yavaşlığı olmadan, bellek sızıntılarını ve güvenlik açıklarını derleme aşamasında kurallarla (Ownership / Borrow Checker) engelleyen modern sistem dilidir.",
+      "deep_dive": "Hem Linux çekirdeğinde, hem yüksek performanslı backend/GPU yazılımlarında hem de mikrodenetleyicilerde (`no_std`) C/C++'ın en güçlü tamamlayıcısı haline geldi.",
+      "code_snippet": "fn main() {\n    let veri = String::from(\"Merhaba\");\n    let yeni_sahip = veri; // Sahiplik devredildi!\n    // println!(\"{}\", veri); -> DERLEYİCİ HATASI! Eski değişkenle yanlış erişimi anında yakalar.\n}",
+      "quiz_question": "Dünyadaki büyük siber güvenlik açıklarının yaklaşık %70'inin Rust gibi bellek güvenli dillerle önlenebileceği söylenir. Bu açıkların kaynağı nedir?",
+      "quiz_answer": "Buffer Overflow (bellek taşması) ve Use-After-Free (iade edilmiş belleği tekrar kullanma) gibi C/C++ bellek yönetimi hatalarıdır.",
+      "step_order": 17,
+      "keywords": [
+        "rust",
+        "no_std",
+        "memory safety",
+        "c++"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "gpu-cuda-parallel",
+      "title": "CPU vs GPU (Ekran Kartı) ve CUDA Paralel Hesaplama",
+      "category": "Bilgisayar Mimarisi",
+      "difficulty": "2. Adım: Orta",
+      "analogy": "CPU (İşlemci) 8 tane dahi profesör gibidir: karmaşık mantık sorularını çok hızlı çözerler. GPU (Ekran kartı) ise aynı anda toplama-çarpma yapabilen 10.000 ilkokul öğrencisi gibidir! Bir tarladaki 10 milyon elmayı tek tek boyamak gerektiğinde (görüntü işleme ve Yapay Zeka matris çarpımı) 10.000 öğrenci 8 profesörü yüzlerce kat geride bırakır. CUDA ise bu 10.000 öğrenciye iş dağıtan programlama dilidir.",
+      "short_def": "Binlerce küçük çekirdekle aynı işlemi milyonlarca veriye aynı anda uygulayan donanıma GPU; Nvidia GPU'ları yapay zeka ve bilimsel hesaplama için kodlama altyapısına CUDA denir.",
+      "deep_dive": "Modern yapay zeka devriminin (ChatGPT, görüntü tanıma) patlama sebebi algoritmaların CPU yerine GPU/NPU matris çekirdeklerinde paralel koşturulmasıdır.",
+      "code_snippet": "// CPU: 1 milyon sayıyı sırayla tek tek toplar (1.000.000 adım)\nfor (int i=0; i<1000000; i++) c[i] = a[i] + b[i];\n\n// GPU (CUDA Kernel): Binlerce çekirdek her i indeksini AYNI ANDA toplar!\nint i = blockIdx.x * blockDim.x + threadIdx.x;\nc[i] = a[i] + b[i];",
+      "quiz_question": "İşletim sistemi yönetimi ve karmaşık `if-else` kararları için GPU mu daha iyidir yoksa CPU mu?",
+      "quiz_answer": "CPU çok daha iyidir! GPU sadece aynı matematiksel işlemin binlerce veriye aynı anda (paralel) uygulandığı durumlarda üstündür.",
+      "step_order": 18,
+      "keywords": [
+        "gpu",
+        "cuda",
+        "nvidia",
+        "npu",
+        "simd",
+        "pytorch"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "llm-rag-agent",
+      "title": "LLM, RAG ve Otonom Yapay Zeka Agent'ı Nasıl Çalışır?",
+      "category": "Yapay Zeka & LLM",
+      "difficulty": "2. Adım: Orta",
+      "analogy": "Tek başına bir Büyük Dil Modeli (LLM), kütüphaneden mezun olmuş ama dış dünyayla bağlantısı olmayan bilgili bir öğrencidir; bugünkü haberi veya senin özel ders notunu bilmez, sorarsan uydurabilir (halüsinasyon). RAG, soru sormadan önce öğrencinin masasına ilgili kitabı açık koymaktır! AI Agent ise bu öğrenciye bir de bilgisayar/telefon (Araçlar - Tools) verip 'araştır, kodu çalıştır, hata çıkarsa düzelt ve sonucu getir' yetkisi vermektir.",
+      "short_def": "LLM metin/kod üreten yapay zeka modelidir; RAG modele dış belgelerden gerçek bilgi besleme tekniğidir; AI Agent ise hedefe ulaşmak için kendi başına araç/API çağırıp karar alan döngüsel yazılımdır.",
+      "deep_dive": "Şu an kullandığın bu mühendislik uygulaması da bir Agent örneğidir: kaynakları tarar, puanlar, çevirir ve öğrenme hafızana göre karar verir!",
+      "code_snippet": "1. Kullanıcı Hedef Verir\n2. Agent Düşünür -> Hangi Aracı Çağırayım? (Web Arama / Veritabanı / Kod Çalıştır)\n3. Aracın Sonucunu Okur -> Eksik varsa tekrar dener -> Doğrulanmış Çıktıyı Sunar",
+      "quiz_question": "Bir şirketin özel PDF kılavuzlarına göre doğru cevap veren bir yapay zeka yapmak için modeli sıfırdan eğitmek yerine ilk ne kullanılır?",
+      "quiz_answer": "RAG (Retrieval-Augmented Generation) kullanılır; PDF'ler aranabilir parçalara bölünür ve soruyla ilgili sayfa modele bağlam olarak verilir.",
+      "step_order": 19,
+      "keywords": [
+        "llm",
+        "rag",
+        "agent",
+        "agentic",
+        "yapay zeka",
+        "quantization",
+        "tinyml"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "cyber-cve-rce",
+      "title": "Siber Güvenlik Temeli: CVE, Zero-Day ve RCE Nedir?",
+      "category": "Siber Güvenlik",
+      "difficulty": "1. Adım: Temel",
+      "analogy": "Evin arka penceresinin kilidinin fabrikasyon bozuk olduğunu üretici dahil kimse bilmiyorsa ve hırsız bunu ilk kez keşfedip girdiyse buna Zero-Day (yama için üreticinin 0 günü oldu!) denir. Keşfedilen bu bozuk kilide polis kayıtlarında verilen resmi dosya numarasına `CVE-2026-...` denir. Hırsız sadece içeri bakmakla kalmayıp evdeki televizyonu ve ocağı uzaktan çalıştırabiliyorsa buna RCE (Remote Code Execution - Uzaktan Kod Çalıştırma) denir ki en tehlikeli açıktır!",
+      "short_def": "Zero-Day henüz yaması olmayan güvenlik açığıdır; CVE açıkların küresel kimlik numarasıdır; RCE ise saldırganın hedef sunucu veya cihazda uzaktan kendi komutlarını çalıştırabilmesi zafiyetidir.",
+      "deep_dive": "İyi bir yazılım veya gömülü sistem mühendisi kullanıcıdan gelen hiçbir veriye körü körüne güvenmez (boyut ve yetki kontrolü yapar) ve kullandığı kütüphanelerin CVE güncellemelerini takip eder.",
+      "code_snippet": "// TEHLİKELİ: Kullanıcının girdiği metni doğrudan sistem komutuna yapıştırmak (Command Injection / RCE!)\nsystem(\"ping \" + kullanici_girdisi); // Kullanıcı '8.8.8.8; rm -rf /' yazarsa felaket olur!",
+      "quiz_question": "Bir haberde 'Docker imajında Kimlik Doğrulama Öncesi (Pre-Auth) Kritik RCE açığı bulundu' yazıyorsa bu ne anlama gelir?",
+      "quiz_answer": "Saldırganın hiçbir şifre veya kullanıcı adı bilmesine gerek kalmadan internet üzerinden o sunucuya bağlanıp kendi zararlı kodunu çalıştırabileceği anlamına gelir.",
+      "step_order": 20,
+      "keywords": [
+        "cve-",
+        "zero-day",
+        "rce",
+        "vulnerability",
+        "siber güvenlik",
+        "cybersecurity",
+        "oauth",
+        "jwt"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    },
+    {
+      "term_key": "kafka-grpc-wasm-ebpf",
+      "title": "Modern Sistem Mimarisi: Kafka, gRPC, WASM ve eBPF",
+      "category": "Sistem & Backend",
+      "difficulty": "3. Adım: İleri",
+      "analogy": "gRPC servislerin ağır JSON mektupları yerine sıkıştırılmış telgrafla çok hızlı konuşmasıdır. Kafka servislerin birbirini telefonda beklemek yerine dev bir mesaj panosuna sırayla not bırakmasıdır. WASM C++/Rust kodunun tarayıcı içinde güvenli kutuda ışık hızında koşmasıdır. eBPF ise Linux çekirdeğini ameliyat etmeden içine güvenli mikro-kamera yerleştirmektir.",
+      "short_def": "Büyük ölçekli dağıtık sistemlerde ve bulut altyapılarında yüksek hız, düşük gecikme ve çekirdek seviyesi gözlem sağlayan dört modern mühendislik yapıtaşıdır.",
+      "deep_dive": "Temelleri (HTTP, SQL, Linux, C/Rust) oturttuktan sonra büyük teknoloji şirketlerinin sistem tasarımı yazılarında en çok karşılaşacağın ileri seviye araçlardır.",
+      "code_snippet": "Mikroservis A ──[gRPC / Protobuf (Hızlı İkili Çağrı)]──▶ Mikroservis B\nSensör Akışı  ──[Apache Kafka (Milyon/sn Olay Kuyruğu)]──▶ Analiz Motoru",
+      "quiz_question": "Saniyede 500.000 IoT sensör verisi gelirken veritabanı o hızda yazamıyorsa verileri kaybetmemek için araya hangi mimari bileşen konur?",
+      "quiz_answer": "Apache Kafka gibi bir mesaj/olay kuyruğu konur; veriler kuyrukta güvenle tamponlanır ve veritabanı kendi hızında sırayla işler.",
+      "step_order": 21,
+      "keywords": [
+        "kafka",
+        "grpc",
+        "protobuf",
+        "wasm",
+        "webassembly",
+        "ebpf",
+        "zero-copy"
+      ],
+      "source_type": "builtin",
+      "is_learned": false,
+      "learned_at": null,
+      "last_seen_date": null,
+      "last_article_title": null,
+      "last_article_url": null
+    }
+  ],
+  "articles": [
+    {
+      "id": "cb84f7125788839b",
+      "title": "XIAO CH32X035 – Küçük, bir dolarlık USB-C RISC-V geliştirme kartı",
+      "original_title": "XIAO CH32X035 – A tiny, one-dollar USB-C RISC-V development board",
+      "url": "https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.cnx-software.com%2F2026%2F12%2F27%2Fxiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board%2F",
+      "source_name": "CNX Software Embedded",
+      "source_domain": "cnx-software.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Sun, 27 Dec 2026 04:58:37 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 91.5,
+      "tldr_summary": "Seeed Studio şimdiye kadarki en ucuz XIAO anakartını piyasaya sürdü: XIAO CH32X035. Bir dolarlık kartta 48 MHz WCH CH32X035 RISC-V mikro denetleyici, 18 GPIO, yerel bir USB-C bağlantı noktası, pil voltajı izleme ve programlanabilir bir...",
+      "beginner_guide": "Sıfırdan Kavrayalım (RISC-V Nedir?): Telefonlarımızda ARM, bilgisayarlarımızda Intel/AMD işlemci mimarisi vardır ama bunlar kapalı ve lisanslıdır. RISC-V ise açık kaynaklı, telifsiz bir işlemci mimarisidir. Hem 1 dolarlık küçük geliştirme kartlarında hem de Türkiye'nin yerli çip projelerinde hızla yayılmasının sebebi herkesin özgürce üretip özelleştirebilmesidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Risc-V, STM32): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (CNX Software Embedded).",
+        "Anahtar Teknolojiler: Embedded, Risc-V, STM32, ESP32, Rp2350, Microcontroller.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "mcu-vs-mpu",
+        "risc-v-fpga"
+      ],
+      "tags": [
+        "Embedded",
+        "Risc-V",
+        "STM32",
+        "ESP32",
+        "Rp2350",
+        "Microcontroller"
+      ],
+      "days_old": 0,
+      "effective_score": 91.5
+    },
+    {
+      "id": "f2524a0b96b39a73",
+      "title": "Zephyr Projesi, Büyüyen Ekosistemle On Yıllık Açık Kaynak İnovasyonu Temeline İnşa Ediyor",
+      "original_title": "Zephyr Project Builds on a Decade of Open Source Innovation with a Growing Ecosystem",
+      "url": "https://www.zephyrproject.org/zephyr-project-builds-on-a-decade-of-open-source-innovation-with-a-growing-ecosystem/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.zephyrproject.org%2Fzephyr-project-builds-on-a-decade-of-open-source-innovation-with-a-growing-ecosystem%2F",
+      "source_name": "Zephyr RTOS Blog",
+      "source_domain": "zephyrproject.org",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Sun, 06 Dec 2026 02:00:56 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 88.7,
+      "tldr_summary": "Zephyr, Açık Kaynak Zirvesi Japonya'da 10. yılını kutlarken, yeni üyeler ve genişletilmiş RTOS yetenekleri açık kaynak gömülü ekosistemi güçlendiriyor Özet Zephyr Projesi, beş yeni üyeyi ağırlıyor...",
+      "beginner_guide": "Sıfırdan Kavrayalım (RTOS Nedir?): Küçük çiplerde başlangıçta tek bir sonsuz döngü (while) içinde kod yazılır. Ancak iş büyüyüp aynı anda hem ekran hem Wi-Fi hem motor kontrolü gerekince araya RTOS (Gerçek Zamanlı İşletim Sistemi) konur. RTOS, en kritik görevin milisaniyesi şaşmadan tam zamanında çalışmasını ve görevlerin birbirinin belleğini bozmamasını sağlar.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, RTOS, Zephyr): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Zephyr RTOS Blog).",
+        "Anahtar Teknolojiler: Embedded, RTOS, Zephyr, Open Source, Cybersecurity.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "rtos",
+        "zephyr-device-tree"
+      ],
+      "tags": [
+        "Embedded",
+        "RTOS",
+        "Zephyr",
+        "Open Source",
+        "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 88.7
+    },
+    {
+      "id": "611e3ec77d63d369",
+      "title": "BeagleY-AI TI AM67A SBC, Thames açık kaynaklı NPU sürücüsünü kazandı",
+      "original_title": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver",
+      "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.cnx-software.com%2F2026%2F12%2F24%2Fbeagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver%2F",
+      "source_name": "CNX Software Embedded",
+      "source_domain": "cnx-software.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Thu, 24 Dec 2026 10:13:22 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 88.2,
+      "tldr_summary": "Tomeu Vizoso, birkaç yıldır Rockchip RK3588 ve Amlogic A311'de bulunan hızlandırıcılar için açık kaynaklı NPU sürücüleri üzerinde çalışıyor. Thames adlı son projesi, 4 TOPS'a (2x C7x DSP...) açık kaynaklı bir NPU sürücüsü getiriyor.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Gömülü Sistem Odağı (Firmware, Frontend, Python): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (CNX Software Embedded).",
+        "Anahtar Teknolojiler: Firmware, Frontend, Python, C++, NPU, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "gpu-cuda-parallel"
+      ],
+      "tags": [
+        "Firmware",
+        "Frontend",
+        "Python",
+        "C++",
+        "NPU",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 88.2
+    },
+    {
+      "id": "b7d2c36f1c5080ec",
+      "title": "Zephyr, USB, HDMI ve grvl ile STM32 kartında PC benzeri tak ve çalıştır deneyimi",
+      "original_title": "A PC-like plug-and-play experience on an STM32 board with Zephyr, USB, HDMI and grvl",
+      "url": "https://www.zephyrproject.org/a-pc-like-plug-and-play-experience-on-an-stm32-board-with-zephyr-usb-hdmi-and-grvl/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.zephyrproject.org%2Fa-pc-like-plug-and-play-experience-on-an-stm32-board-with-zephyr-usb-hdmi-and-grvl%2F",
+      "source_name": "Zephyr RTOS Blog",
+      "source_domain": "zephyrproject.org",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Thu, 17 Dec 2026 05:00:31 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 88.1,
+      "tldr_summary": "Zephyr Projesinin Platin üyesi olan Antmicro, Zephyr RTOS'u yıllardır geliştiriyor, mevcut işlevlerini iyileştiriyor ve yeni özellikler için destek ekliyor. Son zamanlarda Antmicro, Zephyr'de USB desteğini tanıttı.",
+      "beginner_guide": "Sıfırdan Kavrayalım (RTOS Nedir?): Küçük çiplerde başlangıçta tek bir sonsuz döngü (while) içinde kod yazılır. Ancak iş büyüyüp aynı anda hem ekran hem Wi-Fi hem motor kontrolü gerekince araya RTOS (Gerçek Zamanlı İşletim Sistemi) konur. RTOS, en kritik görevin milisaniyesi şaşmadan tam zamanında çalışmasını ve görevlerin birbirinin belleğini bozmamasını sağlar.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, RTOS, Zephyr): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Zephyr RTOS Blog).",
+        "Anahtar Teknolojiler: Embedded, RTOS, Zephyr, STM32.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "mcu-vs-mpu",
+        "rtos",
+        "zephyr-device-tree"
+      ],
+      "tags": [
+        "Embedded",
+        "RTOS",
+        "Zephyr",
+        "STM32"
+      ],
+      "days_old": 0,
+      "effective_score": 88.1
+    },
+    {
+      "id": "ec0ff306c0b89002",
+      "title": "Antmicro'nun Renode Zephyr ve U-Boot Kontrol Panellerindeki iyileştirmeler: 1000 desteklenen platform ve güncellenmiş kullanıcı arayüzü",
+      "original_title": "Improvements to Antmicro’s Renode Zephyr and U-Boot Dashboards: 1000 supported platforms and updated UI",
+      "url": "https://www.zephyrproject.org/improvements-to-antmicros-renode-zephyr-and-u-boot-dashboards-1000-supported-platforms-and-updated-ui/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.zephyrproject.org%2Fimprovements-to-antmicros-renode-zephyr-and-u-boot-dashboards-1000-supported-platforms-and-updated-ui%2F",
+      "source_name": "Zephyr RTOS Blog",
+      "source_domain": "zephyrproject.org",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Thu, 10 Dec 2026 05:00:03 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 87.5,
+      "tldr_summary": "Bu bloga Zephyr Projesi'nin ekosistem üyesi Antmicro katkıda bulunmuştur. Antmicro'nun Renode simülasyon çerçevesi, çeşitli platformlar ve mimarilere yönelik geniş desteğinin yanı sıra, aşağıdakiler için gelişmiş yetenekler sağlar:",
+      "beginner_guide": "Sıfırdan Kavrayalım (RTOS Nedir?): Küçük çiplerde başlangıçta tek bir sonsuz döngü (while) içinde kod yazılır. Ancak iş büyüyüp aynı anda hem ekran hem Wi-Fi hem motor kontrolü gerekince araya RTOS (Gerçek Zamanlı İşletim Sistemi) konur. RTOS, en kritik görevin milisaniyesi şaşmadan tam zamanında çalışmasını ve görevlerin birbirinin belleğini bozmamasını sağlar.",
+      "why_it_matters": "Gömülü Sistem Odağı (RTOS, Zephyr, Device Tree): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Zephyr RTOS Blog).",
+        "Anahtar Teknolojiler: RTOS, Zephyr, Device Tree, U-Boot.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "zephyr-device-tree",
+        "priority-inversion-misra"
+      ],
+      "tags": [
+        "RTOS",
+        "Zephyr",
+        "Device Tree",
+        "U-Boot"
+      ],
+      "days_old": 0,
+      "effective_score": 87.5
+    },
+    {
+      "id": "310b276f857c8a6d",
+      "title": "Waveshare ESP32-P4-WIFI6-DB kartı çift bantlı WiFi 6 kazanır, isteğe bağlı dokunmatik ekran, kamera ve hoparlörle birlikte gönderilir",
+      "original_title": "Waveshare ESP32-P4-WIFI6-DB board gains dual-band WiFi 6, ships with optional touch display, camera, and speaker",
+      "url": "https://www.cnx-software.com/2026/12/23/waveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.cnx-software.com%2F2026%2F12%2F23%2Fwaveshare-esp32-p4-wifi6-db-board-gains-dual-band-wifi-6-ships-with-optional-touch-display-camera-and-speaker%2F",
+      "source_name": "CNX Software Embedded",
+      "source_domain": "cnx-software.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Wed, 23 Dec 2026 10:14:37 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 82.4,
+      "tldr_summary": "Waveshare ESP32-P4-WIFI6-DB, ESP32-C6 modülünü çift bantlı WiFi 6, Bluetooth 5.0 LE ve 802.15.4 (Zigbee/Thread) bağlantısı sunan bir ESP32-C5 modülüyle değiştiren önceki ESP32-P4-WIFI6 kartına yapılan bir yükseltmedir. Yönetim kurulu da...",
+      "beginner_guide": "Sıfırdan Kavrayalım (RISC-V Nedir?): Telefonlarımızda ARM, bilgisayarlarımızda Intel/AMD işlemci mimarisi vardır ama bunlar kapalı ve lisanslıdır. RISC-V ise açık kaynaklı, telifsiz bir işlemci mimarisidir. Hem 1 dolarlık küçük geliştirme kartlarında hem de Türkiye'nin yerli çip projelerinde hızla yayılmasının sebebi herkesin özgürce üretip özelleştirebilmesidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Risc-V, ESP32, Microcontroller): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (CNX Software Embedded).",
+        "Anahtar Teknolojiler: Risc-V, ESP32, Microcontroller.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "mcu-vs-mpu",
+        "risc-v-fpga"
+      ],
+      "tags": [
+        "Risc-V",
+        "ESP32",
+        "Microcontroller"
+      ],
+      "days_old": 0,
+      "effective_score": 82.4
+    },
+    {
+      "id": "88c265cc891ad092",
+      "title": "Ordinary Rust, elle ayarlanmış CUDA'yı Nvidia GPU'larda %18'e kadar yendi - ancak bir sorun var",
+      "original_title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch",
+      "url": "https://thenewstack.io/rust-beats-cuda-gpus/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthenewstack.io%2Frust-beats-cuda-gpus%2F",
+      "source_name": "The New Stack (Backend & Cloud)",
+      "source_domain": "thenewstack.io",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Wed, 23 Dec 2026 22:25:48 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 79.0,
+      "tldr_summary": "Çarşamba günü VectorWare, Nvidia GPU'larda sıradan Rust kodunu çalıştırmak için ilk performans ölçütlerini yayınladı. Girişim, Post Ordinary Rust'ın elle ayarlanmış CUDA'yı Nvidia GPU'larda %18'e kadar yendiğini söylüyor - ancak bir...",
+      "beginner_guide": "Sıfırdan Kavrayalım (GPU & CUDA Mantığı): Normal işlemci (CPU) az sayıda güçlü çekirdekle işleri sırayla çözerken, ekran kartı (GPU) binlerce küçük çekirdekle binlerce matematik işlemini aynı anda paralel yapar. CUDA, ekran kartına oyun grafiği yerine yapay zeka ve bilimsel hesaplama yaptırmak için kullanılan programlama altyapısıdır.",
+      "why_it_matters": "Yazılım & Backend Odağı (RUST, Open Source, CUDA): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (The New Stack (Backend & Cloud)).",
+        "Anahtar Teknolojiler: RUST, Open Source, CUDA.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "rust-memory-safety",
+        "gpu-cuda-parallel"
+      ],
+      "tags": [
+        "RUST",
+        "Open Source",
+        "CUDA"
+      ],
+      "days_old": 0,
+      "effective_score": 79.0
+    },
+    {
+      "id": "6ca2fb9335c3d83c",
+      "title": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık imza - TRT Haber",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajlXSFZ2WXFIaUdMd2RCaDlETUVHM2dTSm9fSGQxV2VPeU9tS01Wdnk4Z2hJVHdQSnZpTmg3RFQ4TkJTdl9lRTBjUENpTk5fMjJHcHdZYk0yVFpsQ3RkWndhZ1hPeTR5VHNRYWttTFpUdm1WVmQ1WnJTNFluQ1lQaGNQLU8yUk9TTm1UVlgwOWRRRTQ3SklrOXI3ZzR2b1B2ZGFJVQ?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajlXSFZ2WXFIaUdMd2RCaDlETUVHM2dTSm9fSGQxV2VPeU9tS01Wdnk4Z2hJVHdQSnZpTmg3RFQ4TkJTdl9lRTBjUENpTk5fMjJHcHdZYk0yVFpsQ3RkWndhZ1hPeTR5VHNRYWttTFpUdm1WVmQ1WnJTNFluQ1lQaGNQLU8yUk9TTm1UVlgwOWRRRTQ3SklrOXI3ZzR2b1B2ZGFJVQ?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Mon, 28 Dec 2026 06:19:00 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 78.3,
+      "tldr_summary": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık imza TRT Haber",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan, TUSAŞ): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan, TUSAŞ.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan",
+        "TUSAŞ"
+      ],
+      "days_old": 0,
+      "effective_score": 78.3
+    },
+    {
+      "id": "0fcd6ad9eb635cb7",
+      "title": "ASELSAN ve TUSAŞ arasında 549,3 milyon dolarlık sözleşmeler imzalandı - Anadolu Ajansı",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRDl4QzlWaHNfZW8xZDI0MHAxNHlRNEU0VzFXSkJxcFJlOEc2RGNEamVJSXROd0oweDhwYlFTa0NvT3lXc0VBUUpIMGk0bEtFcVdja0N5WWZ0eWF3RnZWenhueTZ2NFJIdGkxWHMwMk1lZDlycEstM0RCTTlVWEZWY0JaRDA2RldMeGU0WDNQRHdKX3dHVkpkWUhoUGlIRHQzQ3pDek9RamVQNy1rQmVmR28wbTl3amlIUkE?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRDl4QzlWaHNfZW8xZDI0MHAxNHlRNEU0VzFXSkJxcFJlOEc2RGNEamVJSXROd0oweDhwYlFTa0NvT3lXc0VBUUpIMGk0bEtFcVdja0N5WWZ0eWF3RnZWenhueTZ2NFJIdGkxWHMwMk1lZDlycEstM0RCTTlVWEZWY0JaRDA2RldMeGU0WDNQRHdKX3dHVkpkWUhoUGlIRHQzQ3pDek9RamVQNy1rQmVmR28wbTl3amlIUkE?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Mon, 28 Dec 2026 06:33:18 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 78.3,
+      "tldr_summary": "ASELSAN ve TUSAŞ arasında 549,3 milyon dolarlık sözleşmeler imzalandı Anadolu Ajansı",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan, TUSAŞ): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan, TUSAŞ.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan",
+        "TUSAŞ"
+      ],
+      "days_old": 0,
+      "effective_score": 78.3
+    },
+    {
+      "id": "e359612d1ce5235c",
+      "title": "Aselsan ile TUSAŞ arasında 549,3 milyon dolarlık sözleşme - Bloomberght",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHJtdm5URVhwVVdLNlZtUjVIUTE2cjdYY3hhcUw2QzFRdkVtNzBwV0g1VTNCSnN4V241bFV2d1NDMFVJQzdLSC1RdVZORVhWSFZQM1d4SlkyaDUtLTFQZFlfWlU5SS1fLTRMZzJiLWJ0WllzQTdmbEpESDZ2ZVYxY2dQY0hfM1I5VWstUGpDQUhhbmJOck13?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHJtdm5URVhwVVdLNlZtUjVIUTE2cjdYY3hhcUw2QzFRdkVtNzBwV0g1VTNCSnN4V241bFV2d1NDMFVJQzdLSC1RdVZORVhWSFZQM1d4SlkyaDUtLTFQZFlfWlU5SS1fLTRMZzJiLWJ0WllzQTdmbEpESDZ2ZVYxY2dQY0hfM1I5VWstUGpDQUhhbmJOck13?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Mon, 28 Dec 2026 06:24:34 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 78.3,
+      "tldr_summary": "Aselsan ile TUSAŞ arasında 549,3 milyon dolarlık sözleşme Bloomberght",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan, TUSAŞ): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan, TUSAŞ.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan",
+        "TUSAŞ"
+      ],
+      "days_old": 0,
+      "effective_score": 78.3
+    },
+    {
+      "id": "5eaf86df89a8d101",
+      "title": "Bend 2: Yüksek Lisanslar için CPU'lara ve GPU'lara Sorunsuz Bir Şekilde Derlenen Yalın Benzeri Kanıtlara Sahip Yeni Bir Hızlı Dil",
+      "original_title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+      "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fbend-formal-autoresearch-loops%2F",
+      "source_name": "InfoQ (Yazılım Mimarisi)",
+      "source_domain": "infoq.com",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Sun, 27 Dec 2026 11:18:00 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 76.5,
+      "tldr_summary": "İşlevsel programlama araştırmacısı Victor Taelin, SF Lean Meetup'ta Bend 2'yi sundu. Bend 2, minimum maliyetle doğrudan yerel makine koduna veya GPU çekirdeklerine derleyen, otomatik paralelliğe sahip Python benzeri bir dildir.",
+      "beginner_guide": "Sıfırdan Kavrayalım (GPU & CUDA Mantığı): Normal işlemci (CPU) az sayıda güçlü çekirdekle işleri sırayla çözerken, ekran kartı (GPU) binlerce küçük çekirdekle binlerce matematik işlemini aynı anda paralel yapar. CUDA, ekran kartına oyun grafiği yerine yapay zeka ve bilimsel hesaplama yaptırmak için kullanılan programlama altyapısıdır.",
+      "why_it_matters": "Yazılım & Backend Odağı (Python, CUDA, Kernel): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (InfoQ (Yazılım Mimarisi)).",
+        "Anahtar Teknolojiler: Python, CUDA, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "gpu-cuda-parallel"
+      ],
+      "tags": [
+        "Python",
+        "CUDA",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 76.5
+    },
+    {
+      "id": "862b25b857223727",
+      "title": "Ajansal yapay zeka esnekliği, SRE yangınla mücadeleyi otomatikleştirmekten fazlasını gerektirir",
+      "original_title": "Agentic AI resilience requires more than automating SRE firefighting",
+      "url": "https://thenewstack.io/agentic-ai-sre-resilience/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthenewstack.io%2Fagentic-ai-sre-resilience%2F",
+      "source_name": "The New Stack (Backend & Cloud)",
+      "source_domain": "thenewstack.io",
+      "region": "GLOBAL",
+      "category": "ai_data",
+      "published_at": "Wed, 23 Dec 2026 15:00:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 76.5,
+      "tldr_summary": "Site güvenilirliği mühendisliği için yapay zekanın kullanılması - AI SRE - Ajans sonrası AI esnekliği, SRE yangınla mücadeleyi otomatikleştirmekten daha fazlasını gerektirir, ilk olarak The New Stack'te ortaya çıktı.",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Artificial Intelligence, Machine Learning, AGENT): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (The New Stack (Backend & Cloud)).",
+        "Anahtar Teknolojiler: Artificial Intelligence, Machine Learning, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 76.5
+    },
+    {
+      "id": "caecc4182225a43c",
+      "title": "MPU'lar Güvenlik Açısından Kritik Görevleri Koruyor, Ancak Yapay Zeka Hızlandırıcılarla Mücadele Ediyor, Yapay Zeka Tarafından Oluşturulan Kod MISRA C İhlallerini Ortadan Kaldırıyor: Gömülü Hafta İçgörüleri",
+      "original_title": "MPUs Protect Safety-Critical Tasks but Struggle With AI Accelerators, AI-Generated Code Cuts MISRA C Violations: Embedded Week Insights",
+      "url": "https://www.embedded.com/mpus-protect-safety-critical-tasks-but-struggle-with-ai-accelerators-ai-generated-code-cuts-misra-c-violations-embedded-week-insights/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Fmpus-protect-safety-critical-tasks-but-struggle-with-ai-accelerators-ai-generated-code-cuts-misra-c-violations-embedded-week-insights%2F",
+      "source_name": "Embedded.com",
+      "source_domain": "embedded.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Fri, 18 Dec 2026 20:30:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 75.3,
+      "tldr_summary": "İşte bu haftanın mutlaka okunması gereken makalelerinin bir özeti: Bellek Koruma Birimleri Nasıl Çalışır ve Nerede Yetersiz Kalırlar, Yapay Zeka Tarafından Oluşturulan Kod MISRA C İhlallerini Önler ve daha fazlası. Ayrıca Haber...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, AGENT): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
+        "Anahtar Teknolojiler: Embedded, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "priority-inversion-misra",
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Embedded",
+        "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 75.3
+    },
+    {
+      "id": "fa1247e5a5aa6a6a",
+      "title": "2026'da Kodlama Ajanlarıyla Yaptıklarım",
+      "original_title": "What I’ve Done With Coding Agents in 2026",
+      "url": "https://embeddedartistry.com/blog/2026/12/16/what-ive-done-with-coding-agents-in-2026/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fembeddedartistry.com%2Fblog%2F2026%2F12%2F16%2Fwhat-ive-done-with-coding-agents-in-2026%2F",
+      "source_name": "Embedded Artistry",
+      "source_domain": "embeddedartistry.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 74.7,
+      "tldr_summary": "16 Aralık 2026, Phillip JohnstonYıl sonu, düşünmek için her zaman harika bir zamandır. Belki de bu yılki en büyük değişiklik (aslında Kasım 2025'ten bu yana), kodlama ajanlarının yaygın olarak benimsenmesi ve bunların artması oldu...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, AGENT): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded Artistry).",
+        "Anahtar Teknolojiler: Embedded, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Embedded",
+        "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 74.7
+    },
+    {
+      "id": "46c7cc2a346a8b7b",
+      "title": "Döngülü Ağırlık-Uzay Programlaması: Uzun Algoritmik Muhakeme için Yüksek Lisans Yazılı Transformatörler",
+      "original_title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Farxiv.org%2Fabs%2F2612.41432v1",
+      "source_name": "arXiv (Yazılım, AI & Mimari)",
+      "source_domain": "arxiv.org",
+      "region": "GLOBAL",
+      "category": "ai_data",
+      "published_at": "2026-12-24T18:56:31Z",
+      "first_seen_date": "2026-12-28",
+      "score": 74.3,
+      "tldr_summary": "Büyük dil modelleri (LLM'ler), bir algoritmayı metinde kendi başlarına yürütebileceklerinden çok daha iyi açıklayabilir. Bunun yerine, Yüksek Lisans'tan algoritmanın tek bir adımını bir bloğun ağırlıklarına yazmasını istiyoruz ve...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (LLM, Transformer): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (arXiv (Yazılım, AI & Mimari)).",
+        "Anahtar Teknolojiler: LLM, Transformer.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "LLM",
+        "Transformer"
+      ],
+      "days_old": 0,
+      "effective_score": 74.3
+    },
+    {
+      "id": "f621850955bbc8e7",
+      "title": "GCC Yüksek Lisans Becerileri Açık Kaynak Derleyici Geliştiricilerine Yardımcı Olacak",
+      "original_title": "GCC LLM Skills To Help Open-Source Compiler Developers",
+      "url": "https://www.phoronix.com/news/GCC-LLM-Skills",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FGCC-LLM-Skills",
+      "source_name": "Phoronix (Linux & Donanım)",
+      "source_domain": "phoronix.com",
+      "region": "GLOBAL",
+      "category": "ai_data",
+      "published_at": "Sun, 27 Dec 2026 08:17:55 -0500",
+      "first_seen_date": "2026-12-28",
+      "score": 74.3,
+      "tldr_summary": "Mevcut GCC AI politikası, LLM tarafından oluşturulan içeriğe sahip GNU Derleyici Koleksiyonuna \"yasal olarak önemli\" kod katkılarını engellese de, GCC geliştiricilerinin AI/LLM'leri kendi kişisel iş akışlarında kullanmasını engellemez...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Compiler, LLM): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Phoronix (Linux & Donanım)).",
+        "Anahtar Teknolojiler: Compiler, LLM.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Compiler",
+        "LLM"
+      ],
+      "days_old": 0,
+      "effective_score": 74.3
+    },
+    {
+      "id": "a135bd551a8ff944",
+      "title": "KAAN P1 Manşetlerde: Atina’da Endişe, Küresel Basında Övgü",
+      "original_title": "",
+      "url": "https://www.savunmasanayist.com/kaan-p1-mansetlerde-atinada-endise-kuresel-basinda-ovgu/",
+      "translated_url": "https://www.savunmasanayist.com/kaan-p1-mansetlerde-atinada-endise-kuresel-basinda-ovgu/",
+      "source_name": "SavunmaSanayiST (TR Savunma & Aviyonik)",
+      "source_domain": "savunmasanayist.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Fri, 25 Dec 2026 08:06:03 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 74.0,
+      "tldr_summary": "Türkiye’nin beşinci nesil Milli Muharip Uçağı KAAN’ın seri üretime en yakın konfigürasyona sahip yeni prototipi P1, Ankara semalarındaki ilk uçuşuyla dünya basınında geniş yankı uyandırdı. Özellikle Yunan medyası, uçuşu “Ege’de alarm:...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aviyonik, TUSAŞ): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (SavunmaSanayiST (TR Savunma & Aviyonik)).",
+        "Anahtar Teknolojiler: Aviyonik, TUSAŞ.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aviyonik",
+        "TUSAŞ"
+      ],
+      "days_old": 0,
+      "effective_score": 74.0
+    },
+    {
+      "id": "28f6ee0f4631670e",
+      "title": "Cloudflare Infire, Daha Verimli GPU Kullanımı için Tasarlanmış bir Rust Çıkarım Motorudur",
+      "original_title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fcloudflare-infire-rust-inference%2F",
+      "source_name": "InfoQ (Yazılım Mimarisi)",
+      "source_domain": "infoq.com",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Sat, 26 Dec 2026 10:00:00 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 73.8,
+      "tldr_summary": "Cloudflare açık kaynaklı Infire, GPU kullanımını iyileştirmek, çıkarım maliyetlerini azaltmak ve gecikmeden ödün vermeden verimi artırmak amacıyla Workers AI için oluşturulmuş Rust tabanlı bir LLM çıkarım motorudur. Her ne kadar Infire...",
+      "beginner_guide": "Sıfırdan Kavrayalım (GPU & CUDA Mantığı): Normal işlemci (CPU) az sayıda güçlü çekirdekle işleri sırayla çözerken, ekran kartı (GPU) binlerce küçük çekirdekle binlerce matematik işlemini aynı anda paralel yapar. CUDA, ekran kartına oyun grafiği yerine yapay zeka ve bilimsel hesaplama yaptırmak için kullanılan programlama altyapısıdır.",
+      "why_it_matters": "Yazılım & Backend Odağı (RUST, LLM): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (InfoQ (Yazılım Mimarisi)).",
+        "Anahtar Teknolojiler: RUST, LLM.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "rust-memory-safety",
+        "gpu-cuda-parallel",
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "RUST",
+        "LLM"
+      ],
+      "days_old": 0,
+      "effective_score": 73.8
+    },
+    {
+      "id": "3062c83818b95abb",
+      "title": "Congatec Güvenli Uzaktan BIOS Güncelleme Platformunu Başlatıyor",
+      "original_title": "Congatec Launches Secure Remote BIOS Update Platform",
+      "url": "https://www.embedded.com/congatec-launches-secure-remote-bios-update-platform/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Fcongatec-launches-secure-remote-bios-update-platform%2F",
+      "source_name": "Embedded.com",
+      "source_domain": "embedded.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Wed, 23 Dec 2026 13:00:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 73.7,
+      "tldr_summary": "Congatec, aReady.IOT portföyünü, dağıtılmış gömülü sistemlerde güvenli uzaktan BIOS güncellemelerini yönetmek için tasarlanmış bir yazılım platformu olan conga-connect Core ile genişletiyor. Çözüm, OEM'leri ve sistem entegratörlerini...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Gömülü Sistem Mühendisliği): Gömülü sistemler, bilgisayar ekranı arkasında değil; sensörler, motorlar ve elektronik kartların içinde kısıtlı bellek ve enerjiyle çalışan özel amaçlı bilgisayar sistemleridir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Cybersecurity): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
+        "Anahtar Teknolojiler: Embedded, Cybersecurity.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Embedded",
+        "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 73.7
+    },
+    {
+      "id": "7e01fcc8550da87b",
+      "title": "Kaynak Koduyla Birlikte Yerleştirme Testlerinin Pratikleri",
+      "original_title": "Practicalities of Co-locating Tests with Source Code",
+      "url": "https://embeddedartistry.com/blog/2026/04/15/practicalities-of-co-locating-tests-with-source-code/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fembeddedartistry.com%2Fblog%2F2026%2F04%2F15%2Fpracticalities-of-co-locating-tests-with-source-code%2F",
+      "source_name": "Embedded Artistry",
+      "source_domain": "embeddedartistry.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Wed, 15 Apr 2026 19:14:34 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 73.7,
+      "tldr_summary": "15 Nisan 2026, Phillip Johnston Bu makale, gelişim alışkanlıklarımdaki değişimi anlatıyor. Eskiden varsayılan olarak yansıtılmış kaynak ve test ağaçlarını kullanıyordum ve şimdi testleri birlikte yerleştirme eğilimindeyim.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, SPI): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded Artistry).",
+        "Anahtar Teknolojiler: Embedded, SPI.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Embedded",
+        "SPI"
+      ],
+      "days_old": 0,
+      "effective_score": 73.7
+    },
+    {
+      "id": "acb43da75e900c48",
+      "title": "Rust 1.101.0 sürümü yayınlandı",
+      "original_title": "Rust version 1.101.0 released",
+      "url": "https://lwn.net/Articles/1116414/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Flwn.net%2FArticles%2F1116414%2F",
+      "source_name": "LWN.net (Linux & Kernel)",
+      "source_domain": "lwn.net",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Thu, 24 Dec 2026 16:03:22 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 73.5,
+      "tldr_summary": "Rust projesi dilin 1.101.0 sürümünü duyurdu. Dikkate değer değişiklikler arasında, derleyicinin optimizasyon ayarlarını işlev bazında değiştirmeye yönelik yeni açıklamalar ve gönderilen veriler için yeni bir SyncView sarmalayıcı türü...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Neden Rust Konuşuluyor?): C ve C++ çok hızlıdır ancak yazılımcı belleği yanlış yönetirse program çöker veya güvenlik açığı doğar. Rust dili ise ek bir yavaşlatıcı (Garbage Collector) kullanmadan C hızında çalışır ama bellek hatalarını daha kodu derlerken yakalayıp engeller.",
+      "why_it_matters": "Yazılım & Backend Odağı (RUST, Compiler): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (LWN.net (Linux & Kernel)).",
+        "Anahtar Teknolojiler: RUST, Compiler.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "rust-memory-safety"
+      ],
+      "tags": [
+        "RUST",
+        "Compiler"
+      ],
+      "days_old": 0,
+      "effective_score": 73.5
+    },
+    {
+      "id": "24b7cfa8dfbfcf12",
+      "title": "Floptini: Pico 2'de USB Disket Denetleyicisi",
+      "original_title": "Floptini: USB Floppy Controller on a Pico 2",
+      "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fhackaday.com%2F2026%2F12%2F27%2Ffloptini-usb-floppy-controller-on-a-pico-2%2F",
+      "source_name": "Hackaday",
+      "source_domain": "hackaday.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Mon, 28 Dec 2026 06:00:33 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 73.3,
+      "tldr_summary": "[Andrew Lynch]'in Floptini projesi, yalnızca tipik 34 pinli Shugart disket sürücülerini USB üzerinden PC'lere toplu depolama aygıtı olarak bağlamanın bir yolu olmayı vaat etmiyor, aynı zamanda …devamını oku",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Rp2350, PCB): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Hackaday).",
+        "Anahtar Teknolojiler: Rp2350, PCB.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Rp2350",
+        "PCB"
+      ],
+      "days_old": 0,
+      "effective_score": 73.3
+    },
+    {
+      "id": "7ee5f9a5a1a8573b",
+      "title": "Yapay zeka tehdidine karşı 100 yıllık teknoloji geri geliyor!",
+      "original_title": "",
+      "url": "https://www.technopat.net/2026/12/10/yapay-zeka-tehdidine-karsi-100-yillik-teknoloji-geri-geliyor/",
+      "translated_url": "https://www.technopat.net/2026/12/10/yapay-zeka-tehdidine-karsi-100-yillik-teknoloji-geri-geliyor/",
+      "source_name": "Technopat (TR Teknoloji & Yazılım)",
+      "source_domain": "technopat.net",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Thu, 10 Dec 2026 15:15:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 72.3,
+      "tldr_summary": "Fotoğrafçılık sektörünün köklü şirketlerinden Eastman Kodak, 2023 yılında sonlandırdığı mikrofilm üretimine yeniden başladığını duyurdu. Yapay zeka destekli siber saldırılar, fidye yazılımları ve dijital veri kayıplarına karşı fiziksel...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yazılım, Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Technopat (TR Teknoloji & Yazılım)).",
+        "Anahtar Teknolojiler: Yazılım, Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yazılım",
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 72.3
+    },
+    {
+      "id": "f3b85347f353b2a7",
+      "title": "Arka ucu olmayan günlük bir bulmaca: Herkes için her gün aynı üç renk",
+      "original_title": "A daily puzzle with no backend: same three colors for everyone, every day",
+      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/a-daily-puzzle-with-no-backend-same-three-colors-for-everyone-every-day-1g6m",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fleo_wong_12555ba8c901c8ce%2Fa-daily-puzzle-with-no-backend-same-three-colors-for-everyone-every-day-1g6m",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 08:47:46 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 71.9,
+      "tldr_summary": "Renk eşleştirme oyunumdaki günlük modun sunucusu yok. Veritabanı yok, cron yok, kimlik doğrulama yok.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Yazılım & Backend Odağı (Backend, Database): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: Backend, Database.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "http-rest-api",
+        "sql-acid-index"
+      ],
+      "tags": [
+        "Backend",
+        "Database"
+      ],
+      "days_old": 0,
+      "effective_score": 71.9
+    },
+    {
+      "id": "dd405041dbf38795",
+      "title": "Netflix, QCon AI NY 2026'da: Tek Altyapı, Her Model",
+      "original_title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fnetflix-ml-inference-platform%2F",
+      "source_name": "InfoQ (Yazılım Mimarisi)",
+      "source_domain": "infoq.com",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Sat, 26 Dec 2026 20:19:00 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 71.3,
+      "tldr_summary": "QCon AI New York 2026'da Netflix'ten Rajat Shah ve Fan Yang, makine öğrenimi çıkarımlarının 300'den fazla modelde saniyede yaklaşık bir milyon isteğe hizmet veren tek bir platformda beş yıl boyunca birleştirildiğini anlattı. Taşınmayı...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Geliştirme Kartı & Bellenim): Geliştirme kartları; işlemci, bellek, USB ve pinleri hazır lehimlenmiş eğitim/prototip devreleridir. Üzerine C/C++ veya Rust ile yazdığımız düşük seviyeli yazılıma 'Firmware' (Bellenim) denir. Fiziksel kart olmadan bilgisayar üzerinde bu çipleri simüle etmeye ise Renode/QEMU denir.",
+      "why_it_matters": "Yazılım & Backend Odağı (Backend, Kubernetes): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (InfoQ (Yazılım Mimarisi)).",
+        "Anahtar Teknolojiler: Backend, Kubernetes.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "http-rest-api",
+        "docker-container"
+      ],
+      "tags": [
+        "Backend",
+        "Kubernetes"
+      ],
+      "days_old": 0,
+      "effective_score": 71.3
+    },
+    {
+      "id": "55b19c528dea5b4f",
+      "title": "Microsoft, Çok Çekirdekli Sistemler İçin Linux Önyükleme Sürecini Optimize Etmeye Yardımcı Oluyor",
+      "original_title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-Workqueue",
+      "source_name": "Phoronix (Linux & Donanım)",
+      "source_domain": "phoronix.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Sat, 26 Dec 2026 18:11:06 -0500",
+      "first_seen_date": "2026-12-28",
+      "score": 71.3,
+      "tldr_summary": "Çok çekirdekli sunucuları veya VM'leri başlatırken Linux çekirdeğinin önyükleme sürecine yönelik en son mikro optimizasyon için Microsoft'a teşekkür ederiz...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
+        "Anahtar Teknolojiler: Linux Kernel, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Linux Kernel",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 71.3
+    },
+    {
+      "id": "b5902b956899fb10",
+      "title": "Perşembe günü güvenlik güncellemeleri",
+      "original_title": "Security updates for Thursday",
+      "url": "https://lwn.net/Articles/1116405/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Flwn.net%2FArticles%2F1116405%2F",
+      "source_name": "LWN.net (Linux & Kernel)",
+      "source_domain": "lwn.net",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Thu, 24 Dec 2026 14:03:54 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 70.8,
+      "tldr_summary": "Güvenlik güncellemeleri AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss ve valkey), Debian (haproxy, spip, sssd ve sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.9, msgpack-c,...) tarafından...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (REDIS, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (LWN.net (Linux & Kernel)).",
+        "Anahtar Teknolojiler: REDIS, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "REDIS",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 70.8
+    },
+    {
+      "id": "4171dd3e2d874cae",
+      "title": "[$] LWN.net Haftalık Sürümü, 24 Aralık 2026",
+      "original_title": "[$] LWN.net Weekly Edition for December 24, 2026",
+      "url": "https://lwn.net/Articles/1114481/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Flwn.net%2FArticles%2F1114481%2F",
+      "source_name": "LWN.net (Linux & Kernel)",
+      "source_domain": "lwn.net",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Thu, 24 Dec 2026 02:04:13 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 70.8,
+      "tldr_summary": "Bu haftaki LWN.net Haftalık Sürümü'nün içinde: Ön: 2026 retrospektif; Git 3.0 geliyor; SİGORTA bağlantıları; 7.4 istatistik; OpenTelemetry katkıları; Python'un yinelenebilirleri ve yineleyicileri. Özetler: Forgejo güvenliği; CVE zaman...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Python, Vulnerability): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (LWN.net (Linux & Kernel)).",
+        "Anahtar Teknolojiler: Python, Vulnerability.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "git-cicd",
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Python",
+        "Vulnerability"
+      ],
+      "days_old": 0,
+      "effective_score": 70.8
+    },
+    {
+      "id": "4174e2ad12ad4580",
+      "title": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için harekete geçti",
+      "original_title": "",
+      "url": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/",
+      "translated_url": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/",
+      "source_name": "Webrazzi (TR Yazılım & Girişim)",
+      "source_domain": "webrazzi.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Mon, 28 Dec 2026 08:15:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 70.8,
+      "tldr_summary": "Google DeepMind, yapay zekanın kriptografi alanında oluşturduğu güvenlik risklerine karşı yeni adımlar atıyor. Şirket, yaptığı açıklamada Gemini modellerinin yaygın olarak kullanılan kriptografik sist...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yazılım, Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Webrazzi (TR Yazılım & Girişim)).",
+        "Anahtar Teknolojiler: Yazılım, Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Yazılım",
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 70.8
+    },
+    {
+      "id": "9e274d0341d65a5f",
+      "title": "2027 siber güvenlik öngörüleri - CNN Türk",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lOEhlS2dKWUFIdC1NYTVUYTkyd21BNGkxZl9LT2Q2SzlxaWpvdC1xWDlQOUsxTG92d0VWUWNUSkFYX3E3QTh5UmZfb3VxNzYtZF9nSkcwUnBwd3hnNVhadFlGdV9fVkhMXzJmV1B4MkE2cXRtZmk1NjFaZFg?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lOEhlS2dKWUFIdC1NYTVUYTkyd21BNGkxZl9LT2Q2SzlxaWpvdC1xWDlQOUsxTG92d0VWUWNUSkFYX3E3QTh5UmZfb3VxNzYtZF9nSkcwUnBwd3hnNVhadFlGdV9fVkhMXzJmV1B4MkE2cXRtZmk1NjFaZFg?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 07:12:37 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 68.1,
+      "tldr_summary": "2027 siber güvenlik öngörüleri CNN Türk",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Siber Güvenlik): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Siber Güvenlik.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Siber Güvenlik"
+      ],
+      "days_old": 0,
+      "effective_score": 68.1
+    }
+  ]
+}
