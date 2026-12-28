@@ -1,17 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#06b6d4"/>
-      <stop offset="100%" stop-color="#10b981"/>
-    </linearGradient>
-  </defs>
-  <rect width="128" height="128" rx="28" fill="#070a12"/>
-  <rect x="30" y="30" width="68" height="68" rx="14" fill="none" stroke="url(#g)" stroke-width="7"/>
-  <rect x="46" y="46" width="36" height="36" rx="7" fill="url(#g)"/>
-  <g stroke="url(#g)" stroke-width="6" stroke-linecap="round">
-    <line x1="48" y1="14" x2="48" y2="30"/><line x1="64" y1="14" x2="64" y2="30"/><line x1="80" y1="14" x2="80" y2="30"/>
-    <line x1="48" y1="98" x2="48" y2="114"/><line x1="64" y1="98" x2="64" y2="114"/><line x1="80" y1="98" x2="80" y2="114"/>
-    <line x1="14" y1="48" x2="30" y2="48"/><line x1="14" y1="64" x2="30" y2="64"/><line x1="14" y1="80" x2="30" y2="80"/>
-    <line x1="98" y1="48" x2="114" y2="48"/><line x1="98" y1="64" x2="114" y2="64"/><line x1="98" y1="80" x2="114" y2="80"/>
-  </g>
+  <rect width="128" height="128" fill="#ffffff"/>
+  <rect x="8" y="8" width="112" height="112" fill="none" stroke="#111111" stroke-width="6"/>
+  <line x1="20" y1="30" x2="108" y2="30" stroke="#c8102e" stroke-width="6"/>
+  <text x="64" y="86" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="54" fill="#111111">EP</text>
 </svg>

@@ -1,17 +1,16 @@
 {
-  "name": "EmbedPulse Mühendislik Akademisi & Radarı",
+  "name": "EmbedPulse — Gömülü Sistemler ve Yazılım Gazetesi",
   "short_name": "EmbedPulse",
-  "description": "Gömülü Sistemler ağırlıklı, tüm yazılım dallarını sıfırdan öğreten günlük mühendislik platformu.",
+  "description": "Gömülü sistemler ve yazılım mühendisliği günlük haber ve temel kavram yayını.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#070a12",
-  "theme_color": "#070a12",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
   "icons": [
     {
       "src": "./icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "type": "image/svg+xml"
     }
   ]
 }
