@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T09:21:20",
+  "generated_at": "2026-12-28T09:38:49",
   "run_date": "2026-12-28",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
-    "total_active": 35,
-    "new_today": 35,
-    "embedded": 12,
-    "software_dev": 8,
+    "total_active": 39,
+    "new_today": 39,
+    "embedded": 13,
+    "software_dev": 9,
     "ai_data": 7,
-    "cyber_sys": 4,
+    "cyber_sys": 6,
     "tr": 8
   },
   "categories": {
@@ -938,6 +938,38 @@
       "effective_score": 78.3
     },
     {
+      "id": "c859d0a2376998f8",
+      "title": "OBI izleme günlüğü korelasyonu: kodu değiştirmeden ikisini bağlayın",
+      "original_title": "OBI trace log correlation: link the two without changing code",
+      "url": "https://dev.to/spanobserver/obi-trace-log-correlation-link-the-two-without-changing-code-3g54",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fspanobserver%2Fobi-trace-log-correlation-link-the-two-without-changing-code-3g54",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 09:30:21 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 76.9,
+      "tldr_summary": "Bir kullanıcı bir hata bildirir, siz izi bulursunuz, ancak uygulama günlükleri bununla eşleşecek bir tanımlayıcı taşımaz. OBI izleme günlüğü korelasyonu tam olarak bu boşluğu hedefler: OBI (OpenTelemetry eBPF Instrumentation), izleme...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel, EBPF): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: Linux Kernel, Kernel, EBPF.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "kafka-grpc-wasm-ebpf"
+      ],
+      "tags": [
+        "Linux Kernel",
+        "Kernel",
+        "EBPF"
+      ],
+      "days_old": 0,
+      "effective_score": 76.9
+    },
+    {
       "id": "5eaf86df89a8d101",
       "title": "Bend 2: Yüksek Lisanslar için CPU'lara ve GPU'lara Sorunsuz Bir Şekilde Derlenen Yalın Benzeri Kanıtlara Sahip Yeni Bir Hızlı Dil",
       "original_title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
@@ -1120,6 +1152,39 @@
       "tags": [
         "Embedded",
         "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 74.7
+    },
+    {
+      "id": "c737d71954bc3783",
+      "title": "React ve TypeScript'te Gerçek Zamanlı Hint CTC'den Eldeki Maaş Hesaplayıcısının (2026–27 Mali Yılı) Mimarisi",
+      "original_title": "Architecting a Real-Time Indian CTC-to-In-Hand Salary Calculator (FY 2026–27) in React & TypeScript",
+      "url": "https://dev.to/acconova/architecting-a-real-time-indian-ctc-to-in-hand-salary-calculator-fy-2026-27-in-react-typescript-o01",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Facconova%2Farchitecting-a-real-time-indian-ctc-to-in-hand-salary-calculator-fy-2026-27-in-react-typescript-o01",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 09:30:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 74.7,
+      "tldr_summary": "Doğru bir Hindistan CTC'den Eldeki Maaş Hesaplayıcıyı oluşturmak, aldatıcı bir ön uç mühendislik zorluğudur. Basit yüzde hesaplayıcıların aksine, Hindistan bordrosu döngüsel işveren maliyeti kısıtlamalarını içerir (CTC, İşveren EPF'sini...",
+      "beginner_guide": "Sıfırdan Kavrayalım (RTOS Nedir?): Küçük çiplerde başlangıçta tek bir sonsuz döngü (while) içinde kod yazılır. Ancak iş büyüyüp aynı anda hem ekran hem Wi-Fi hem motor kontrolü gerekince araya RTOS (Gerçek Zamanlı İşletim Sistemi) konur. RTOS, en kritik görevin milisaniyesi şaşmadan tam zamanında çalışmasını ve görevlerin birbirinin belleğini bozmamasını sağlar.",
+      "why_it_matters": "Yazılım & Backend Odağı (Frontend, Typescript, API): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: Frontend, Typescript, API.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "rtos",
+        "http-rest-api"
+      ],
+      "tags": [
+        "Frontend",
+        "Typescript",
+        "API"
       ],
       "days_old": 0,
       "effective_score": 74.7
@@ -1367,6 +1432,35 @@
       "effective_score": 73.3
     },
     {
+      "id": "d4e4837b85fe7d89",
+      "title": "Uç Yapay Zeka Ekonomisini Yeniden Düşünmek: Bilgisayarla Görmeyi Daha Uygun Fiyatlı Hale Getirmek",
+      "original_title": "Rethinking Edge AI Economics: Making Computer Vision More Affordable",
+      "url": "https://www.embedded.com/rethinking-edge-ai-economics-making-computer-vision-more-affordable/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Frethinking-edge-ai-economics-making-computer-vision-more-affordable%2F",
+      "source_name": "Embedded.com",
+      "source_domain": "embedded.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Mon, 21 Dec 2026 14:26:12 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 73.3,
+      "tldr_summary": "Bilgi işlem gereksinimlerini ve maliyetlerini azaltmak, uç yapay zeka ve bilgisayarlı görmeyi milyarlarca cihaz için pratik hale getirebilir. Edge Yapay Zeka Ekonomisini Yeniden Düşünmek: Bilgisayar Görüntüsünü Daha Uygun Fiyatlı Hale...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Artificial Intelligence): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
+        "Anahtar Teknolojiler: Embedded, Artificial Intelligence.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Embedded",
+        "Artificial Intelligence"
+      ],
+      "days_old": 0,
+      "effective_score": 73.3
+    },
+    {
       "id": "7ee5f9a5a1a8573b",
       "title": "Yapay zeka tehdidine karşı 100 yıllık teknoloji geri geliyor!",
       "original_title": "",
@@ -1459,6 +1553,37 @@
       ],
       "days_old": 0,
       "effective_score": 71.9
+    },
+    {
+      "id": "e5162196dd1cea49",
+      "title": "Yapay Zeka Çağında Siber Güvenliğin Yeni Fiziği",
+      "original_title": "The New Physics of Cybersecurity in the AI Era",
+      "url": "https://dev.to/devsk001/the-new-physics-of-cybersecurity-in-the-ai-era-3g5f",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fdevsk001%2Fthe-new-physics-of-cybersecurity-in-the-ai-era-3g5f",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 09:30:00 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 71.4,
+      "tldr_summary": "Son zamanlarda rahatsız edici bir şey hakkında düşünüyorum. Peki ya yapay zeka, yazılımı korumayı öğrendiğimizden daha hızlı bir şekilde kırmayı kolaylaştırıyorsa?",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (AGENT, Cybersecurity): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: AGENT, Cybersecurity.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "AGENT",
+        "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 71.4
     },
     {
       "id": "dd405041dbf38795",
