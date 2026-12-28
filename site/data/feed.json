@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T16:22:20",
+  "generated_at": "2026-12-28T22:21:36",
   "run_date": "2026-12-28",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
-    "total_active": 48,
-    "new_today": 48,
+    "total_active": 53,
+    "new_today": 53,
     "embedded": 14,
-    "software_dev": 12,
-    "ai_data": 8,
-    "cyber_sys": 9,
+    "software_dev": 14,
+    "ai_data": 9,
+    "cyber_sys": 11,
     "tr": 11
   },
   "categories": {
@@ -1033,7 +1033,7 @@
     {
       "id": "5eaf86df89a8d101",
       "title": "Bend 2: Yüksek Lisanslar için CPU'lara ve GPU'lara Sorunsuz Bir Şekilde Derlenen Yalın Benzeri Kanıtlara Sahip Yeni Bir Hızlı Dil",
-      "original_title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+      "original_title": "Bend 2: a New Fast Language for LLMs with Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
       "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/",
       "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fbend-formal-autoresearch-loops%2F",
       "source_name": "InfoQ (Yazılım Mimarisi)",
@@ -1249,6 +1249,36 @@
         "Python",
         "RUST",
         "Open Source"
+      ],
+      "days_old": 0,
+      "effective_score": 74.8
+    },
+    {
+      "id": "4f0ea43b164b5f1a",
+      "title": "Bilgisayar Korsanları Arka Kapı 9 AdalFlow, Kaldırma İşleminden Kurtulabilen Stealer'lı PyPI'de Yayınlandı",
+      "original_title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fnine-backdoored-adalflow-releases-on.html",
+      "source_name": "The Hacker News (Siber Güvenlik)",
+      "source_domain": "thehackernews.com",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 21:39:24 +0530",
+      "first_seen_date": "2026-12-28",
+      "score": 74.8,
+      "tldr_summary": "StepSecurity'nin bulgularına göre, bilinmeyen tehdit aktörleri, bir kimlik bilgisi hırsızını zorlamak için adalflow adlı bir Python kütüphanesinin dokuz kötü amaçlı sürümünü iki saatlik bir süre içinde yaymayı başardı. Olay, Aralık...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Yazılım & Backend Odağı (Python, API, Artificial Intelligence): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (The Hacker News (Siber Güvenlik)).",
+        "Anahtar Teknolojiler: Python, API, Artificial Intelligence.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Python",
+        "API",
+        "Artificial Intelligence"
       ],
       "days_old": 0,
       "effective_score": 74.8
@@ -1587,6 +1617,37 @@
       "effective_score": 73.3
     },
     {
+      "id": "c7d02040a5166ee3",
+      "title": "Java Haber Özeti: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "original_title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fjava-news-roundup-dec21-2026%2F",
+      "source_name": "InfoQ (Yazılım Mimarisi)",
+      "source_domain": "infoq.com",
+      "region": "GLOBAL",
+      "category": "ai_data",
+      "published_at": "Mon, 28 Dec 2026 19:00:00 GMT",
+      "first_seen_date": "2026-12-28",
+      "score": 72.8,
+      "tldr_summary": "Bu haftanın 21 Aralık 2026 tarihli Java özetinde öne çıkan haberler yer alıyor: Apache TomEE 11'in GA sürümü; Hardwood ve Multik'in nokta sürümleri; Micronaut ve Keycloak'ın bakım sürümleri; ilk sürüm adayı...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (LLM, AGENT): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (InfoQ (Yazılım Mimarisi)).",
+        "Anahtar Teknolojiler: LLM, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "LLM",
+        "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 72.8
+    },
+    {
       "id": "7ee5f9a5a1a8573b",
       "title": "Yapay zeka tehdidine karşı 100 yıllık teknoloji geri geliyor!",
       "original_title": "",
@@ -1681,6 +1742,35 @@
       "effective_score": 72.1
     },
     {
+      "id": "49fdd605ecb553e7",
+      "title": "Google, OpenAI ve Anthropic'in Ardından Şifrelemeyi Kırmak İçin Gemini Kullanımını Yasakladı",
+      "original_title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fgoogle-bans-use-of-gemini-to-crack.html",
+      "source_name": "The Hacker News (Siber Güvenlik)",
+      "source_domain": "thehackernews.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 21:17:05 +0530",
+      "first_seen_date": "2026-12-28",
+      "score": 72.1,
+      "tldr_summary": "Google, Pazar günü yaptığı açıklamada, Anthropic ve...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Artificial Intelligence, Encryption): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
+        "Anahtar Teknolojiler: Artificial Intelligence, Encryption.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Artificial Intelligence",
+        "Encryption"
+      ],
+      "days_old": 0,
+      "effective_score": 72.1
+    },
+    {
       "id": "f3b85347f353b2a7",
       "title": "Arka ucu olmayan günlük bir bulmaca: Herkes için her gün aynı üç renk",
       "original_title": "A daily puzzle with no backend: same three colors for everyone, every day",
@@ -1739,6 +1829,38 @@
       "tags": [
         "AGENT",
         "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 71.4
+    },
+    {
+      "id": "0c4483b3fe3acea0",
+      "title": "AI aracınıza ücretsiz bir ENS adı verin: gaz yok, API anahtarı yok, tek komut",
+      "original_title": "Give your AI agent an ENS name for free: no gas, no API key, one command",
+      "url": "https://dev.to/mysteryxteo/give-your-ai-agent-an-ens-name-for-free-no-gas-no-api-key-one-command-hmp",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fmysteryxteo%2Fgive-your-ai-agent-an-ens-name-for-free-no-gas-no-api-key-one-command-hmp",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Mon, 28 Dec 2026 22:20:07 +0000",
+      "first_seen_date": "2026-12-28",
+      "score": 71.4,
+      "tldr_summary": "Ödeme alan veya kayıt defterinde görünen bir temsilcinin 42 karakterlik bir adresten daha iyi bir şeye ihtiyacı vardır. Bir ENS adı bu işi yapar, ancak kendi .eth adının maliyeti yıllık ücret artı benzindir, bu nedenle temsilcinin...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yazılım & Backend Odağı (API, AGENT): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: API, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "http-rest-api",
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "API",
+        "AGENT"
       ],
       "days_old": 0,
       "effective_score": 71.4
@@ -1818,6 +1940,35 @@
       "first_seen_date": "2026-12-28",
       "score": 71.3,
       "tldr_summary": "Çin'in LoongArch CPU mimarisi desteği, ana Linux çekirdeğinde geliştirilmeye devam ediyor. Bu yıl Linux donanım testlerimde öne çıkanlardan biri nihayet LoongArch CPU'larını şu şekilde deneyebilmemdi...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
+        "Anahtar Teknolojiler: Linux Kernel, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Linux Kernel",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 71.3
+    },
+    {
+      "id": "17bb7630577b479f",
+      "title": "Alçaktaki Meyvelerin Tükenmesiyle Linux Hazırlama Alanının Geleceği Bilinmiyor",
+      "original_title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-Staging",
+      "source_name": "Phoronix (Linux & Donanım)",
+      "source_domain": "phoronix.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 15:15:06 -0500",
+      "first_seen_date": "2026-12-28",
+      "score": 71.3,
+      "tldr_summary": "Linux çekirdeğinin sürücüler/hazırlama/dizini içeren hazırlama alanı uzun süredir sürücülerin uygun Linux çekirdek alt sistemine yükseltilmeye hazır olana kadar canlı olarak yeniden çalışıldığı ve temizlendiği yerdir. Veya bazılarında...",
       "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
       "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
       "key_points": [
