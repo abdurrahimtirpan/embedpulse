@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T22:21:36",
-  "run_date": "2026-12-28",
+  "generated_at": "2026-12-29T06:58:55",
+  "run_date": "2026-12-29",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
-    "total_active": 53,
-    "new_today": 53,
-    "embedded": 14,
+    "total_active": 59,
+    "new_today": 6,
+    "embedded": 15,
     "software_dev": 14,
-    "ai_data": 9,
-    "cyber_sys": 11,
-    "tr": 11
+    "ai_data": 11,
+    "cyber_sys": 13,
+    "tr": 14
   },
   "categories": {
     "embedded": "Gömülü Sistemler & Donanım",
@@ -606,8 +606,8 @@
         "Rp2350",
         "Microcontroller"
       ],
-      "days_old": 0,
-      "effective_score": 91.5
+      "days_old": 1,
+      "effective_score": 84.0
     },
     {
       "id": "f2524a0b96b39a73",
@@ -641,8 +641,8 @@
         "Open Source",
         "Cybersecurity"
       ],
-      "days_old": 0,
-      "effective_score": 88.7
+      "days_old": 1,
+      "effective_score": 81.2
     },
     {
       "id": "611e3ec77d63d369",
@@ -676,8 +676,8 @@
         "NPU",
         "Kernel"
       ],
-      "days_old": 0,
-      "effective_score": 88.2
+      "days_old": 1,
+      "effective_score": 80.7
     },
     {
       "id": "b7d2c36f1c5080ec",
@@ -711,8 +711,8 @@
         "Zephyr",
         "STM32"
       ],
-      "days_old": 0,
-      "effective_score": 88.1
+      "days_old": 1,
+      "effective_score": 80.6
     },
     {
       "id": "ec0ff306c0b89002",
@@ -745,8 +745,100 @@
         "Device Tree",
         "U-Boot"
       ],
+      "days_old": 1,
+      "effective_score": 80.0
+    },
+    {
+      "id": "35eb4f744cfb6fed",
+      "title": "Linux 7.5 İçin USB4STREAM İyileştirmeleri, LLM Botları \"Gadget Sürücüsü Karmaşasını\" Kazıyor",
+      "original_title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+      "url": "https://www.phoronix.com/news/Linux-7.5-USB",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-USB",
+      "source_name": "Phoronix (Linux & Donanım)",
+      "source_domain": "phoronix.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Mon, 28 Dec 2026 20:47:58 -0500",
+      "first_seen_date": "2026-12-29",
+      "score": 78.3,
+      "tldr_summary": "Gelecekteki belirsizlik göz önüne alındığında, Linux 7.5 için olağandışı hazırlık çekme talebinin yanı sıra, Greg Kroah-Hartman ayrıca bugün Linux çekirdeğinin bu sonraki sürümü için tüm USB/Thunderbolt güncellemelerini de gönderdi...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (LLM, Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
+        "Anahtar Teknolojiler: LLM, Linux Kernel, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "LLM",
+        "Linux Kernel",
+        "Kernel"
+      ],
       "days_old": 0,
-      "effective_score": 87.5
+      "effective_score": 78.3
+    },
+    {
+      "id": "b784f2d7cf1df9dc",
+      "title": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık anlaşma - Odatv",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlctQ3BjNVJiNXhJRFNxZjQ0SVh4eG9hcEgwZUxxa2tJYjZkSDI5d1g3VXVzZVU0eFlwXzFBb1czZ3VBSEQ2Mk04YVV1RzNOc2EwaUtTbmcxaXIwVm5rWGRUMDY5R292QUNTYjNpN0J4WVJyQ2FVWERCUlpqTmcwc3RVczRZN1JWV3YtdzNhT09lTEtvb1V5ZldB?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlctQ3BjNVJiNXhJRFNxZjQ0SVh4eG9hcEgwZUxxa2tJYjZkSDI5d1g3VXVzZVU0eFlwXzFBb1czZ3VBSEQ2Mk04YVV1RzNOc2EwaUtTbmcxaXIwVm5rWGRUMDY5R292QUNTYjNpN0J4WVJyQ2FVWERCUlpqTmcwc3RVczRZN1JWV3YtdzNhT09lTEtvb1V5ZldB?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Tue, 29 Dec 2026 03:39:42 GMT",
+      "first_seen_date": "2026-12-29",
+      "score": 78.3,
+      "tldr_summary": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık anlaşma Odatv",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan, TUSAŞ): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan, TUSAŞ.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan",
+        "TUSAŞ"
+      ],
+      "days_old": 0,
+      "effective_score": 78.3
+    },
+    {
+      "id": "ca201dcb3d922024",
+      "title": "40c3: ESP32-C3'te Özgürleştirici Mesafe Ölçümü",
+      "original_title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+      "url": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fhackaday.com%2F2026%2F12%2F28%2F40c3-liberating-distance-measurement-on-the-esp32-c3%2F",
+      "source_name": "Hackaday",
+      "source_domain": "hackaday.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Tue, 29 Dec 2026 00:00:01 +0000",
+      "first_seen_date": "2026-12-29",
+      "score": 77.0,
+      "tldr_summary": "40. Kaos İletişim Kongresi (40c3) başlıyor ve ilginç görüşmeler yapılmaya başlıyor.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Geliştirme Kartı & Bellenim): Geliştirme kartları; işlemci, bellek, USB ve pinleri hazır lehimlenmiş eğitim/prototip devreleridir. Üzerine C/C++ veya Rust ile yazdığımız düşük seviyeli yazılıma 'Firmware' (Bellenim) denir. Fiziksel kart olmadan bilgisayar üzerinde bu çipleri simüle etmeye ise Renode/QEMU denir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Firmware, ESP32): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Hackaday).",
+        "Anahtar Teknolojiler: Firmware, ESP32.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "mcu-vs-mpu"
+      ],
+      "tags": [
+        "Firmware",
+        "ESP32"
+      ],
+      "days_old": 0,
+      "effective_score": 77.0
     },
     {
       "id": "b16e555a3da98abf",
@@ -777,8 +869,8 @@
         "Risc-V",
         "Microcontroller"
       ],
-      "days_old": 0,
-      "effective_score": 82.5
+      "days_old": 1,
+      "effective_score": 75.0
     },
     {
       "id": "310b276f857c8a6d",
@@ -810,8 +902,8 @@
         "ESP32",
         "Microcontroller"
       ],
-      "days_old": 0,
-      "effective_score": 82.4
+      "days_old": 1,
+      "effective_score": 74.9
     },
     {
       "id": "e38ea22b765f5d03",
@@ -846,8 +938,39 @@
         "Docker",
         "API"
       ],
+      "days_old": 1,
+      "effective_score": 73.8
+    },
+    {
+      "id": "456897b9712a47f6",
+      "title": "Halo, Hackerların Halo2Shell'i Yamasız, Kendi Kendine Barındırılan HaloPSA Sunucularında Kullandığını Doğruladı",
+      "original_title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fhalo-confirms-hackers-are-exploiting.html",
+      "source_name": "The Hacker News (Siber Güvenlik)",
+      "source_domain": "thehackernews.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Tue, 29 Dec 2026 09:48:04 +0530",
+      "first_seen_date": "2026-12-29",
+      "score": 72.1,
+      "tldr_summary": "Halo, HaloPSA Profesyonel Hizmetler Otomasyonu (PSA) platformunda yeni açıklanan kritik bir güvenlik açığıyla ilişkili olarak sınırlı bir istismar gördüğünü açıkladı. \"Sıfır gün güvenlik açığından yararlanılması yayınlandı...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Vulnerability, Zero-Day): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
+        "Anahtar Teknolojiler: Vulnerability, Zero-Day.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Vulnerability",
+        "Zero-Day"
+      ],
       "days_old": 0,
-      "effective_score": 81.3
+      "effective_score": 72.1
     },
     {
       "id": "88c265cc891ad092",
@@ -879,8 +1002,8 @@
         "Open Source",
         "CUDA"
       ],
-      "days_old": 0,
-      "effective_score": 79.0
+      "days_old": 1,
+      "effective_score": 71.5
     },
     {
       "id": "6ca2fb9335c3d83c",
@@ -908,8 +1031,8 @@
         "Aselsan",
         "TUSAŞ"
       ],
-      "days_old": 0,
-      "effective_score": 78.3
+      "days_old": 1,
+      "effective_score": 70.8
     },
     {
       "id": "0fcd6ad9eb635cb7",
@@ -937,8 +1060,8 @@
         "Aselsan",
         "TUSAŞ"
       ],
-      "days_old": 0,
-      "effective_score": 78.3
+      "days_old": 1,
+      "effective_score": 70.8
     },
     {
       "id": "e359612d1ce5235c",
@@ -966,8 +1089,8 @@
         "Aselsan",
         "TUSAŞ"
       ],
-      "days_old": 0,
-      "effective_score": 78.3
+      "days_old": 1,
+      "effective_score": 70.8
     },
     {
       "id": "eb1a7a563e09096f",
@@ -995,8 +1118,70 @@
         "Aselsan",
         "TUSAŞ"
       ],
+      "days_old": 1,
+      "effective_score": 70.8
+    },
+    {
+      "id": "d5969b1e4ab2450a",
+      "title": "Tesla’da Grok artık sesli komutla otonom sürüşü başlatabiliyor",
+      "original_title": "",
+      "url": "https://www.technopat.net/2026/12/28/tesla-fsd-15-2-yenilikler/",
+      "translated_url": "https://www.technopat.net/2026/12/28/tesla-fsd-15-2-yenilikler/",
+      "source_name": "Technopat (TR Teknoloji & Yazılım)",
+      "source_domain": "technopat.net",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Mon, 28 Dec 2026 19:45:00 +0000",
+      "first_seen_date": "2026-12-29",
+      "score": 70.4,
+      "tldr_summary": "Tesla, Full Self-Driving (Supervised) yazılımının 15.2 sürümünü Noel tatilinde dağıtmaya başladı. 25 Aralık’ta yılbaşı dönemi güncellemesiyle birlikte sunulan sürüm, sürücülerin yapay zeka asistanı Grok ile konuşarak otonom sürüş...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yazılım, Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Technopat (TR Teknoloji & Yazılım)).",
+        "Anahtar Teknolojiler: Yazılım, Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yazılım",
+        "Yapay Zeka"
+      ],
       "days_old": 0,
-      "effective_score": 78.3
+      "effective_score": 70.4
+    },
+    {
+      "id": "9c79657271f06600",
+      "title": "Dripwriter, Google Docs geçmişini insan yazmış gibi gösteriyor",
+      "original_title": "",
+      "url": "https://www.technopat.net/2026/12/28/dripwriter-google-docs-surum-gecmisi/",
+      "translated_url": "https://www.technopat.net/2026/12/28/dripwriter-google-docs-surum-gecmisi/",
+      "source_name": "Technopat (TR Teknoloji & Yazılım)",
+      "source_domain": "technopat.net",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Mon, 28 Dec 2026 10:15:00 +0000",
+      "first_seen_date": "2026-12-29",
+      "score": 70.4,
+      "tldr_summary": "Yapay zeka kullanmakla suçlanan öğrenci ve yazarların başvurabildiği kanıtlardan biri olan Google Docs sürüm geçmişi, artık yazılımla taklit edilebiliyor. Dripwriter adlı araç, kullanıcının yapıştırdığı hazır metni seçilen süreye...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yazılım, Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Technopat (TR Teknoloji & Yazılım)).",
+        "Anahtar Teknolojiler: Yazılım, Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yazılım",
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 70.4
     },
     {
       "id": "c859d0a2376998f8",
@@ -1027,8 +1212,8 @@
         "Kernel",
         "EBPF"
       ],
-      "days_old": 0,
-      "effective_score": 76.9
+      "days_old": 1,
+      "effective_score": 69.4
     },
     {
       "id": "5eaf86df89a8d101",
@@ -1059,8 +1244,8 @@
         "CUDA",
         "Kernel"
       ],
-      "days_old": 0,
-      "effective_score": 76.5
+      "days_old": 1,
+      "effective_score": 69.0
     },
     {
       "id": "862b25b857223727",
@@ -1091,8 +1276,8 @@
         "Machine Learning",
         "AGENT"
       ],
-      "days_old": 0,
-      "effective_score": 76.5
+      "days_old": 1,
+      "effective_score": 69.0
     },
     {
       "id": "44a0ab58313916d7",
@@ -1124,13 +1309,13 @@
         "Python",
         "Docker"
       ],
-      "days_old": 0,
-      "effective_score": 76.2
+      "days_old": 1,
+      "effective_score": 68.7
     },
     {
       "id": "4f12d2a1a6ebef6f",
       "title": "Avrupa'nın yapay zeka kazananları: üç siber güvenlik hissesi yüzde 288'e kadar sıçradı - Euronews.com",
-      "original_title": "",
+      "original_title": "Yapay zeka çağında Avrupa'nın kazananları: 3 siber güvenlik şirketi öne çıkıyor - Euronews.com",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWV0M1o2ZFVRYTV2QkVIb2NGNDI5R1VvQncyWGRrQWh4QmZfdHRFcFdmVkJTRHRhdnc5Z2Flc0N0ZFpmR1owQXlGNzJURFpoZ01TYzFxMUl2ekxCNTI3bFdtMmJzS2xhZzc2b0NBNnd0OXgxY3REMW9MRDhhd1pIUGNyMi1NbjhqVXYtNzNBb1R4QjlKVDVyWkt3UlNQUEpqdllfQlJ1WjZZOVhJLW5STERwYkduYk8yX1E?oc=5",
       "translated_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWV0M1o2ZFVRYTV2QkVIb2NGNDI5R1VvQncyWGRrQWh4QmZfdHRFcFdmVkJTRHRhdnc5Z2Flc0N0ZFpmR1owQXlGNzJURFpoZ01TYzFxMUl2ekxCNTI3bFdtMmJzS2xhZzc2b0NBNnd0OXgxY3REMW9MRDhhd1pIUGNyMi1NbjhqVXYtNzNBb1R4QjlKVDVyWkt3UlNQUEpqdllfQlJ1WjZZOVhJLW5STERwYkduYk8yX1E?oc=5",
       "source_name": "Google News TR (Yazılım & Yapay Zeka)",
@@ -1156,8 +1341,8 @@
         "Yapay Zeka",
         "Siber Güvenlik"
       ],
-      "days_old": 0,
-      "effective_score": 75.9
+      "days_old": 1,
+      "effective_score": 68.4
     },
     {
       "id": "c8546f431c92227f",
@@ -1186,8 +1371,8 @@
         "SPI",
         "I2C"
       ],
-      "days_old": 0,
-      "effective_score": 75.5
+      "days_old": 1,
+      "effective_score": 68.0
     },
     {
       "id": "caecc4182225a43c",
@@ -1218,8 +1403,8 @@
         "Embedded",
         "AGENT"
       ],
-      "days_old": 0,
-      "effective_score": 75.3
+      "days_old": 1,
+      "effective_score": 67.8
     },
     {
       "id": "c06cc76e21350a6d",
@@ -1250,8 +1435,8 @@
         "RUST",
         "Open Source"
       ],
-      "days_old": 0,
-      "effective_score": 74.8
+      "days_old": 1,
+      "effective_score": 67.3
     },
     {
       "id": "4f0ea43b164b5f1a",
@@ -1280,8 +1465,8 @@
         "API",
         "Artificial Intelligence"
       ],
-      "days_old": 0,
-      "effective_score": 74.8
+      "days_old": 1,
+      "effective_score": 67.3
     },
     {
       "id": "fa1247e5a5aa6a6a",
@@ -1309,8 +1494,8 @@
         "Embedded",
         "AGENT"
       ],
-      "days_old": 0,
-      "effective_score": 74.7
+      "days_old": 1,
+      "effective_score": 67.2
     },
     {
       "id": "c737d71954bc3783",
@@ -1342,8 +1527,8 @@
         "Typescript",
         "API"
       ],
-      "days_old": 0,
-      "effective_score": 74.7
+      "days_old": 1,
+      "effective_score": 67.2
     },
     {
       "id": "46c7cc2a346a8b7b",
@@ -1373,8 +1558,8 @@
         "LLM",
         "Transformer"
       ],
-      "days_old": 0,
-      "effective_score": 74.3
+      "days_old": 1,
+      "effective_score": 66.8
     },
     {
       "id": "f621850955bbc8e7",
@@ -1404,8 +1589,8 @@
         "Compiler",
         "LLM"
       ],
-      "days_old": 0,
-      "effective_score": 74.3
+      "days_old": 1,
+      "effective_score": 66.8
     },
     {
       "id": "a135bd551a8ff944",
@@ -1433,8 +1618,8 @@
         "Aviyonik",
         "TUSAŞ"
       ],
-      "days_old": 0,
-      "effective_score": 74.0
+      "days_old": 1,
+      "effective_score": 66.5
     },
     {
       "id": "28f6ee0f4631670e",
@@ -1466,8 +1651,8 @@
         "RUST",
         "LLM"
       ],
-      "days_old": 0,
-      "effective_score": 73.8
+      "days_old": 1,
+      "effective_score": 66.3
     },
     {
       "id": "3062c83818b95abb",
@@ -1495,8 +1680,8 @@
         "Embedded",
         "Cybersecurity"
       ],
-      "days_old": 0,
-      "effective_score": 73.7
+      "days_old": 1,
+      "effective_score": 66.2
     },
     {
       "id": "7e01fcc8550da87b",
@@ -1524,8 +1709,8 @@
         "Embedded",
         "SPI"
       ],
-      "days_old": 0,
-      "effective_score": 73.7
+      "days_old": 1,
+      "effective_score": 66.2
     },
     {
       "id": "acb43da75e900c48",
@@ -1555,8 +1740,8 @@
         "RUST",
         "Compiler"
       ],
-      "days_old": 0,
-      "effective_score": 73.5
+      "days_old": 1,
+      "effective_score": 66.0
     },
     {
       "id": "24b7cfa8dfbfcf12",
@@ -1584,8 +1769,8 @@
         "Rp2350",
         "PCB"
       ],
-      "days_old": 0,
-      "effective_score": 73.3
+      "days_old": 1,
+      "effective_score": 65.8
     },
     {
       "id": "d4e4837b85fe7d89",
@@ -1613,8 +1798,8 @@
         "Embedded",
         "Artificial Intelligence"
       ],
-      "days_old": 0,
-      "effective_score": 73.3
+      "days_old": 1,
+      "effective_score": 65.8
     },
     {
       "id": "c7d02040a5166ee3",
@@ -1644,8 +1829,8 @@
         "LLM",
         "AGENT"
       ],
-      "days_old": 0,
-      "effective_score": 72.8
+      "days_old": 1,
+      "effective_score": 65.3
     },
     {
       "id": "7ee5f9a5a1a8573b",
@@ -1675,8 +1860,8 @@
         "Yazılım",
         "Yapay Zeka"
       ],
-      "days_old": 0,
-      "effective_score": 72.3
+      "days_old": 1,
+      "effective_score": 64.8
     },
     {
       "id": "2d54e212f88a7500",
@@ -1706,8 +1891,8 @@
         "AGENT",
         "Encryption"
       ],
-      "days_old": 0,
-      "effective_score": 72.1
+      "days_old": 1,
+      "effective_score": 64.6
     },
     {
       "id": "3f9422304247c002",
@@ -1738,8 +1923,8 @@
         "AGENT",
         "Cybersecurity"
       ],
-      "days_old": 0,
-      "effective_score": 72.1
+      "days_old": 1,
+      "effective_score": 64.6
     },
     {
       "id": "49fdd605ecb553e7",
@@ -1767,8 +1952,8 @@
         "Artificial Intelligence",
         "Encryption"
       ],
-      "days_old": 0,
-      "effective_score": 72.1
+      "days_old": 1,
+      "effective_score": 64.6
     },
     {
       "id": "f3b85347f353b2a7",
@@ -1799,8 +1984,8 @@
         "Backend",
         "Database"
       ],
-      "days_old": 0,
-      "effective_score": 71.9
+      "days_old": 1,
+      "effective_score": 64.4
     },
     {
       "id": "e5162196dd1cea49",
@@ -1830,8 +2015,8 @@
         "AGENT",
         "Cybersecurity"
       ],
-      "days_old": 0,
-      "effective_score": 71.4
+      "days_old": 1,
+      "effective_score": 63.9
     },
     {
       "id": "0c4483b3fe3acea0",
@@ -1862,8 +2047,8 @@
         "API",
         "AGENT"
       ],
-      "days_old": 0,
-      "effective_score": 71.4
+      "days_old": 1,
+      "effective_score": 63.9
     },
     {
       "id": "dd405041dbf38795",
@@ -1894,8 +2079,8 @@
         "Backend",
         "Kubernetes"
       ],
-      "days_old": 0,
-      "effective_score": 71.3
+      "days_old": 1,
+      "effective_score": 63.8
     },
     {
       "id": "55b19c528dea5b4f",
@@ -1923,8 +2108,8 @@
         "Linux Kernel",
         "Kernel"
       ],
-      "days_old": 0,
-      "effective_score": 71.3
+      "days_old": 1,
+      "effective_score": 63.8
     },
     {
       "id": "69701e6c98ad61c1",
@@ -1952,8 +2137,8 @@
         "Linux Kernel",
         "Kernel"
       ],
-      "days_old": 0,
-      "effective_score": 71.3
+      "days_old": 1,
+      "effective_score": 63.8
     },
     {
       "id": "17bb7630577b479f",
@@ -1981,8 +2166,8 @@
         "Linux Kernel",
         "Kernel"
       ],
-      "days_old": 0,
-      "effective_score": 71.3
+      "days_old": 1,
+      "effective_score": 63.8
     },
     {
       "id": "e47622b9c25b2d91",
@@ -2010,8 +2195,8 @@
         "Open Source",
         "AGENT"
       ],
-      "days_old": 0,
-      "effective_score": 71.2
+      "days_old": 1,
+      "effective_score": 63.7
     },
     {
       "id": "b5902b956899fb10",
@@ -2039,8 +2224,8 @@
         "REDIS",
         "Kernel"
       ],
-      "days_old": 0,
-      "effective_score": 70.8
+      "days_old": 1,
+      "effective_score": 63.3
     },
     {
       "id": "4171dd3e2d874cae",
@@ -2071,8 +2256,8 @@
         "Python",
         "Vulnerability"
       ],
-      "days_old": 0,
-      "effective_score": 70.8
+      "days_old": 1,
+      "effective_score": 63.3
     },
     {
       "id": "4174e2ad12ad4580",
@@ -2100,8 +2285,8 @@
         "Yazılım",
         "Yapay Zeka"
       ],
-      "days_old": 0,
-      "effective_score": 70.8
+      "days_old": 1,
+      "effective_score": 63.3
     },
     {
       "id": "fbf8f2734b9ee81a",
@@ -2129,8 +2314,8 @@
         "Yazılım",
         "Yapay Zeka"
       ],
-      "days_old": 0,
-      "effective_score": 70.8
+      "days_old": 1,
+      "effective_score": 63.3
     },
     {
       "id": "9e274d0341d65a5f",
@@ -2159,8 +2344,8 @@
       "tags": [
         "Siber Güvenlik"
       ],
-      "days_old": 0,
-      "effective_score": 68.1
+      "days_old": 1,
+      "effective_score": 60.6
     },
     {
       "id": "790c6642ca546445",
@@ -2189,8 +2374,8 @@
       "tags": [
         "Siber Güvenlik"
       ],
-      "days_old": 0,
-      "effective_score": 68.1
+      "days_old": 1,
+      "effective_score": 60.6
     },
     {
       "id": "736a584938a17cc2",
@@ -2220,8 +2405,8 @@
       "tags": [
         "RUST"
       ],
-      "days_old": 0,
-      "effective_score": 66.5
+      "days_old": 1,
+      "effective_score": 59.0
     }
   ]
 }
