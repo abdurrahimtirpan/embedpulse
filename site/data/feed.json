@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30T06:08:14",
+  "generated_at": "2026-12-30T14:09:46",
   "run_date": "2026-12-30",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
     "total_active": 75,
-    "new_today": 10,
+    "new_today": 22,
     "embedded": 18,
-    "software_dev": 19,
-    "ai_data": 15,
-    "cyber_sys": 14,
-    "tr": 18
+    "software_dev": 18,
+    "ai_data": 16,
+    "cyber_sys": 11,
+    "tr": 24
   },
   "categories": {
     "embedded": "Gömülü Sistemler & Donanım",
@@ -645,6 +645,139 @@
       "effective_score": 84.8
     },
     {
+      "id": "8ba62873bb19c3be",
+      "title": "ESPC386 x86 emülatörüyle ESP32-P4-PC kartında Windows 95, FreeDOS, DOS Oyunları ve daha fazlasını çalıştırın",
+      "original_title": "Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator",
+      "url": "https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.cnx-software.com%2F2026%2F12%2F30%2Frun-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator%2F",
+      "source_name": "CNX Software Embedded",
+      "source_domain": "cnx-software.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Wed, 30 Dec 2026 07:37:57 +0000",
+      "first_seen_date": "2026-12-30",
+      "score": 82.4,
+      "tldr_summary": "Şubat 2026'da Olimex, HDMI video çıkışı, Ethernet, dört USB 2.0 bağlantı noktası, 3,5 mm ses girişi ve daha fazlasına sahip ESP32-P4 çift çekirdekli RISC-V mikro denetleyiciyle desteklenen ESP32-P4-PC SBC'yi tanıttı. Temel olarak...",
+      "beginner_guide": "Sıfırdan Kavrayalım (RISC-V Nedir?): Telefonlarımızda ARM, bilgisayarlarımızda Intel/AMD işlemci mimarisi vardır ama bunlar kapalı ve lisanslıdır. RISC-V ise açık kaynaklı, telifsiz bir işlemci mimarisidir. Hem 1 dolarlık küçük geliştirme kartlarında hem de Türkiye'nin yerli çip projelerinde hızla yayılmasının sebebi herkesin özgürce üretip özelleştirebilmesidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Risc-V, ESP32, Microcontroller): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (CNX Software Embedded).",
+        "Anahtar Teknolojiler: Risc-V, ESP32, Microcontroller.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "mcu-vs-mpu",
+        "risc-v-fpga"
+      ],
+      "tags": [
+        "Risc-V",
+        "ESP32",
+        "Microcontroller"
+      ],
+      "days_old": 0,
+      "effective_score": 82.4
+    },
+    {
+      "id": "a50e0bc751a547e5",
+      "title": "Yapay Zeka, 2027'de Gömülü Sistem Geliştirme Ekonomisini Nasıl Değiştiriyor?",
+      "original_title": "How AI Is Changing the Economics of Embedded Systems Development in 2027",
+      "url": "https://www.embedded.com/how-ai-is-changing-the-economics-of-embedded-systems-development-in-2027/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Fhow-ai-is-changing-the-economics-of-embedded-systems-development-in-2027%2F",
+      "source_name": "Embedded.com",
+      "source_domain": "embedded.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "first_seen_date": "2026-12-30",
+      "score": 81.1,
+      "tldr_summary": "Dojo Five, maliyetleri azaltmada ve pazara sunma süresini hızlandırmada kod doğrulamanın, yerleşik DevOps'un ve yeniden kullanılabilir platformların artan önemini araştırıyor. Yapay Zeka, 2027'de Gömülü Sistem Geliştirme Ekonomisini...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Firmware, AGENT): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
+        "Anahtar Teknolojiler: Embedded, Firmware, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "git-cicd"
+      ],
+      "tags": [
+        "Embedded",
+        "Firmware",
+        "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 81.1
+    },
+    {
+      "id": "ae58824b6427490d",
+      "title": "Testlerin %98'i Geçildi, Çeyrek Eşleşti: Tekrar Oynatma Kontrolü Oluşturun",
+      "original_title": "98% Tests Passed, a Quarter Matched: Build a Replay Check",
+      "url": "https://dev.to/aiwithmohit/98-tests-passed-a-quarter-matched-build-a-replay-check-1lp1",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Faiwithmohit%2F98-tests-passed-a-quarter-matched-build-a-replay-check-1lp1",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Wed, 30 Dec 2026 14:00:07 +0000",
+      "first_seen_date": "2026-12-30",
+      "score": 79.3,
+      "tldr_summary": "Bir LLM işlem hattını taşırsınız, paket yeşile döner ve kullanıcılarınızın tetiklediği istemler hâlâ birkaç bayt uzaktadır. Rust Mesajları API'si Nisan ayında testlerinin yaklaşık %98'ini geçti ancak girdilerin yalnızca dörtte biri...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Neden Rust Konuşuluyor?): C ve C++ çok hızlıdır ancak yazılımcı belleği yanlış yönetirse program çöker veya güvenlik açığı doğar. Rust dili ise ek bir yavaşlatıcı (Garbage Collector) kullanmadan C hızında çalışır ama bellek hatalarını daha kodu derlerken yakalayıp engeller.",
+      "why_it_matters": "Yazılım & Backend Odağı (Python, RUST, API): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: Python, RUST, API, LLM.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "http-rest-api",
+        "rust-memory-safety",
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Python",
+        "RUST",
+        "API",
+        "LLM"
+      ],
+      "days_old": 0,
+      "effective_score": 79.3
+    },
+    {
+      "id": "1c569f26016a93ea",
+      "title": "Çarşamba günü için güvenlik güncellemeleri",
+      "original_title": "Security updates for Wednesday",
+      "url": "https://lwn.net/Articles/1117027/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Flwn.net%2FArticles%2F1117027%2F",
+      "source_name": "LWN.net (Linux & Kernel)",
+      "source_domain": "lwn.net",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Wed, 30 Dec 2026 13:50:41 +0000",
+      "first_seen_date": "2026-12-30",
+      "score": 79.3,
+      "tldr_summary": "Güvenlik güncellemeleri Debian (exim4, ruby-mustache ve samba), Fedora (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc, relval ve seamonkey), Gentoo...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Konteyner & Bulut): Yazdığın bir uygulamanın kendi bilgisayarında çalışıp sunucuda kütüphane farkından çökmesini önlemek için uygulama tüm bağımlılıklarıyla 'Docker Konteyneri' içine paketlenir. Yüzlerce konteynerin sunucularda yönetildiği yapıya ise Küme (Cluster / Kubernetes) denir.",
+      "why_it_matters": "Yazılım & Backend Odağı (Python, Kubernetes, API): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (LWN.net (Linux & Kernel)).",
+        "Anahtar Teknolojiler: Python, Kubernetes, API, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "redis-cache"
+      ],
+      "tags": [
+        "Python",
+        "Kubernetes",
+        "API",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 79.3
+    },
+    {
       "id": "1c99d1cd2444f2c2",
       "title": "Açık kaynaklı Wi-Fi HaLow yönlendirici ürün yazılımı, Heltec RC32-68 ve XIAO ESP32S3 platformlarını hedefliyor",
       "original_title": "Open-source Wi-Fi HaLow router firmware targets Heltec RC32-68 and XIAO ESP32S3 platforms",
@@ -707,6 +840,35 @@
       ],
       "days_old": 0,
       "effective_score": 77.3
+    },
+    {
+      "id": "e705f8cc2b943e31",
+      "title": "HAVELSAN imzalı NAJT yazılımı NATO kullanımında - TRT Haber",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGtTUEw3cVcydHRjLVNKZWNQT0c2VXlzNXBlcFdRWDFoNmlmSnQxdTZ5NzREblBIMTFCTWVoMGwwTDBnRnVrSGMtQ1NITklJSG5CRG9HQkstaVFSd2RZZ21xcGxfSUEzZklsOXFIWXNoTUUtdW9rcGdrX0lTd0VhM0V0MmNVY3AtcFNwbi1velpleXY3MGFsenZmbkt1bU0?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGtTUEw3cVcydHRjLVNKZWNQT0c2VXlzNXBlcFdRWDFoNmlmSnQxdTZ5NzREblBIMTFCTWVoMGwwTDBnRnVrSGMtQ1NITklJSG5CRG9HQkstaVFSd2RZZ21xcGxfSUEzZklsOXFIWXNoTUUtdW9rcGdrX0lTd0VhM0V0MmNVY3AtcFNwbi1velpleXY3MGFsenZmbkt1bU0?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Wed, 30 Dec 2026 10:21:00 GMT",
+      "first_seen_date": "2026-12-30",
+      "score": 77.1,
+      "tldr_summary": "HAVELSAN imzalı NAJT yazılımı NATO kullanımında TRT Haber",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Yazılım, Havelsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Yazılım, Havelsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Yazılım",
+        "Havelsan"
+      ],
+      "days_old": 0,
+      "effective_score": 77.1
     },
     {
       "id": "caf9006322abe951",
@@ -809,6 +971,38 @@
       ],
       "days_old": 0,
       "effective_score": 75.9
+    },
+    {
+      "id": "5ee970787be6a9e6",
+      "title": "Yapay zeka destekli saldırılar artarken Cybersecurity hisseleri yükseliyor - Investing.com Türkiye",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3VsR2dOaXY3RUJfVkFNa1BFckczZDdCcHdacTZlT18yTVluYjNwY2hOQ2FBMlZZVF85MjZqVGpxd2I0NDRsOS1NbnczVTBCS1pQSVh2MG1yemVVdTU1VWtnLTA4aDI0Qk9NaTNLRjYwVFprUk1PdEMyS290LXJBMjJ6VlV1VE9QaV9lbkQ2Y0hoVkhObVF5Ymc1Z1V2WEVhLW90a3BMTTRrOEpCcFVBNWVDR0l0MThOZFVOcGhSNXI1WllCajJjdVVWQQ?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV3VsR2dOaXY3RUJfVkFNa1BFckczZDdCcHdacTZlT18yTVluYjNwY2hOQ2FBMlZZVF85MjZqVGpxd2I0NDRsOS1NbnczVTBCS1pQSVh2MG1yemVVdTU1VWtnLTA4aDI0Qk9NaTNLRjYwVFprUk1PdEMyS290LXJBMjJ6VlV1VE9QaV9lbkQ2Y0hoVkhObVF5Ymc1Z1V2WEVhLW90a3BMTTRrOEpCcFVBNWVDR0l0MThOZFVOcGhSNXI1WllCajJjdVVWQQ?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Wed, 30 Dec 2026 12:22:30 GMT",
+      "first_seen_date": "2026-12-30",
+      "score": 75.0,
+      "tldr_summary": "Yapay zeka destekli saldırılar artarken Cybersecurity hisseleri yükseliyor Investing.com Türkiye",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka, Cybersecurity): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Yapay Zeka, Cybersecurity.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent",
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Yapay Zeka",
+        "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 75.0
     },
     {
       "id": "d0f5bfe8d604fdb8",
@@ -1043,6 +1237,37 @@
       "effective_score": 70.8
     },
     {
+      "id": "ffd98c4b9480cf0b",
+      "title": "Yeni macOS RPG Stealer, Şifreleri Çalmak ve Tarayıcı Oturumlarını Ele Geçirmek için Chrome Güncellemesi Olarak Kullanılıyor",
+      "original_title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fnew-macos-rpg-stealer-poses-as-chrome.html",
+      "source_name": "The Hacker News (Siber Güvenlik)",
+      "source_domain": "thehackernews.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Wed, 30 Dec 2026 17:12:48 +0530",
+      "first_seen_date": "2026-12-30",
+      "score": 70.8,
+      "tldr_summary": "Siber güvenlik araştırmacıları, Google Chrome güncelleyicisi gibi görünen ve güvenliği ihlal edilmiş Mac'lerden çok çeşitli verileri toplayabilen RPG Stealer adlı yeni bir macOS bilgi hırsızını ortaya çıkardı. Jamf Tehdit...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Artificial Intelligence, Cybersecurity): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
+        "Anahtar Teknolojiler: Artificial Intelligence, Cybersecurity.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 70.8
+    },
+    {
       "id": "35eb4f744cfb6fed",
       "title": "Linux 7.5 İçin USB4STREAM İyileştirmeleri, LLM Botları \"Gadget Sürücüsü Karmaşasını\" Kazıyor",
       "original_title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
@@ -1102,6 +1327,62 @@
       ],
       "days_old": 1,
       "effective_score": 70.8
+    },
+    {
+      "id": "1e57db4f82e46aa3",
+      "title": "ASELSAN ile SSB arasında 274,4 milyon dolarlık sözleşme imzalandı - Anadolu Ajansı",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3pKSzBXTlhzQkVMa21UR29WeDR4UHhEMlk0aFdZckhzUUhKSVk2dVNLVUZ1SjEwbGxCVExwWkdnNm1UOGxBaGZva2JfUHBZbGpTTEt2cHU2SERUSzhUTzRvTnFBTTYzTDBTQnl0bFpJZlkzSlFOUG9OUkNvb2JzOUEtbnRySW9zbFBxY1NsaTR1U2lXdVJrTm05cTJRMGlhUnBIVTREcnZtTUVOUkY0bGlzQnk?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV3pKSzBXTlhzQkVMa21UR29WeDR4UHhEMlk0aFdZckhzUUhKSVk2dVNLVUZ1SjEwbGxCVExwWkdnNm1UOGxBaGZva2JfUHBZbGpTTEt2cHU2SERUSzhUTzRvTnFBTTYzTDBTQnl0bFpJZlkzSlFOUG9OUkNvb2JzOUEtbnRySW9zbFBxY1NsaTR1U2lXdVJrTm05cTJRMGlhUnBIVTREcnZtTUVOUkY0bGlzQnk?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Wed, 30 Dec 2026 12:12:45 GMT",
+      "first_seen_date": "2026-12-30",
+      "score": 70.2,
+      "tldr_summary": "ASELSAN ile SSB arasında 274,4 milyon dolarlık sözleşme imzalandı Anadolu Ajansı",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan"
+      ],
+      "days_old": 0,
+      "effective_score": 70.2
+    },
+    {
+      "id": "39927447312829c6",
+      "title": "ASELSAN’a 270 milyon dolarlık güdüm kiti siparişi - Defence Turk",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFQwQ0g0dzZ1eExLdF95Y3k2Y2J4VXc3NjBQbC1tX3Bnd1FnR0hQamdZOUJWX25sQi14ZS1GQWdfOHNndFVXRUJoZi01WHJsRk1qWDlOT2NwR2lGUjVLZ1Rna2dGZDZ3bFJTTmx5WUNkWGZZaHVlaFdsRHdRYWNBRktR?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFQwQ0g0dzZ1eExLdF95Y3k2Y2J4VXc3NjBQbC1tX3Bnd1FnR0hQamdZOUJWX25sQi14ZS1GQWdfOHNndFVXRUJoZi01WHJsRk1qWDlOT2NwR2lGUjVLZ1Rna2dGZDZ3bFJTTmx5WUNkWGZZaHVlaFdsRHdRYWNBRktR?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Wed, 30 Dec 2026 08:31:36 GMT",
+      "first_seen_date": "2026-12-30",
+      "score": 70.2,
+      "tldr_summary": "ASELSAN’a 270 milyon dolarlık güdüm kiti siparişi Defence Turk",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan"
+      ],
+      "days_old": 0,
+      "effective_score": 70.2
     },
     {
       "id": "0e2fea76fd11cf4e",
@@ -1321,6 +1602,66 @@
       "effective_score": 68.0
     },
     {
+      "id": "54a9d55a376b1d6f",
+      "title": "Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tT2RvZ3htc3h0eW5MeEJ0dkVlMVhfV1RXeWxBdE12U055ZTNzSWJqa3lfR2g0cWJ5dS1XUzFJOVJkYnhYUjVBa2N0R2lERzJWTlpkbGpyR1JDck5ac3fSAWNBVV95cUxOYXpXUGZVNUs1ZjFKbndfVDJqeldLN3ZVb2t1WE5QWEtsTzNPakR6MWZ4NlQ5eFQ0LWlxbUJkYnBuZmtYQ19Md1dqUzRYSG5lcklua25QS3lKbnljNjdiSEkzUFU?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tT2RvZ3htc3h0eW5MeEJ0dkVlMVhfV1RXeWxBdE12U055ZTNzSWJqa3lfR2g0cWJ5dS1XUzFJOVJkYnhYUjVBa2N0R2lERzJWTlpkbGpyR1JDck5ac3fSAWNBVV95cUxOYXpXUGZVNUs1ZjFKbndfVDJqeldLN3ZVb2t1WE5QWEtsTzNPakR6MWZ4NlQ5eFQ0LWlxbUJkYnBuZmtYQ19Md1dqUzRYSG5lcklua25QS3lKbnljNjdiSEkzUFU?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Wed, 30 Dec 2026 10:26:06 GMT",
+      "first_seen_date": "2026-12-30",
+      "score": 67.5,
+      "tldr_summary": "Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı BBC",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 67.5
+    },
+    {
+      "id": "c1bcc84b155ee23c",
+      "title": "ABD Kongresi'nde yapay zeka oturumu: Beş dev şirket CEO'su ifade verecek - Euronews",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUFjVGNMdHNwMEtwRDFzeWlKZjFrLVRxVHd1OWVWUEVsd09TMkNVZnFHcE0zVGVGaEdOeXpQOXRZWnloUWVUTGVWbmN2U1hZNGdRXzBpMEt6RFhiTDI5SHRZZEw2MC1uUm4wcmg4X0JSYUhZZWx2RlNVWXJXYTJDN3ZTeGhiZ1ZqM0FJR3VMc1ZVQ0kwSUJ3QWNtY0hMMHNKeGFFTVFyNA?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUFjVGNMdHNwMEtwRDFzeWlKZjFrLVRxVHd1OWVWUEVsd09TMkNVZnFHcE0zVGVGaEdOeXpQOXRZWnloUWVUTGVWbmN2U1hZNGdRXzBpMEt6RFhiTDI5SHRZZEw2MC1uUm4wcmg4X0JSYUhZZWx2RlNVWXJXYTJDN3ZTeGhiZ1ZqM0FJR3VMc1ZVQ0kwSUJ3QWNtY0hMMHNKeGFFTVFyNA?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Wed, 30 Dec 2026 09:24:24 GMT",
+      "first_seen_date": "2026-12-30",
+      "score": 67.5,
+      "tldr_summary": "ABD Kongresi'nde yapay zeka oturumu: Beş dev şirket CEO'su ifade verecek Euronews",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 67.5
+    },
+    {
       "id": "b16e555a3da98abf",
       "title": "RISC-V MCU'lar Otomotiv Sistemlerinde İşlevsel Güvenlik Gereksinimlerini Karşılayabilir mi?",
       "original_title": "Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?",
@@ -1442,6 +1783,36 @@
       ],
       "days_old": 1,
       "effective_score": 67.2
+    },
+    {
+      "id": "b4248c5618382714",
+      "title": "Oracle, OpenAI'ın yapay zeka çipleri için 15,7 milyar dolara kadar borçlanacak",
+      "original_title": "",
+      "url": "https://webrazzi.com/2026/12/30/oracle-openaiin-yapay-zeka-cipleri-icin-157-milyar-dolara-kadar-borclanacak/",
+      "translated_url": "https://webrazzi.com/2026/12/30/oracle-openaiin-yapay-zeka-cipleri-icin-157-milyar-dolara-kadar-borclanacak/",
+      "source_name": "Webrazzi (TR Yazılım & Girişim)",
+      "source_domain": "webrazzi.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "first_seen_date": "2026-12-30",
+      "score": 66.5,
+      "tldr_summary": "Oracle'ın, OpenAI'ın Jalapeño adlı yapay zeka çiplerini satın almak için Broadcom'dan 15,7 milyar dolara kadar kredi alacağı bildirildi. Söz konusu anlaşma, OpenAI için bu türdeki ilk finansman modeli...",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Webrazzi (TR Yazılım & Girişim)).",
+        "Anahtar Teknolojiler: Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 66.5
     },
     {
       "id": "e38ea22b765f5d03",
@@ -2549,372 +2920,6 @@
       ],
       "days_old": 2,
       "effective_score": 58.5
-    },
-    {
-      "id": "24b7cfa8dfbfcf12",
-      "title": "Floptini: Pico 2'de USB Disket Denetleyicisi",
-      "original_title": "Floptini: USB Floppy Controller on a Pico 2",
-      "url": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fhackaday.com%2F2026%2F12%2F27%2Ffloptini-usb-floppy-controller-on-a-pico-2%2F",
-      "source_name": "Hackaday",
-      "source_domain": "hackaday.com",
-      "region": "GLOBAL",
-      "category": "embedded",
-      "published_at": "Mon, 28 Dec 2026 06:00:33 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 73.3,
-      "tldr_summary": "[Andrew Lynch]'in Floptini projesi, yalnızca tipik 34 pinli Shugart disket sürücülerini USB üzerinden PC'lere toplu depolama aygıtı olarak bağlamanın bir yolu olmayı vaat etmiyor, aynı zamanda …devamını oku",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Gömülü Sistem Odağı (Rp2350, PCB): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
-      "key_points": [
-        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Hackaday).",
-        "Anahtar Teknolojiler: Rp2350, PCB.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [],
-      "tags": [
-        "Rp2350",
-        "PCB"
-      ],
-      "days_old": 2,
-      "effective_score": 58.3
-    },
-    {
-      "id": "d4e4837b85fe7d89",
-      "title": "Uç Yapay Zeka Ekonomisini Yeniden Düşünmek: Bilgisayarla Görmeyi Daha Uygun Fiyatlı Hale Getirmek",
-      "original_title": "Rethinking Edge AI Economics: Making Computer Vision More Affordable",
-      "url": "https://www.embedded.com/rethinking-edge-ai-economics-making-computer-vision-more-affordable/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Frethinking-edge-ai-economics-making-computer-vision-more-affordable%2F",
-      "source_name": "Embedded.com",
-      "source_domain": "embedded.com",
-      "region": "GLOBAL",
-      "category": "embedded",
-      "published_at": "Mon, 21 Dec 2026 14:26:12 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 73.3,
-      "tldr_summary": "Bilgi işlem gereksinimlerini ve maliyetlerini azaltmak, uç yapay zeka ve bilgisayarlı görmeyi milyarlarca cihaz için pratik hale getirebilir. Edge Yapay Zeka Ekonomisini Yeniden Düşünmek: Bilgisayar Görüntüsünü Daha Uygun Fiyatlı Hale...",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Artificial Intelligence): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
-      "key_points": [
-        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
-        "Anahtar Teknolojiler: Embedded, Artificial Intelligence.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [],
-      "tags": [
-        "Embedded",
-        "Artificial Intelligence"
-      ],
-      "days_old": 2,
-      "effective_score": 58.3
-    },
-    {
-      "id": "7ee5f9a5a1a8573b",
-      "title": "Yapay zeka tehdidine karşı 100 yıllık teknoloji geri geliyor!",
-      "original_title": "",
-      "url": "https://www.technopat.net/2026/12/10/yapay-zeka-tehdidine-karsi-100-yillik-teknoloji-geri-geliyor/",
-      "translated_url": "https://www.technopat.net/2026/12/10/yapay-zeka-tehdidine-karsi-100-yillik-teknoloji-geri-geliyor/",
-      "source_name": "Technopat (TR Teknoloji & Yazılım)",
-      "source_domain": "technopat.net",
-      "region": "TR",
-      "category": "ai_data",
-      "published_at": "Thu, 10 Dec 2026 15:15:00 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 72.3,
-      "tldr_summary": "Fotoğrafçılık sektörünün köklü şirketlerinden Eastman Kodak, 2023 yılında sonlandırdığı mikrofilm üretimine yeniden başladığını duyurdu. Yapay zeka destekli siber saldırılar, fidye yazılımları ve dijital veri kayıplarına karşı fiziksel...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Yapay Zeka & Veri Odağı (Yazılım, Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Technopat (TR Teknoloji & Yazılım)).",
-        "Anahtar Teknolojiler: Yazılım, Yapay Zeka.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "Yazılım",
-        "Yapay Zeka"
-      ],
-      "days_old": 2,
-      "effective_score": 57.3
-    },
-    {
-      "id": "2d54e212f88a7500",
-      "title": "Cloudflare Radar 2026: Bot Sayısı İnsanlardan Fazla, Claude Temsilci İsteklerinde En Üst Sırada ve PQ-TLS %73'e Ulaştı",
-      "original_title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fcloudflare-radar-2026%2F",
-      "source_name": "InfoQ (Yazılım Mimarisi)",
-      "source_domain": "infoq.com",
-      "region": "GLOBAL",
-      "category": "ai_data",
-      "published_at": "Sat, 26 Dec 2026 07:07:00 GMT",
-      "first_seen_date": "2026-12-28",
-      "score": 72.1,
-      "tldr_summary": "Cloudflare'in 2026 Radar Yılı İncelemesi, ağındaki HTML isteklerinin yaklaşık %60'ını botların oluşturduğunu bildiriyor. Otomatik talepler Ocak'tan Kasım'a kadar %94 artarken, insani talepler %27 arttı.",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Yapay Zeka & Veri Odağı (AGENT, Encryption): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (InfoQ (Yazılım Mimarisi)).",
-        "Anahtar Teknolojiler: AGENT, Encryption.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "AGENT",
-        "Encryption"
-      ],
-      "days_old": 2,
-      "effective_score": 57.1
-    },
-    {
-      "id": "3f9422304247c002",
-      "title": "Ajansal yapay zekanın önündeki en büyük engel istihbarat değil güvenlik verileri olacak",
-      "original_title": "The biggest barrier to agentic AI will be security data, not intelligence",
-      "url": "https://thenewstack.io/agentic-ai-security-data/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthenewstack.io%2Fagentic-ai-security-data%2F",
-      "source_name": "The New Stack (Backend & Cloud)",
-      "source_domain": "thenewstack.io",
-      "region": "GLOBAL",
-      "category": "ai_data",
-      "published_at": "Mon, 28 Dec 2026 14:32:00 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 72.1,
-      "tldr_summary": "Hydrolix Field CISO'su Matteo Rebeschini, ajansal bir SOC oluşturan siber güvenlik ekipleri için 2027'deki başarının, modellerinin ne kadar karmaşık olduğuna değil, AI ajanlarının neye erişebileceğine bağlı olduğunu söylüyor. Yazı...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Yapay Zeka & Veri Odağı (AGENT, Cybersecurity): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (The New Stack (Backend & Cloud)).",
-        "Anahtar Teknolojiler: AGENT, Cybersecurity.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent",
-        "cyber-cve-rce"
-      ],
-      "tags": [
-        "AGENT",
-        "Cybersecurity"
-      ],
-      "days_old": 2,
-      "effective_score": 57.1
-    },
-    {
-      "id": "49fdd605ecb553e7",
-      "title": "Google, OpenAI ve Anthropic'in Ardından Şifrelemeyi Kırmak İçin Gemini Kullanımını Yasakladı",
-      "original_title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fgoogle-bans-use-of-gemini-to-crack.html",
-      "source_name": "The Hacker News (Siber Güvenlik)",
-      "source_domain": "thehackernews.com",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Mon, 28 Dec 2026 21:17:05 +0530",
-      "first_seen_date": "2026-12-28",
-      "score": 72.1,
-      "tldr_summary": "Google, Pazar günü yaptığı açıklamada, Anthropic ve...",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Artificial Intelligence, Encryption): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
-        "Anahtar Teknolojiler: Artificial Intelligence, Encryption.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [],
-      "tags": [
-        "Artificial Intelligence",
-        "Encryption"
-      ],
-      "days_old": 2,
-      "effective_score": 57.1
-    },
-    {
-      "id": "f3b85347f353b2a7",
-      "title": "Arka ucu olmayan günlük bir bulmaca: Herkes için her gün aynı üç renk",
-      "original_title": "A daily puzzle with no backend: same three colors for everyone, every day",
-      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/a-daily-puzzle-with-no-backend-same-three-colors-for-everyone-every-day-1g6m",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fleo_wong_12555ba8c901c8ce%2Fa-daily-puzzle-with-no-backend-same-three-colors-for-everyone-every-day-1g6m",
-      "source_name": "DEV Community (Yazılım Geliştirme)",
-      "source_domain": "dev.to",
-      "region": "GLOBAL",
-      "category": "software_dev",
-      "published_at": "Mon, 28 Dec 2026 08:47:46 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 71.9,
-      "tldr_summary": "Renk eşleştirme oyunumdaki günlük modun sunucusu yok. Veritabanı yok, cron yok, kimlik doğrulama yok.",
-      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
-      "why_it_matters": "Yazılım & Backend Odağı (Backend, Database): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
-        "Anahtar Teknolojiler: Backend, Database.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "http-rest-api",
-        "sql-acid-index"
-      ],
-      "tags": [
-        "Backend",
-        "Database"
-      ],
-      "days_old": 2,
-      "effective_score": 56.9
-    },
-    {
-      "id": "e5162196dd1cea49",
-      "title": "Yapay Zeka Çağında Siber Güvenliğin Yeni Fiziği",
-      "original_title": "The New Physics of Cybersecurity in the AI Era",
-      "url": "https://dev.to/devsk001/the-new-physics-of-cybersecurity-in-the-ai-era-3g5f",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fdevsk001%2Fthe-new-physics-of-cybersecurity-in-the-ai-era-3g5f",
-      "source_name": "DEV Community (Yazılım Geliştirme)",
-      "source_domain": "dev.to",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Mon, 28 Dec 2026 09:30:00 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 71.4,
-      "tldr_summary": "Son zamanlarda rahatsız edici bir şey hakkında düşünüyorum. Peki ya yapay zeka, yazılımı korumayı öğrendiğimizden daha hızlı bir şekilde kırmayı kolaylaştırıyorsa?",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (AGENT, Cybersecurity): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (DEV Community (Yazılım Geliştirme)).",
-        "Anahtar Teknolojiler: AGENT, Cybersecurity.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "cyber-cve-rce"
-      ],
-      "tags": [
-        "AGENT",
-        "Cybersecurity"
-      ],
-      "days_old": 2,
-      "effective_score": 56.4
-    },
-    {
-      "id": "0c4483b3fe3acea0",
-      "title": "AI aracınıza ücretsiz bir ENS adı verin: gaz yok, API anahtarı yok, tek komut",
-      "original_title": "Give your AI agent an ENS name for free: no gas, no API key, one command",
-      "url": "https://dev.to/mysteryxteo/give-your-ai-agent-an-ens-name-for-free-no-gas-no-api-key-one-command-hmp",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fmysteryxteo%2Fgive-your-ai-agent-an-ens-name-for-free-no-gas-no-api-key-one-command-hmp",
-      "source_name": "DEV Community (Yazılım Geliştirme)",
-      "source_domain": "dev.to",
-      "region": "GLOBAL",
-      "category": "software_dev",
-      "published_at": "Mon, 28 Dec 2026 22:20:07 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 71.4,
-      "tldr_summary": "Ödeme alan veya kayıt defterinde görünen bir temsilcinin 42 karakterlik bir adresten daha iyi bir şeye ihtiyacı vardır. Bir ENS adı bu işi yapar, ancak kendi .eth adının maliyeti yıllık ücret artı benzindir, bu nedenle temsilcinin...",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Yazılım & Backend Odağı (API, AGENT): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
-        "Anahtar Teknolojiler: API, AGENT.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "http-rest-api",
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "API",
-        "AGENT"
-      ],
-      "days_old": 2,
-      "effective_score": 56.4
-    },
-    {
-      "id": "dd405041dbf38795",
-      "title": "Netflix, QCon AI NY 2026'da: Tek Altyapı, Her Model",
-      "original_title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.infoq.com%2Fnews%2F2026%2F12%2Fnetflix-ml-inference-platform%2F",
-      "source_name": "InfoQ (Yazılım Mimarisi)",
-      "source_domain": "infoq.com",
-      "region": "GLOBAL",
-      "category": "software_dev",
-      "published_at": "Sat, 26 Dec 2026 20:19:00 GMT",
-      "first_seen_date": "2026-12-28",
-      "score": 71.3,
-      "tldr_summary": "QCon AI New York 2026'da Netflix'ten Rajat Shah ve Fan Yang, makine öğrenimi çıkarımlarının 300'den fazla modelde saniyede yaklaşık bir milyon isteğe hizmet veren tek bir platformda beş yıl boyunca birleştirildiğini anlattı. Taşınmayı...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Geliştirme Kartı & Bellenim): Geliştirme kartları; işlemci, bellek, USB ve pinleri hazır lehimlenmiş eğitim/prototip devreleridir. Üzerine C/C++ veya Rust ile yazdığımız düşük seviyeli yazılıma 'Firmware' (Bellenim) denir. Fiziksel kart olmadan bilgisayar üzerinde bu çipleri simüle etmeye ise Renode/QEMU denir.",
-      "why_it_matters": "Yazılım & Backend Odağı (Backend, Kubernetes): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (InfoQ (Yazılım Mimarisi)).",
-        "Anahtar Teknolojiler: Backend, Kubernetes.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "http-rest-api",
-        "docker-container"
-      ],
-      "tags": [
-        "Backend",
-        "Kubernetes"
-      ],
-      "days_old": 2,
-      "effective_score": 56.3
-    },
-    {
-      "id": "55b19c528dea5b4f",
-      "title": "Microsoft, Çok Çekirdekli Sistemler İçin Linux Önyükleme Sürecini Optimize Etmeye Yardımcı Oluyor",
-      "original_title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-Workqueue",
-      "source_name": "Phoronix (Linux & Donanım)",
-      "source_domain": "phoronix.com",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Sat, 26 Dec 2026 18:11:06 -0500",
-      "first_seen_date": "2026-12-28",
-      "score": 71.3,
-      "tldr_summary": "Çok çekirdekli sunucuları veya VM'leri başlatırken Linux çekirdeğinin önyükleme sürecine yönelik en son mikro optimizasyon için Microsoft'a teşekkür ederiz...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
-        "Anahtar Teknolojiler: Linux Kernel, Kernel.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [],
-      "tags": [
-        "Linux Kernel",
-        "Kernel"
-      ],
-      "days_old": 2,
-      "effective_score": 56.3
-    },
-    {
-      "id": "69701e6c98ad61c1",
-      "title": "LoongArch, Linux 7.5 İçin Yeni BPF JIT Özelliklerini ve Diğer İyileştirmeleri Görüyor",
-      "original_title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
-      "url": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-LoongArch",
-      "source_name": "Phoronix (Linux & Donanım)",
-      "source_domain": "phoronix.com",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Mon, 28 Dec 2026 06:09:00 -0500",
-      "first_seen_date": "2026-12-28",
-      "score": 71.3,
-      "tldr_summary": "Çin'in LoongArch CPU mimarisi desteği, ana Linux çekirdeğinde geliştirilmeye devam ediyor. Bu yıl Linux donanım testlerimde öne çıkanlardan biri nihayet LoongArch CPU'larını şu şekilde deneyebilmemdi...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
-        "Anahtar Teknolojiler: Linux Kernel, Kernel.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [],
-      "tags": [
-        "Linux Kernel",
-        "Kernel"
-      ],
-      "days_old": 2,
-      "effective_score": 56.3
     }
   ]
 }
