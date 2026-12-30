@@ -15,19 +15,17 @@
 </head>
 <body>
 
-  <!-- ÜST BASKI VE TARİH ŞERİDİ -->
-  <div class="utility">
-    <div class="wrap utility-inner">
-      <div class="u-left">
-        <span id="todayDateLabel"></span>
-        <span class="u-sep">|</span>
-        <span>Türkiye ve Dünya Mühendislik Baskısı</span>
-        <span class="u-sep">|</span>
-        <span id="editionUpdateLabel">Otomatik Güncel Baskı</span>
+  <!-- SADE VE NET BAŞLIK -->
+  <header class="site-header">
+    <div class="wrap header-top">
+      <div class="brand-block">
+        <a href="#/" class="brand-logo">EmbedPulse<span>.</span></a>
+        <span class="brand-tagline">Gömülü Sistemler ve Yazılım Mühendisliği Gazetesi</span>
       </div>
-      <div class="u-right">
-        <span id="localRefreshLink" class="u-link" style="display:none;margin-right:8px;" onclick="epTriggerLocalRefresh()">Yenile</span>
-        <a id="savedCountLabel" class="u-link" href="#/kategori/saved" style="margin-right:8px;">Arşiv (0)</a>
+      <div class="header-tools">
+        <span id="todayDateLabel" class="date-text"></span>
+        <button id="localRefreshLink" class="tool-link" style="display:none;" onclick="epTriggerLocalRefresh()">Yenile</button>
+        <a id="savedCountLabel" class="tool-link" href="#/kategori/saved">Arşiv (0)</a>
         <div class="fs-group" aria-label="Yazı boyutu">
           <button class="fs-btn" data-s="0.94" onclick="epSetScale(0.94)">A-</button>
           <button class="fs-btn active" data-s="1" onclick="epSetScale(1)">A</button>
@@ -36,28 +34,10 @@
         </div>
       </div>
     </div>
-  </div>
-
-  <!-- GAZETE BAŞLIĞI (MASTHEAD) -->
-  <header class="masthead">
-    <div class="wrap masthead-grid">
-      <div class="mast-side">
-        <strong>YAYIN ODAĞI</strong>
-        Gömülü Sistemler · Yazılım Mimarisi<br/>Yapay Zeka · Siber Güvenlik
-      </div>
-      <div class="mast-center">
-        <a href="#/" class="brand-wordmark">EmbedPulse<span class="dot">.</span></a>
-        <p class="brand-sub">Gömülü Sistemler, Yazılım ve Bilgisayar Mühendisliği Gazetesi</p>
-      </div>
-      <div class="mast-side right" id="mastCountLabel">
-        <strong>GÜNCEL SAYI</strong>
-        7 Günlük Kademeli Arşiv
-      </div>
-    </div>
   </header>
 
-  <!-- GAZETE BÖLÜM MENÜSÜ -->
-  <nav class="nav" aria-label="Bölümler">
+  <!-- BÖLÜM MENÜSÜ -->
+  <nav class="nav-bar" aria-label="Bölümler">
     <div class="wrap nav-inner">
       <div class="nav-links">
         <a href="#/" class="active">Manşet</a>
@@ -66,38 +46,26 @@
         <a href="#/kategori/ai_data">Yapay Zeka</a>
         <a href="#/kategori/cyber_sys">Güvenlik &amp; Linux</a>
         <a href="#/kategori/TR">Türkiye</a>
-        <a href="#/sozluk" class="dict-link">Mühendislik Sözlüğü</a>
+        <a href="#/sozluk">Mühendislik Sözlüğü</a>
       </div>
-      <div class="nav-search">
-        <input id="globalSearchInput" type="search" placeholder="Haberlerde ara..." aria-label="Haberlerde ara" />
+      <div class="search-box">
+        <input id="globalSearchInput" type="search" placeholder="Haber ara..." aria-label="Haber ara" />
       </div>
     </div>
   </nav>
 
-  <!-- SON GELİŞMELER ŞERİDİ -->
-  <div class="wire-bar">
-    <div class="wrap wire-inner">
-      <span class="wire-tag">Son Başlıklar</span>
-      <div id="wireItemsSlot" style="display:inline-flex;gap:12px;align-items:center;"></div>
-    </div>
-  </div>
-
-  <!-- ANA GAZETE GÖVDESİ -->
+  <!-- ANA SAYFA GÖVDESİ -->
   <main class="wrap" id="appRoot">
-    <p style="padding:40px 0;color:#6e6e6e;font-family:Georgia,serif;">Baskı yükleniyor...</p>
+    <div class="page-banner"><p>Yükleniyor...</p></div>
   </main>
 
   <!-- ALT BİLGİ -->
-  <footer class="footer">
-    <div class="wrap footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">EmbedPulse<span>.</span></div>
-        <div>Bilgisayar ve Gömülü Sistem Mühendisliği Öğrencileri İçin Günlük Yayın</div>
-      </div>
-      <div class="footer-cols">
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
         <div>
-          <h5>Hakkında</h5>
-          <p>Türkiye ve dünyadaki teknik gelişmeleri gömülü sistemler ağırlıklı olmak üzere tüm yazılım dallarında tarayan, haberlerin temelindeki mühendislik kavramlarını sıfırdan açıklayan bağımsız açık kaynak yayını.</p>
+          <h5>EmbedPulse</h5>
+          <p>Türkiye ve dünyadaki teknik gelişmeleri gömülü sistemler ağırlıklı olmak üzere tüm yazılım dallarında derleyen ve haberlerin temelindeki kavramları sıfırdan açıklayan açık kaynak mühendislik yayını.</p>
         </div>
         <div>
           <h5>Bölümler</h5>
@@ -110,16 +78,16 @@
           </ul>
         </div>
         <div>
-          <h5>Referans &amp; İlkeler</h5>
+          <h5>Sözlük ve İlkeler</h5>
           <ul>
             <li><a href="#/sozluk">Mühendislik Sözlüğü (Temelden Dersler)</a></li>
-            <li><a href="#/kategori/saved">Kaydedilen Haberler Arşivi</a></li>
+            <li><a href="#/kategori/saved">Kaydedilen Haberler</a></li>
             <li><a href="#/ilkeler">Telif Hakkı ve Açık RSS Politikası</a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-legal">
-        Telif Bildirimi: Bu sitede yayıncıların tam makale metinleri veya telifli görselleri kopyalanmaz. Yalnızca kısa tanıtım özeti ve özgün eğitim notları sunularak okuyucular doğrudan ilgili yayıncının resmi web sayfasına yönlendirilir.
+      <div class="legal-note">
+        Telif Bildirimi: Bu sitede yayıncıların tam makale metinleri veya telifli görselleri kopyalanmaz; yalnızca kısa özet ve özgün eğitim notları sunularak okuyucular doğrudan yayıncının resmi sayfasına yönlendirilir.
       </div>
     </div>
   </footer>
