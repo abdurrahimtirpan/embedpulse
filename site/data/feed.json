@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T06:42:20",
+  "generated_at": "2027-01-01T19:46:18",
   "run_date": "2027-01-01",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
     "total_active": 75,
-    "new_today": 4,
-    "embedded": 15,
-    "software_dev": 17,
+    "new_today": 12,
+    "embedded": 17,
+    "software_dev": 16,
     "ai_data": 19,
-    "cyber_sys": 12,
+    "cyber_sys": 10,
     "tr": 26
   },
   "categories": {
@@ -574,6 +574,164 @@
   ],
   "articles": [
     {
+      "id": "b16e555a3da98abf",
+      "title": "RISC-V MCU'lar Otomotiv Sistemlerinde İşlevsel Güvenlik Gereksinimlerini Karşılayabilir mi?",
+      "original_title": "Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems?",
+      "url": "https://www.embedded.com/can-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Fcan-risc-v-mcus-meet-functional-safety-requirements-in-automotive-systems%2F",
+      "source_name": "Embedded.com",
+      "source_domain": "embedded.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Mon, 28 Dec 2026 13:00:00 +0000",
+      "first_seen_date": "2027-01-01",
+      "score": 82.5,
+      "tldr_summary": "RISC-V MCU'lar otomotiv MCU'ları için daha fazla esneklik ve özelleştirme vaat ediyor, ancak güvenlik açısından kritik uygulamalar açık bir mimariden daha fazlasını gerektiriyor. RISC-V MCU'lar Otomotiv Sistemlerinde İşlevsel Güvenlik...",
+      "beginner_guide": "Sıfırdan Kavrayalım (RISC-V Nedir?): Telefonlarımızda ARM, bilgisayarlarımızda Intel/AMD işlemci mimarisi vardır ama bunlar kapalı ve lisanslıdır. RISC-V ise açık kaynaklı, telifsiz bir işlemci mimarisidir. Hem 1 dolarlık küçük geliştirme kartlarında hem de Türkiye'nin yerli çip projelerinde hızla yayılmasının sebebi herkesin özgürce üretip özelleştirebilmesidir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Risc-V, Microcontroller): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
+        "Anahtar Teknolojiler: Embedded, Risc-V, Microcontroller.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "risc-v-fpga"
+      ],
+      "tags": [
+        "Embedded",
+        "Risc-V",
+        "Microcontroller"
+      ],
+      "days_old": 0,
+      "effective_score": 82.5
+    },
+    {
+      "id": "1a2d7126a2916d4f",
+      "title": "Cuma günü için güvenlik güncellemeleri",
+      "original_title": "Security updates for Friday",
+      "url": "https://lwn.net/Articles/1117214/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Flwn.net%2FArticles%2F1117214%2F",
+      "source_name": "LWN.net (Linux & Kernel)",
+      "source_domain": "lwn.net",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Fri, 01 Jan 2027 14:09:11 +0000",
+      "first_seen_date": "2027-01-01",
+      "score": 82.0,
+      "tldr_summary": "Güvenlik güncellemeleri Debian (çekirdek, python-Django ve srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx,...) tarafından yayınlandı.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yazılım & Backend Odağı (Firmware, Backend, Python): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (LWN.net (Linux & Kernel)).",
+        "Anahtar Teknolojiler: Firmware, Backend, Python, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "http-rest-api"
+      ],
+      "tags": [
+        "Firmware",
+        "Backend",
+        "Python",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 82.0
+    },
+    {
+      "id": "11c38d95ae146e62",
+      "title": "ProjectDiscovery'nin Kendi Yapay Zeka Aracıları, Kimlik Bilgisi Çalan Kodu Çekirdek Şablonlarına Aktarıyor",
+      "original_title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2027%2F01%2Fprojectdiscoverys-own-ai-agents-push.html",
+      "source_name": "The Hacker News (Siber Güvenlik)",
+      "source_domain": "thehackernews.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Fri, 01 Jan 2027 16:50:28 +0530",
+      "first_seen_date": "2027-01-01",
+      "score": 81.2,
+      "tldr_summary": "Nuclei açık kaynaklı güvenlik açığı tarayıcısıyla tanınan ProjectDiscovery, Neo otonom AI güvenlik platformuyla ilişkilendirilen yapay zeka (AI) ajanlarının ardından kendi \"Sarılma Yüz anına\" sahip olduğunu kabul etti.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Artificial Intelligence, AGENT, Vulnerability): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
+        "Anahtar Teknolojiler: Artificial Intelligence, AGENT, Vulnerability, Cybersecurity.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "AGENT",
+        "Vulnerability",
+        "Cybersecurity"
+      ],
+      "days_old": 0,
+      "effective_score": 81.2
+    },
+    {
+      "id": "d8f4523c133c6259",
+      "title": "ASELSAN'a Dijital Teknolojiler, Yapay Zekâ ve Siber Güvenlik Genel Müdür Yardımcısı olarak Dr. Orhan Muratoğlu atandı - ssbulten.com.tr",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYW9tSzhPWHR5SXo3bzRzY19pU1Fwbmd3OHcwME1fTnFKOE53c0kyUWRhWGY1TjN2dUVDUEM5dThwN25uRVc3MGtObm96Smt1WWhMRGZvb1o4aVlycmIyQTFmXzlCRndJNnRWSGdTWVJ1V2NGWEVJQXk2TUNjNVZmdWducEtJc3ItSGxDdGRCRUc5X0dSV3lfa3dLMlNqRWFadHdCTzV4SGJTWWF1bjI3TU9hSzZyWU1tT0k2a3ZIWUthYUx2OFdDM0pCYjdjM1RULUtkUUNrNUw3SG9oNzh1UzRHM1l4UmV6R2lDcjlDOA?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYW9tSzhPWHR5SXo3bzRzY19pU1Fwbmd3OHcwME1fTnFKOE53c0kyUWRhWGY1TjN2dUVDUEM5dThwN25uRVc3MGtObm96Smt1WWhMRGZvb1o4aVlycmIyQTFmXzlCRndJNnRWSGdTWVJ1V2NGWEVJQXk2TUNjNVZmdWducEtJc3ItSGxDdGRCRUc5X0dSV3lfa3dLMlNqRWFadHdCTzV4SGJTWWF1bjI3TU9hSzZyWU1tT0k2a3ZIWUthYUx2OFdDM0pCYjdjM1RULUtkUUNrNUw3SG9oNzh1UzRHM1l4UmV6R2lDcjlDOA?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Fri, 01 Jan 2027 09:21:47 GMT",
+      "first_seen_date": "2027-01-01",
+      "score": 77.9,
+      "tldr_summary": "ASELSAN'a Dijital Teknolojiler, Yapay Zekâ ve Siber Güvenlik Genel Müdür Yardımcısı olarak Dr. Orhan Muratoğlu atandı ssbulten.com.tr",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Siber Güvenlik, Aselsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Siber Güvenlik, Aselsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Siber Güvenlik",
+        "Aselsan"
+      ],
+      "days_old": 0,
+      "effective_score": 77.9
+    },
+    {
+      "id": "5ffe2f363333c0ad",
+      "title": "Embedded.com: 2026'nın en iyi 10 makalesi",
+      "original_title": "Embedded.com: Top 10 articles of 2026",
+      "url": "https://www.embedded.com/embedded-com-top-10-articles-of-2026/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.embedded.com%2Fembedded-com-top-10-articles-of-2026%2F",
+      "source_name": "Embedded.com",
+      "source_domain": "embedded.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Fri, 01 Jan 2027 13:00:00 +0000",
+      "first_seen_date": "2027-01-01",
+      "score": 77.0,
+      "tldr_summary": "Embedded.com, 2026'nın en çok okunan makalelerinden bazılarına göz atıyor. Bu yılın en çok okunan 10 makalesi, okuyucularımızın en çok teknolojilerin pratik tasarım kararlarına nasıl dönüştüğüyle ilgilendiğini gösteriyor.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Geliştirme Kartı & Bellenim): Geliştirme kartları; işlemci, bellek, USB ve pinleri hazır lehimlenmiş eğitim/prototip devreleridir. Üzerine C/C++ veya Rust ile yazdığımız düşük seviyeli yazılıma 'Firmware' (Bellenim) denir. Fiziksel kart olmadan bilgisayar üzerinde bu çipleri simüle etmeye ise Renode/QEMU denir.",
+      "why_it_matters": "Gömülü Sistem Odağı (Embedded, Microcontroller): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Embedded.com).",
+        "Anahtar Teknolojiler: Embedded, Microcontroller.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Embedded",
+        "Microcontroller"
+      ],
+      "days_old": 0,
+      "effective_score": 77.0
+    },
+    {
       "id": "ce73a776cdde6aa9",
       "title": "CamThink EK410 – Tamamen entegre ESP32-C61 tabanlı 7,09 inç renkli e-kağıt ekran",
       "original_title": "CamThink EK410 – A fully integrated ESP32-C61-based 7.09-inch color e-paper display",
@@ -635,6 +793,35 @@
       ],
       "days_old": 0,
       "effective_score": 73.8
+    },
+    {
+      "id": "a2f8957e49f90ff8",
+      "title": "exFAT Sürücüsü Linux 7.5 İçin Çeşitli Düzeltmeler Görüyor",
+      "original_title": "exFAT Driver Sees Several Fixes For Linux 7.5",
+      "url": "https://www.phoronix.com/news/Linux-7.5-exFAT",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-exFAT",
+      "source_name": "Phoronix (Linux & Donanım)",
+      "source_domain": "phoronix.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Fri, 01 Jan 2027 06:36:32 -0500",
+      "first_seen_date": "2027-01-01",
+      "score": 71.3,
+      "tldr_summary": "Namjae Jeon, bakım sorumlusu olarak Linux için modern NTFS sürücüsü üzerinde çalışmanın yanı sıra, Linux çekirdeği için exFAT dosya sistemi sürücüsünün bakımını da sürdürüyor. Bu haftaki Linux 7.5 birleşiminde exFAT çoğunlukla çeşitli...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
+        "Anahtar Teknolojiler: Linux Kernel, Kernel.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Linux Kernel",
+        "Kernel"
+      ],
+      "days_old": 0,
+      "effective_score": 71.3
     },
     {
       "id": "dfc2bca2489a669a",
@@ -1098,6 +1285,66 @@
       "first_seen_date": "2027-01-01",
       "score": 67.5,
       "tldr_summary": "Anthropic'in yeni yıl kararı: Bilgisayar korsanlarını durdurmak için gerekirse yapay zeka yavaşlatılacak TRT Haber",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 67.5
+    },
+    {
+      "id": "d0e9373d41f74257",
+      "title": "Microsoft AI CEO’sundan uyarı: 2027’de insanlıktan daha zeki yapay zeka geliyor - Rudaw",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazdnMmhubG9kal9ybVIwZ01DT21vNnBOaWFHZFFGUmxQNWZwbV9sRVZTXy16Q2dQRVNjUnF6R01GNWhmMFBBcWk5UFhQMzFhM1hwLXY2Vkcxc3NOUFM5VlZkc3Y2THRhQkVBN0tKUmNUdWJraEZOeXZFb0wxM1dvVjA5cS1ULXdlbUtjbE9wekRNUFVMU0JMWjdLRktkb3o0TTJlRGsxRlBNSlJTWE01bEhxTWxJSXRuTGUwMWcxeHpUZG1INnBEcmNrTHl5ZU1kUTIzN1dZdU5aUQ?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazdnMmhubG9kal9ybVIwZ01DT21vNnBOaWFHZFFGUmxQNWZwbV9sRVZTXy16Q2dQRVNjUnF6R01GNWhmMFBBcWk5UFhQMzFhM1hwLXY2Vkcxc3NOUFM5VlZkc3Y2THRhQkVBN0tKUmNUdWJraEZOeXZFb0wxM1dvVjA5cS1ULXdlbUtjbE9wekRNUFVMU0JMWjdLRktkb3o0TTJlRGsxRlBNSlJTWE01bEhxTWxJSXRuTGUwMWcxeHpUZG1INnBEcmNrTHl5ZU1kUTIzN1dZdU5aUQ?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Fri, 01 Jan 2027 14:55:50 GMT",
+      "first_seen_date": "2027-01-01",
+      "score": 67.5,
+      "tldr_summary": "Microsoft AI CEO’sundan uyarı: 2027’de insanlıktan daha zeki yapay zeka geliyor Rudaw",
+      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 67.5
+    },
+    {
+      "id": "a050da5cfde4681b",
+      "title": "4 kişiyle 60 günde geliştirilen yapay zeka modeli: River AI - Euronews.com",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckxyc1Q4Z1JBMFFIR0QwMlV5bTVpclhrV2NYNjNacC1PSlZjbVZRTm83QklxdTlVUHBnb2VJU2FQS1dVQ2NyZ2VGaGVXeHNxZ0FPQmJWNkt1MEU5VF9KVGk2LXJ5bTlVNEd4TTItWEs5Y1ZBWWlfVGxKQ1lIRnhBS295Ym9ac3Q0MmtMTDktTzhSSFhzZjdzNTJxeUFtWlcxa3ZCWTIyLWRfT2lMTGc?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckxyc1Q4Z1JBMFFIR0QwMlV5bTVpclhrV2NYNjNacC1PSlZjbVZRTm83QklxdTlVUHBnb2VJU2FQS1dVQ2NyZ2VGaGVXeHNxZ0FPQmJWNkt1MEU5VF9KVGk2LXJ5bTlVNEd4TTItWEs5Y1ZBWWlfVGxKQ1lIRnhBS295Ym9ac3Q0MmtMTDktTzhSSFhzZjdzNTJxeUFtWlcxa3ZCWTIyLWRfT2lMTGc?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Fri, 01 Jan 2027 14:28:50 GMT",
+      "first_seen_date": "2027-01-01",
+      "score": 67.5,
+      "tldr_summary": "4 kişiyle 60 günde geliştirilen yapay zeka modeli: River AI Euronews.com",
       "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
       "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
       "key_points": [
@@ -2656,254 +2903,6 @@
       ],
       "days_old": 3,
       "effective_score": 54.5
-    },
-    {
-      "id": "67ffc956bfd9126e",
-      "title": "Medya için E-posta Gönderen Etki Alanları Nasıl Listelenir (Geri Dönen Tekrar Denetimi)",
-      "original_title": "How to List Email Sending Domains for Media (Bounce Replay Audit)",
-      "url": "https://dev.to/marencrest5138/how-to-list-email-sending-domains-for-media-bounce-replay-audit-1odk",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fmarencrest5138%2Fhow-to-list-email-sending-domains-for-media-bounce-replay-audit-1odk",
-      "source_name": "DEV Community (Yazılım Geliştirme)",
-      "source_domain": "dev.to",
-      "region": "GLOBAL",
-      "category": "software_dev",
-      "published_at": "Wed, 30 Dec 2026 23:23:09 +0000",
-      "first_seen_date": "2026-12-30",
-      "score": 69.1,
-      "tldr_summary": "Gönderim etki alanlarını göndermeden önce mutabakata varın ve bir medya bildirimini yeniden oynatmadan önce alıcının gizlenmesini açık bir arka uç kararı haline getirin. TL;DR: envanter için email.domain.list'i kullanın, yetkilendirmeyi...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
-      "why_it_matters": "Yazılım & Backend Odağı (Backend, API): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
-        "Anahtar Teknolojiler: Backend, API.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "http-rest-api"
-      ],
-      "tags": [
-        "Backend",
-        "API"
-      ],
-      "days_old": 2,
-      "effective_score": 54.1
-    },
-    {
-      "id": "342f77946780c1c8",
-      "title": "Bilgisayar Korsanları CVSS 10.0 ByteDance UI-TARS Kusurunu İstismara Uğradı 3 npm Paketlerinde Hala Yama Yok",
-      "original_title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fhackers-exploit-cvss-100-bytedance-ui.html",
-      "source_name": "The Hacker News (Siber Güvenlik)",
-      "source_domain": "thehackernews.com",
-      "region": "GLOBAL",
-      "category": "ai_data",
-      "published_at": "Tue, 29 Dec 2026 13:20:25 +0530",
-      "first_seen_date": "2026-12-29",
-      "score": 75.8,
-      "tldr_summary": "Açık kaynaklı bir yapay zeka (AI) aracısı olan ByteDance UI-TARS'ı etkileyen maksimum ciddiyette bir güvenlik açığı, vahşi doğada aktif olarak istismar ediliyor. CVE-2026-81735 (CVSS puanı: 10,0) olarak takip edilen güvenlik açığı,...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Yapay Zeka & Veri Odağı (Artificial Intelligence, AGENT, Vulnerability): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (The Hacker News (Siber Güvenlik)).",
-        "Anahtar Teknolojiler: Artificial Intelligence, AGENT, Vulnerability.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent",
-        "cyber-cve-rce"
-      ],
-      "tags": [
-        "Artificial Intelligence",
-        "AGENT",
-        "Vulnerability"
-      ],
-      "days_old": 3,
-      "effective_score": 53.3
-    },
-    {
-      "id": "7ebfac5ac176d7c1",
-      "title": "Salı günü için güvenlik güncellemeleri",
-      "original_title": "Security updates for Tuesday",
-      "url": "https://lwn.net/Articles/1116900/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Flwn.net%2FArticles%2F1116900%2F",
-      "source_name": "LWN.net (Linux & Kernel)",
-      "source_domain": "lwn.net",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Tue, 29 Dec 2026 14:10:09 +0000",
-      "first_seen_date": "2026-12-29",
-      "score": 75.8,
-      "tldr_summary": "Güvenlik güncellemeleri Debian (condor, imagemagick, mariadb, pound ve xen), Fedora (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2,...) tarafından yayınlandı.",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Python, AGENT, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (LWN.net (Linux & Kernel)).",
-        "Anahtar Teknolojiler: Python, AGENT, Kernel.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "git-cicd",
-        "cyber-cve-rce"
-      ],
-      "tags": [
-        "Python",
-        "AGENT",
-        "Kernel"
-      ],
-      "days_old": 3,
-      "effective_score": 53.3
-    },
-    {
-      "id": "7c718efc4d1d7d6a",
-      "title": "Google'da siber güvenlik alarmı: Gemini modellerinin kodları çalındı - Rudaw",
-      "original_title": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMm1vc0h3eHhNVjBxMmJ4U0pDVUNSUmZ4YXBlUE9zd0NuTVZQUUxGbTJuUXFlbDJzSHd6VmxhYWpGZjN3cWdubjRzV2RTQ2FNaG1zdkNqeE9ZYXQ1ZTAzeFRRcnZxOTgwSUhBeHNLeWdOdUhyWi1LbjdZd1VPTXlJMkc1MDRXQmhlcEF1S0R4NXp1UGh4Y3hRR00zaUVUS1k5SVlzVG5uUW5PNDFXYk1raHBRNFRFV3hGZzhzLWM5Z2V1QkFrTVVMcGo0b0ZJUlprMDUxekNDa1NuRzdHTnQwTTFPUTBwMlhNdk9PR0tR?oc=5",
-      "translated_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMm1vc0h3eHhNVjBxMmJ4U0pDVUNSUmZ4YXBlUE9zd0NuTVZQUUxGbTJuUXFlbDJzSHd6VmxhYWpGZjN3cWdubjRzV2RTQ2FNaG1zdkNqeE9ZYXQ1ZTAzeFRRcnZxOTgwSUhBeHNLeWdOdUhyWi1LbjdZd1VPTXlJMkc1MDRXQmhlcEF1S0R4NXp1UGh4Y3hRR00zaUVUS1k5SVlzVG5uUW5PNDFXYk1raHBRNFRFV3hGZzhzLWM5Z2V1QkFrTVVMcGo0b0ZJUlprMDUxekNDa1NuRzdHTnQwTTFPUTBwMlhNdk9PR0tR?oc=5",
-      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
-      "source_domain": "news.google.com",
-      "region": "TR",
-      "category": "cyber_sys",
-      "published_at": "Tue, 29 Dec 2026 18:30:49 GMT",
-      "first_seen_date": "2026-12-30",
-      "score": 68.1,
-      "tldr_summary": "Google'da siber güvenlik alarmı: Gemini modellerinin kodları çalındı Rudaw",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Siber Güvenlik): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Google News TR (Yazılım & Yapay Zeka)).",
-        "Anahtar Teknolojiler: Siber Güvenlik.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "cyber-cve-rce"
-      ],
-      "tags": [
-        "Siber Güvenlik"
-      ],
-      "days_old": 2,
-      "effective_score": 53.1
-    },
-    {
-      "id": "8f328900ec722003",
-      "title": "Küresel bankalar siber güvenlik önlemlerini artırıyor - Bloomberght",
-      "original_title": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHRPVS1YZE50ZC1yXzNNQzdNdmdua0NFQTBxVmY4WVJjT1o1dFJvX1BWOXQxamhVZlRibkkxRkhiY2lldDB6QW51a0E1MW1nWXFoU0xyS0tlSHVMMXFoMzdtVENMcWdUM2V0UWdmRDJoTXQ5WWdhX2p0aXZHdC1EMHZYLWktM3pnOFJ3VWhHODFKbjQ?oc=5",
-      "translated_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHRPVS1YZE50ZC1yXzNNQzdNdmdua0NFQTBxVmY4WVJjT1o1dFJvX1BWOXQxamhVZlRibkkxRkhiY2lldDB6QW51a0E1MW1nWXFoU0xyS0tlSHVMMXFoMzdtVENMcWdUM2V0UWdmRDJoTXQ5WWdhX2p0aXZHdC1EMHZYLWktM3pnOFJ3VWhHODFKbjQ?oc=5",
-      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
-      "source_domain": "news.google.com",
-      "region": "TR",
-      "category": "cyber_sys",
-      "published_at": "Wed, 30 Dec 2026 17:22:15 GMT",
-      "first_seen_date": "2026-12-30",
-      "score": 68.1,
-      "tldr_summary": "Küresel bankalar siber güvenlik önlemlerini artırıyor Bloomberght",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Siber Güvenlik): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Google News TR (Yazılım & Yapay Zeka)).",
-        "Anahtar Teknolojiler: Siber Güvenlik.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "cyber-cve-rce"
-      ],
-      "tags": [
-        "Siber Güvenlik"
-      ],
-      "days_old": 2,
-      "effective_score": 53.1
-    },
-    {
-      "id": "e8ba8714804ba4d6",
-      "title": "OpenCode 2.7, kabuk erişimi engellendiğinde bile AI aracılarının yapabileceklerini değiştiriyor",
-      "original_title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
-      "url": "https://thenewstack.io/opencode-code-mode-api/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthenewstack.io%2Fopencode-code-mode-api%2F",
-      "source_name": "The New Stack (Backend & Cloud)",
-      "source_domain": "thenewstack.io",
-      "region": "GLOBAL",
-      "category": "software_dev",
-      "published_at": "Tue, 29 Dec 2026 17:26:10 +0000",
-      "first_seen_date": "2026-12-29",
-      "score": 75.5,
-      "tldr_summary": "Anomaly, Salı günü yeni bir izni tanıtan OpenCode adlı açık kaynaklı bir yapay zeka kodlama aracısının arkasındaki şirkettir. OpenCode 2.7 sonrası, yapay zeka aracılarının kabuk erişimi engellendiğinde bile yapabileceklerini...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Yazılım & Backend Odağı (API, Open Source, AGENT): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (The New Stack (Backend & Cloud)).",
-        "Anahtar Teknolojiler: API, Open Source, AGENT.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "API",
-        "Open Source",
-        "AGENT"
-      ],
-      "days_old": 3,
-      "effective_score": 53.0
-    },
-    {
-      "id": "de7af41a0586752a",
-      "title": "Yeni \"BunkerBuster\" Linux Çekirdek Kusuru, Saldırganların IPv6 Güvenlik Duvarı Kuralları Tarafından Engellenen Hizmetlere Erişimine İzin Veriyor",
-      "original_title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fnew-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source_name": "The Hacker News (Siber Güvenlik)",
-      "source_domain": "thehackernews.com",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "first_seen_date": "2026-12-29",
-      "score": 75.5,
-      "tldr_summary": "Bir güvenlik araştırma firması olan Ikotas Labs'ın araştırmacıları, Linux çekirdeğindeki bir kusurun, halka açık IPv6 internetinden gelen trafiğin, sunucunun kendi güvenlik duvarının engellediği bir SSH hizmetine erişmesine izin...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Linux Kernel, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
-        "Anahtar Teknolojiler: Linux Kernel, Kernel.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [],
-      "tags": [
-        "Linux Kernel",
-        "Kernel"
-      ],
-      "days_old": 3,
-      "effective_score": 53.0
-    },
-    {
-      "id": "54a9d55a376b1d6f",
-      "title": "Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı - BBC",
-      "original_title": "",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tT2RvZ3htc3h0eW5MeEJ0dkVlMVhfV1RXeWxBdE12U055ZTNzSWJqa3lfR2g0cWJ5dS1XUzFJOVJkYnhYUjVBa2N0R2lERzJWTlpkbGpyR1JDck5ac3fSAWNBVV95cUxOYXpXUGZVNUs1ZjFKbndfVDJqeldLN3ZVb2t1WE5QWEtsTzNPakR6MWZ4NlQ5eFQ0LWlxbUJkYnBuZmtYQ19Md1dqUzRYSG5lcklua25QS3lKbnljNjdiSEkzUFU?oc=5",
-      "translated_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tT2RvZ3htc3h0eW5MeEJ0dkVlMVhfV1RXeWxBdE12U055ZTNzSWJqa3lfR2g0cWJ5dS1XUzFJOVJkYnhYUjVBa2N0R2lERzJWTlpkbGpyR1JDck5ac3fSAWNBVV95cUxOYXpXUGZVNUs1ZjFKbndfVDJqeldLN3ZVb2t1WE5QWEtsTzNPakR6MWZ4NlQ5eFQ0LWlxbUJkYnBuZmtYQ19Md1dqUzRYSG5lcklua25QS3lKbnljNjdiSEkzUFU?oc=5",
-      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
-      "source_domain": "news.google.com",
-      "region": "TR",
-      "category": "ai_data",
-      "published_at": "Wed, 30 Dec 2026 10:26:06 GMT",
-      "first_seen_date": "2026-12-30",
-      "score": 67.5,
-      "tldr_summary": "Google, en gelişmiş iki yapay zeka kodunun çalındığını açıkladı BBC",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
-        "Anahtar Teknolojiler: Yapay Zeka.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "Yapay Zeka"
-      ],
-      "days_old": 2,
-      "effective_score": 52.5
     }
   ]
 }
