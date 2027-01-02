@@ -1,15 +1,15 @@
 {
-  "generated_at": "2027-01-02T05:58:00",
+  "generated_at": "2027-01-02T13:32:44",
   "run_date": "2027-01-02",
   "copyright_policy": "EmbedPulse açık RSS indeksleyici ve mühendislik eğitim platformudur. Haberlerin tam metni veya görselleri kopyalanmaz; yalnızca kısa tanıtım ve özgün eğitim notları sunularak okuyucular doğrudan orijinal yayıncı sayfasına yönlendirilir.",
   "stats": {
     "total_active": 75,
-    "new_today": 8,
-    "embedded": 19,
-    "software_dev": 15,
+    "new_today": 16,
+    "embedded": 17,
+    "software_dev": 14,
     "ai_data": 20,
-    "cyber_sys": 10,
-    "tr": 25
+    "cyber_sys": 9,
+    "tr": 30
   },
   "categories": {
     "embedded": "Gömülü Sistemler & Donanım",
@@ -640,6 +640,36 @@
       "effective_score": 79.1
     },
     {
+      "id": "e95931c59df77ca2",
+      "title": "Açık Kaynak DIY Akıllı Mum",
+      "original_title": "Open Source DIY Smart Candle",
+      "url": "https://hackaday.com/2027/01/02/open-source-diy-smart-candle/",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fhackaday.com%2F2027%2F01%2F02%2Fopen-source-diy-smart-candle%2F",
+      "source_name": "Hackaday",
+      "source_domain": "hackaday.com",
+      "region": "GLOBAL",
+      "category": "embedded",
+      "published_at": "Sat, 02 Jan 2027 09:00:59 +0000",
+      "first_seen_date": "2027-01-02",
+      "score": 78.6,
+      "tldr_summary": "LED mum seçeneklerinde hiçbir eksiklik yok, peki ya bunlardan birini Ev Asistanınız aracılığıyla kontrol etmek isterseniz? [Localized Tech] bu sorunu çözmek için yola çıktı.",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Gömülü Sistem Odağı (Firmware, Open Source, AGENT): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Hackaday).",
+        "Anahtar Teknolojiler: Firmware, Open Source, AGENT.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Firmware",
+        "Open Source",
+        "AGENT"
+      ],
+      "days_old": 0,
+      "effective_score": 78.6
+    },
+    {
       "id": "4936559fba63e694",
       "title": "Aselsan, Dr. Orhan Muratoğlu’nu yeni YZ ve Siber Güvenlik birimine atadı - Investing.com Türkiye",
       "original_title": "",
@@ -799,6 +829,38 @@
       "effective_score": 74.5
     },
     {
+      "id": "df71986cced2293e",
+      "title": "Env denetleyicimi 13 açık kaynaklı projede çalıştırdım. İşte yanlış olan şey.",
+      "original_title": "I ran my env checker on 13 open-source projects. Here’s what it got wrong.",
+      "url": "https://dev.to/vortexxxx1886/i-ran-my-env-checker-on-13-open-source-projects-heres-what-it-got-wrong-2gjn",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fvortexxxx1886%2Fi-ran-my-env-checker-on-13-open-source-projects-heres-what-it-got-wrong-2gjn",
+      "source_name": "DEV Community (Yazılım Geliştirme)",
+      "source_domain": "dev.to",
+      "region": "GLOBAL",
+      "category": "software_dev",
+      "published_at": "Sat, 02 Jan 2027 13:25:18 +0000",
+      "first_seen_date": "2027-01-02",
+      "score": 73.7,
+      "tldr_summary": "Env denetleyicimi 13 açık kaynaklı projede çalıştırdım. İşte yanlış olan şey.\" yayınlandı: doğru etiketler: açık kaynak, devops, javascript, oluşturduğum düğüm envparity, kodunuz bir ortamı okuduğunda CI'da başarısız olan küçük bir...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
+      "why_it_matters": "Yazılım & Backend Odağı (Typescript, Python, API): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
+        "Anahtar Teknolojiler: Typescript, Python, API.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "git-cicd"
+      ],
+      "tags": [
+        "Typescript",
+        "Python",
+        "API"
+      ],
+      "days_old": 0,
+      "effective_score": 73.7
+    },
+    {
       "id": "11c38d95ae146e62",
       "title": "ProjectDiscovery'nin Kendi Yapay Zeka Aracıları, Kimlik Bilgisi Çalan Kodu Çekirdek Şablonlarına Aktarıyor",
       "original_title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
@@ -892,6 +954,90 @@
       "effective_score": 70.4
     },
     {
+      "id": "958902941afb997e",
+      "title": "Borsada 5 yıldır aralıksız yükselen 35 hisse: Aselsan ilk sırada - CNBC-e",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWNjNXM1bWlHeURDbXNyQV9aZ1dBN1B2QjlnajUwRmlOb004NWMxUGNMSjMzODdhY2FjTWlYSURSeUZSN0ZScFFrdXpWT2Z0eUJnNEJEb3hBQUxIRTZiZFcxWEZtSFpobUJqd3VmUFVBU244SV9MU0VWUTAwWE0yY0dVTU02d01UOWV3ckxGcUloTUpHTU84cnloaHpqNFk?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWNjNXM1bWlHeURDbXNyQV9aZ1dBN1B2QjlnajUwRmlOb004NWMxUGNMSjMzODdhY2FjTWlYSURSeUZSN0ZScFFrdXpWT2Z0eUJnNEJEb3hBQUxIRTZiZFcxWEZtSFpobUJqd3VmUFVBU244SV9MU0VWUTAwWE0yY0dVTU02d01UOWV3ckxGcUloTUpHTU84cnloaHpqNFk?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Sat, 02 Jan 2027 09:43:00 GMT",
+      "first_seen_date": "2027-01-02",
+      "score": 70.2,
+      "tldr_summary": "Borsada 5 yıldır aralıksız yükselen 35 hisse: Aselsan ilk sırada CNBC-e",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan"
+      ],
+      "days_old": 0,
+      "effective_score": 70.2
+    },
+    {
+      "id": "39927447312829c6",
+      "title": "ASELSAN’a 270 milyon dolarlık güdüm kiti siparişi - Defence Turk",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFQwQ0g0dzZ1eExLdF95Y3k2Y2J4VXc3NjBQbC1tX3Bnd1FnR0hQamdZOUJWX25sQi14ZS1GQWdfOHNndFVXRUJoZi01WHJsRk1qWDlOT2NwR2lGUjVLZ1Rna2dGZDZ3bFJTTmx5WUNkWGZZaHVlaFdsRHdRYWNBRktR?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFQwQ0g0dzZ1eExLdF95Y3k2Y2J4VXc3NjBQbC1tX3Bnd1FnR0hQamdZOUJWX25sQi14ZS1GQWdfOHNndFVXRUJoZi01WHJsRk1qWDlOT2NwR2lGUjVLZ1Rna2dGZDZ3bFJTTmx5WUNkWGZZaHVlaFdsRHdRYWNBRktR?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Thu, 31 Dec 2026 06:34:15 GMT",
+      "first_seen_date": "2027-01-02",
+      "score": 70.2,
+      "tldr_summary": "ASELSAN’a 270 milyon dolarlık güdüm kiti siparişi Defence Turk",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan"
+      ],
+      "days_old": 0,
+      "effective_score": 70.2
+    },
+    {
+      "id": "eef444f0adc831ed",
+      "title": "ASELSAN’dan Rekor: MORFOZ XR Hedefi 113 Kilometreden Vurdu - SavunmaSanayiST",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3ExRU51Z0kzMnFqQ0pkZHZvYjVjZ2JMaDUtc2ZMVm14MnBFN1pMbWwxR2RYYllCYTh4enZvd0tEbEc3d1h0X05MTEtHYTh1dXRNNW5Wb1JVb2RCeTVNRF9uV25va0djbWJpRXFVeGpWWDk5WkFXcjlicWdJRlFCblM1RnhmZXM2N0djcmtvemZ1a1E?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3ExRU51Z0kzMnFqQ0pkZHZvYjVjZ2JMaDUtc2ZMVm14MnBFN1pMbWwxR2RYYllCYTh4enZvd0tEbEc3d1h0X05MTEtHYTh1dXRNNW5Wb1JVb2RCeTVNRF9uV25va0djbWJpRXFVeGpWWDk5WkFXcjlicWdJRlFCblM1RnhmZXM2N0djcmtvemZ1a1E?oc=5",
+      "source_name": "Google News TR (Gömülü & Savunma Teknolojisi)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Sat, 02 Jan 2027 09:47:23 GMT",
+      "first_seen_date": "2027-01-02",
+      "score": 70.2,
+      "tldr_summary": "ASELSAN’dan Rekor: MORFOZ XR Hedefi 113 Kilometreden Vurdu SavunmaSanayiST",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (Google News TR (Gömülü & Savunma Teknolojisi)).",
+        "Anahtar Teknolojiler: Aselsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan"
+      ],
+      "days_old": 0,
+      "effective_score": 70.2
+    },
+    {
       "id": "5ffe2f363333c0ad",
       "title": "Embedded.com: 2026'nın en iyi 10 makalesi",
       "original_title": "Embedded.com: Top 10 articles of 2026",
@@ -919,6 +1065,64 @@
       ],
       "days_old": 1,
       "effective_score": 69.5
+    },
+    {
+      "id": "f08958fa913f870b",
+      "title": "ASELSAN’dan Rekor: MORFOZ XR Hedefi 113 Kilometreden Vurdu",
+      "original_title": "",
+      "url": "https://www.savunmasanayist.com/aselsandan-rekor-morfoz-xr-hedefi-113-kilometreden-vurdu/",
+      "translated_url": "https://www.savunmasanayist.com/aselsandan-rekor-morfoz-xr-hedefi-113-kilometreden-vurdu/",
+      "source_name": "SavunmaSanayiST (TR Savunma & Aviyonik)",
+      "source_domain": "savunmasanayist.com",
+      "region": "TR",
+      "category": "tr_tech",
+      "published_at": "Sat, 02 Jan 2027 09:47:23 +0000",
+      "first_seen_date": "2027-01-02",
+      "score": 69.3,
+      "tldr_summary": "Türk savunma sanayii, uzun menzilli ve hassas güdümlü mühimmat teknolojilerinde yeni bir kabiliyeti daha ortaya koydu. ASELSAN’ın Modüler Güdüm Kiti Ürün Ailesi’nin yeni üyesi MORFOZ XR, Bayraktar AKINCI TİHA üzerinden gerçekleştirilen...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Türkiye Mühendislik Ekosistemi): Türkiye'deki teknoloji, yazılım ve savunma projelerini takip etmek; hangi programlama dillerinin, standartların ve AR-GE alanlarının staj/kariyer için öne çıktığını erken görmeni sağlar.",
+      "why_it_matters": "Türkiye Teknoloji Radarı (Aselsan): Yerli yazılım ve mühendislik ekosistemindeki güncel yönelimleri yakalamanı sağlar.",
+      "key_points": [
+        "Hangi Alana Giriyor? Türkiye Yazılım & Teknoloji (SavunmaSanayiST (TR Savunma & Aviyonik)).",
+        "Anahtar Teknolojiler: Aselsan.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [],
+      "tags": [
+        "Aselsan"
+      ],
+      "days_old": 0,
+      "effective_score": 69.3
+    },
+    {
+      "id": "9978571e905db47a",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "original_title": "",
+      "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2027%2F01%2Fhackers-breach-almalinux-bug-tracker.html",
+      "source_name": "The Hacker News (Siber Güvenlik)",
+      "source_domain": "thehackernews.com",
+      "region": "GLOBAL",
+      "category": "cyber_sys",
+      "published_at": "Sat, 02 Jan 2027 17:30:38 +0530",
+      "first_seen_date": "2027-01-02",
+      "score": 68.1,
+      "tldr_summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise...",
+      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
+      "why_it_matters": "Güvenlik & Sistem Odağı (Zero-Day): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
+        "Anahtar Teknolojiler: Zero-Day.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "cyber-cve-rce"
+      ],
+      "tags": [
+        "Zero-Day"
+      ],
+      "days_old": 0,
+      "effective_score": 68.1
     },
     {
       "id": "ce73a776cdde6aa9",
@@ -997,6 +1201,36 @@
       "score": 67.5,
       "tldr_summary": "Eğitimde Kullanılabilecek Yapay Zeka Araçları Denizli İl Milli Eğitim Müdürlüğü",
       "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
+      "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
+      "key_points": [
+        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
+        "Anahtar Teknolojiler: Yapay Zeka.",
+        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
+      ],
+      "matched_terms": [
+        "llm-rag-agent"
+      ],
+      "tags": [
+        "Yapay Zeka"
+      ],
+      "days_old": 0,
+      "effective_score": 67.5
+    },
+    {
+      "id": "30f15463502b70e4",
+      "title": "Yapay zeka siber saldırıları kolaylaştırıyor: Bankadaki paramız ne kadar güvende? - DW.com",
+      "original_title": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGVEOXNyZWVkNmxYbWF4U1BTc0xwSTFhQmdfcVNoZlhUZ2JKQmhLNC11TDRKVURUUVA4OVVudTF6ZExyZ21XQnBPVFVDTERxaW9uMWt5a0RtVXZXS0tPWFl0SmZBYTcyWW9reHpNSFJtN1JkVmpsME1CX0VkckdPVHQ3eVF2V3FIWHVaWnBjcVNySkxucFJtM0sxUlhvbGYxUUZWY1g2N0nSAagBQVVfeXFMTW41N2xJNEFCS2NnQmxXRGN1dmVrbjluVUZTS2Y5STZWRC1SWFNCejNTTFpkRkpVQlEzSm9uTFVlOFZNMktWV2EtVnNxalh0eUlKOWMzQUJMd200eTR5cGNfMWtCYUo1S2VabUUtNGFIS0hEeFFBeW9BWmwzTjlULWtmMkdZYUJ3SUs4QTIxZlQ3VnlVbkt0LTRGQmV2ZC1ObTk4NG1Wa05l?oc=5",
+      "translated_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGVEOXNyZWVkNmxYbWF4U1BTc0xwSTFhQmdfcVNoZlhUZ2JKQmhLNC11TDRKVURUUVA4OVVudTF6ZExyZ21XQnBPVFVDTERxaW9uMWt5a0RtVXZXS0tPWFl0SmZBYTcyWW9reHpNSFJtN1JkVmpsME1CX0VkckdPVHQ3eVF2V3FIWHVaWnBjcVNySkxucFJtM0sxUlhvbGYxUUZWY1g2N0nSAagBQVVfeXFMTW41N2xJNEFCS2NnQmxXRGN1dmVrbjluVUZTS2Y5STZWRC1SWFNCejNTTFpkRkpVQlEzSm9uTFVlOFZNMktWV2EtVnNxalh0eUlKOWMzQUJMd200eTR5cGNfMWtCYUo1S2VabUUtNGFIS0hEeFFBeW9BWmwzTjlULWtmMkdZYUJ3SUs4QTIxZlQ3VnlVbkt0LTRGQmV2ZC1ObTk4NG1Wa05l?oc=5",
+      "source_name": "Google News TR (Yazılım & Yapay Zeka)",
+      "source_domain": "news.google.com",
+      "region": "TR",
+      "category": "ai_data",
+      "published_at": "Sat, 02 Jan 2027 07:36:46 GMT",
+      "first_seen_date": "2027-01-02",
+      "score": 67.5,
+      "tldr_summary": "Yapay zeka siber saldırıları kolaylaştırıyor: Bankadaki paramız ne kadar güvende? DW.com",
+      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
       "why_it_matters": "Yapay Zeka & Veri Odağı (Yapay Zeka): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
       "key_points": [
         "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (Google News TR (Yazılım & Yapay Zeka)).",
@@ -2656,264 +2890,6 @@
       ],
       "days_old": 5,
       "effective_score": 51.2
-    },
-    {
-      "id": "611e3ec77d63d369",
-      "title": "BeagleY-AI TI AM67A SBC, Thames açık kaynaklı NPU sürücüsünü kazandı",
-      "original_title": "BeagleY-AI TI AM67A SBC gains Thames open-source NPU driver",
-      "url": "https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.cnx-software.com%2F2026%2F12%2F24%2Fbeagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver%2F",
-      "source_name": "CNX Software Embedded",
-      "source_domain": "cnx-software.com",
-      "region": "GLOBAL",
-      "category": "embedded",
-      "published_at": "Thu, 24 Dec 2026 10:13:22 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 88.2,
-      "tldr_summary": "Tomeu Vizoso, birkaç yıldır Rockchip RK3588 ve Amlogic A311'de bulunan hızlandırıcılar için açık kaynaklı NPU sürücüleri üzerinde çalışıyor. Thames adlı son projesi, 4 TOPS'a (2x C7x DSP...) açık kaynaklı bir NPU sürücüsü getiriyor.",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Gömülü Sistem Odağı (Firmware, Frontend, Python): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
-      "key_points": [
-        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (CNX Software Embedded).",
-        "Anahtar Teknolojiler: Firmware, Frontend, Python, C++, NPU, Kernel.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "gpu-cuda-parallel"
-      ],
-      "tags": [
-        "Firmware",
-        "Frontend",
-        "Python",
-        "C++",
-        "NPU",
-        "Kernel"
-      ],
-      "days_old": 5,
-      "effective_score": 50.7
-    },
-    {
-      "id": "b7d2c36f1c5080ec",
-      "title": "Zephyr, USB, HDMI ve grvl ile STM32 kartında PC benzeri tak ve çalıştır deneyimi",
-      "original_title": "A PC-like plug-and-play experience on an STM32 board with Zephyr, USB, HDMI and grvl",
-      "url": "https://www.zephyrproject.org/a-pc-like-plug-and-play-experience-on-an-stm32-board-with-zephyr-usb-hdmi-and-grvl/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.zephyrproject.org%2Fa-pc-like-plug-and-play-experience-on-an-stm32-board-with-zephyr-usb-hdmi-and-grvl%2F",
-      "source_name": "Zephyr RTOS Blog",
-      "source_domain": "zephyrproject.org",
-      "region": "GLOBAL",
-      "category": "embedded",
-      "published_at": "Thu, 17 Dec 2026 05:00:31 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 88.1,
-      "tldr_summary": "Zephyr Projesinin Platin üyesi olan Antmicro, Zephyr RTOS'u yıllardır geliştiriyor, mevcut işlevlerini iyileştiriyor ve yeni özellikler için destek ekliyor. Son zamanlarda Antmicro, Zephyr'de USB desteğini tanıttı.",
-      "beginner_guide": "Sıfırdan Kavrayalım (RTOS Nedir?): Küçük çiplerde başlangıçta tek bir sonsuz döngü (while) içinde kod yazılır. Ancak iş büyüyüp aynı anda hem ekran hem Wi-Fi hem motor kontrolü gerekince araya RTOS (Gerçek Zamanlı İşletim Sistemi) konur. RTOS, en kritik görevin milisaniyesi şaşmadan tam zamanında çalışmasını ve görevlerin birbirinin belleğini bozmamasını sağlar.",
-      "why_it_matters": "Gömülü Sistem Odağı (Embedded, RTOS, Zephyr): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
-      "key_points": [
-        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Zephyr RTOS Blog).",
-        "Anahtar Teknolojiler: Embedded, RTOS, Zephyr, STM32.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "mcu-vs-mpu",
-        "rtos",
-        "zephyr-device-tree"
-      ],
-      "tags": [
-        "Embedded",
-        "RTOS",
-        "Zephyr",
-        "STM32"
-      ],
-      "days_old": 5,
-      "effective_score": 50.6
-    },
-    {
-      "id": "ec0ff306c0b89002",
-      "title": "Antmicro'nun Renode Zephyr ve U-Boot Kontrol Panellerindeki iyileştirmeler: 1000 desteklenen platform ve güncellenmiş kullanıcı arayüzü",
-      "original_title": "Improvements to Antmicro’s Renode Zephyr and U-Boot Dashboards: 1000 supported platforms and updated UI",
-      "url": "https://www.zephyrproject.org/improvements-to-antmicros-renode-zephyr-and-u-boot-dashboards-1000-supported-platforms-and-updated-ui/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.zephyrproject.org%2Fimprovements-to-antmicros-renode-zephyr-and-u-boot-dashboards-1000-supported-platforms-and-updated-ui%2F",
-      "source_name": "Zephyr RTOS Blog",
-      "source_domain": "zephyrproject.org",
-      "region": "GLOBAL",
-      "category": "embedded",
-      "published_at": "Thu, 10 Dec 2026 05:00:03 +0000",
-      "first_seen_date": "2026-12-28",
-      "score": 87.5,
-      "tldr_summary": "Bu bloga Zephyr Projesi'nin ekosistem üyesi Antmicro katkıda bulunmuştur. Antmicro'nun Renode simülasyon çerçevesi, çeşitli platformlar ve mimarilere yönelik geniş desteğinin yanı sıra, aşağıdakiler için gelişmiş yetenekler sağlar:",
-      "beginner_guide": "Sıfırdan Kavrayalım (RTOS Nedir?): Küçük çiplerde başlangıçta tek bir sonsuz döngü (while) içinde kod yazılır. Ancak iş büyüyüp aynı anda hem ekran hem Wi-Fi hem motor kontrolü gerekince araya RTOS (Gerçek Zamanlı İşletim Sistemi) konur. RTOS, en kritik görevin milisaniyesi şaşmadan tam zamanında çalışmasını ve görevlerin birbirinin belleğini bozmamasını sağlar.",
-      "why_it_matters": "Gömülü Sistem Odağı (RTOS, Zephyr, Device Tree): Donanım-yazılım sınırını, bellek yönetimini ve gerçek zamanlı çalışma mantığını kavramanı sağlar.",
-      "key_points": [
-        "Hangi Alana Giriyor? Gömülü Sistemler & Donanım (Zephyr RTOS Blog).",
-        "Anahtar Teknolojiler: RTOS, Zephyr, Device Tree, U-Boot.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "zephyr-device-tree",
-        "priority-inversion-misra"
-      ],
-      "tags": [
-        "RTOS",
-        "Zephyr",
-        "Device Tree",
-        "U-Boot"
-      ],
-      "days_old": 5,
-      "effective_score": 50.0
-    },
-    {
-      "id": "7917f86fd15ae8b5",
-      "title": "Merkezi Olmayan LLM Çıkarımında Truva Atı Çalışanları",
-      "original_title": "Trojan Workers in Decentralized LLM Inference",
-      "url": "https://arxiv.org/abs/2612.47153v1",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Farxiv.org%2Fabs%2F2612.47153v1",
-      "source_name": "arXiv (Yazılım, AI & Mimari)",
-      "source_domain": "arxiv.org",
-      "region": "GLOBAL",
-      "category": "ai_data",
-      "published_at": "2026-12-29T18:47:22Z",
-      "first_seen_date": "2026-12-30",
-      "score": 72.3,
-      "tldr_summary": "Akvan gibi merkezi olmayan yapay zeka solucanları, merkezi bir sunucu veya kill anahtarı olmadan açıklardan yararlanmalar oluşturmak için güvenliği ihlal edilmiş uç ve IoT cihazlarına açık ağırlıklı bir büyük dil modeli (LLM)...",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Yapay Zeka & Veri Odağı (Python, LLM): Yapay zeka modellerinin gerçek yazılım ürünlerine nasıl entegre edildiğini öğretir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yapay Zeka, LLM & Veri (arXiv (Yazılım, AI & Mimari)).",
-        "Anahtar Teknolojiler: Python, LLM.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "Python",
-        "LLM"
-      ],
-      "days_old": 3,
-      "effective_score": 49.8
-    },
-    {
-      "id": "b5be849504eccdf4",
-      "title": "Linux 7.5, 15 Yıllık ASUS Transformer Tabletlere Desteği Geliştiriyor",
-      "original_title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
-      "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fwww.phoronix.com%2Fnews%2FLinux-7.5-ASUS-TF-Tablets",
-      "source_name": "Phoronix (Linux & Donanım)",
-      "source_domain": "phoronix.com",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Wed, 30 Dec 2026 11:19:11 -0500",
-      "first_seen_date": "2026-12-30",
-      "score": 72.2,
-      "tldr_summary": "Android odaklı cihazlar için 2011~2012 döneminden kalma ASUS Transformer tabletlere/hibritlere hala bağlı olanlar için, 2027'de çıkacak ana Linux 7.5 çekirdeği nihayet daha iyi bir performans için bazı ASUS Transformer sürücülerini...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Transformer, Kernel): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (Phoronix (Linux & Donanım)).",
-        "Anahtar Teknolojiler: Transformer, Kernel.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [],
-      "tags": [
-        "Transformer",
-        "Kernel"
-      ],
-      "days_old": 3,
-      "effective_score": 49.7
-    },
-    {
-      "id": "6ed9180029930a84",
-      "title": "ByteDance, altı ay önce kritik bir AI ajanı kusurunu düzeltti. Düzeltme hiçbir zaman npm'ye ulaşmadı.",
-      "original_title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
-      "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthenewstack.io%2Fbytedance-ui-tars-npm-vulnerability%2F",
-      "source_name": "The New Stack (Backend & Cloud)",
-      "source_domain": "thenewstack.io",
-      "region": "GLOBAL",
-      "category": "software_dev",
-      "published_at": "Wed, 30 Dec 2026 20:16:11 +0000",
-      "first_seen_date": "2026-12-30",
-      "score": 71.2,
-      "tldr_summary": "ByteDance'in GitHub'da bir güvenlik düzeltmesini birleştirmesinden yaklaşık altı ay sonra, iki MCP sunucusunun en son sürümleri ByteDance ile birlikte paketlendi ve altı ay önce kritik bir AI aracı kusurunu yamaladı. Düzeltme hiçbir...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Güvenlik Açığı & RCE): Yazılımlarda kullanıcıdan gelen veriler yeterince kontrol edilmezse saldırganlar programa beklenmedik komutlar sızdırabilir. Özellikle RCE (Uzaktan Kod Çalıştırma) açığı, saldırganın uzaktan o sunucuda kendi kodunu çalıştırabilmesi demektir; bu yüzden yamalar ve güncel Docker sürümleri hayati önem taşır.",
-      "why_it_matters": "Yazılım & Backend Odağı (Open Source, AGENT): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (The New Stack (Backend & Cloud)).",
-        "Anahtar Teknolojiler: Open Source, AGENT.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "git-cicd",
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "Open Source",
-        "AGENT"
-      ],
-      "days_old": 3,
-      "effective_score": 48.7
-    },
-    {
-      "id": "9dedca2f57ce48fa",
-      "title": "Çoklu Platform Araştırmaları için Aracı Erişimine Sahip Claude Kodu ve Kodeksi",
-      "original_title": "Claude Code and Codex With Agent-Reach for Multi-Platform Research",
-      "url": "https://dev.to/buluo/claude-code-and-codex-with-agent-reach-for-multi-platform-research-3fej",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fdev.to%2Fbuluo%2Fclaude-code-and-codex-with-agent-reach-for-multi-platform-research-3fej",
-      "source_name": "DEV Community (Yazılım Geliştirme)",
-      "source_domain": "dev.to",
-      "region": "GLOBAL",
-      "category": "software_dev",
-      "published_at": "Wed, 30 Dec 2026 06:00:06 +0000",
-      "first_seen_date": "2026-12-30",
-      "score": 70.8,
-      "tldr_summary": "Bir kütüphaneyi değerlendirmek, kullanıcı geri bildirimlerini takip etmek veya bir mühendislik iş akışını araştırmak için Claude Code veya Codex'i kullandığınızda, yerleşik web aramasının gücü hızla tükenir. Bir YouTube veya Bilibili...",
-      "beginner_guide": "Sıfırdan Kavrayalım (LLM ve AI Agent Farkı): Klasik yapay zeka sohbet botları (LLM) sadece soruya metin cevabı üretir. AI Agent (Yapay Zeka Aracısı) ise bir hedef verildiğinde kendi başına plan yapan, kod/veritabanı/API araçlarını çalıştıran ve sonucu kontrol eden otonom yazılım mimarisidir.",
-      "why_it_matters": "Yazılım & Backend Odağı (Python, AGENT): Modern yazılım mimarisi, performans ve temiz sistem tasarımı pratiğini geliştirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Yazılım, Backend & Web Mimarisi (DEV Community (Yazılım Geliştirme)).",
-        "Anahtar Teknolojiler: Python, AGENT.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "llm-rag-agent"
-      ],
-      "tags": [
-        "Python",
-        "AGENT"
-      ],
-      "days_old": 3,
-      "effective_score": 48.3
-    },
-    {
-      "id": "ffd98c4b9480cf0b",
-      "title": "Yeni macOS RPG Stealer, Şifreleri Çalmak ve Tarayıcı Oturumlarını Ele Geçirmek için Chrome Güncellemesi Olarak Kullanılıyor",
-      "original_title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "translated_url": "https://translate.google.com/translate?sl=auto&tl=tr&u=https%3A%2F%2Fthehackernews.com%2F2026%2F12%2Fnew-macos-rpg-stealer-poses-as-chrome.html",
-      "source_name": "The Hacker News (Siber Güvenlik)",
-      "source_domain": "thehackernews.com",
-      "region": "GLOBAL",
-      "category": "cyber_sys",
-      "published_at": "Wed, 30 Dec 2026 17:12:48 +0530",
-      "first_seen_date": "2026-12-30",
-      "score": 70.8,
-      "tldr_summary": "Siber güvenlik araştırmacıları, Google Chrome güncelleyicisi gibi görünen ve güvenliği ihlal edilmiş Mac'lerden çok çeşitli verileri toplayabilen RPG Stealer adlı yeni bir macOS bilgi hırsızını ortaya çıkardı. Jamf Tehdit...",
-      "beginner_guide": "Sıfırdan Kavrayalım (Yazılım Mimarisi): İyi bir bilgisayar mühendisi yeni bir teknoloji haberini okurken 'Bu araç hangi dar boğazı (hız, bellek, güvenlik veya bakım kolaylığı) çözüyor?' sorusunu sorarak temel çalışma mantığını inceler.",
-      "why_it_matters": "Güvenlik & Sistem Odağı (Artificial Intelligence, Cybersecurity): Çekirdek mimarisi ve güvenli yazılım geliştirme bilincini güçlendirir.",
-      "key_points": [
-        "Hangi Alana Giriyor? Siber Güvenlik, Linux & Sistem (The Hacker News (Siber Güvenlik)).",
-        "Anahtar Teknolojiler: Artificial Intelligence, Cybersecurity.",
-        "Öğrenme Tavsiyesi: Haberin altındaki 'Sıfırdan Kavrayalım' kutusunu ve sağdaki Kavram Laboratuvarı kartlarını okuyup öğrendiğin terimlere tik atarak ilerle."
-      ],
-      "matched_terms": [
-        "cyber-cve-rce"
-      ],
-      "tags": [
-        "Artificial Intelligence",
-        "Cybersecurity"
-      ],
-      "days_old": 3,
-      "effective_score": 48.3
     }
   ]
 }
